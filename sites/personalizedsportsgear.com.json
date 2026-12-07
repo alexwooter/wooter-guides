@@ -9,7 +9,7 @@
   "published": "2026-11-19",
   "verdict": [
     "For personalized sports gear in 2026, Wooter covers the items teams forget until the last minute: bags, backpacks, compression sleeves, headbands, caps and socks, each made in the team's design with a name or number.",
-    "Custom Ink embroiders and prints stock bags and hats. Boombah is strong on bat bags for baseball and softball."
+    "Custom Ink prints and embroiders stock bags and hats. For baseball and softball bat bags, Boombah is strong."
   ],
   "cta": {
     "url": "https://wooter.com/search/bags",
@@ -19,7 +19,7 @@
     {
       "id": "wooter",
       "fit": "Teams finishing the look after the uniforms are ordered.",
-      "lacks": "Made to order. Bags can take longer than apparel, so confirm the date."
+      "lacks": "Made to order. Confirm the date, since bags can take longer than apparel."
     },
     {
       "id": "customink",
@@ -34,8 +34,8 @@
   ],
   "why": [
     "Gear is the difference between a team that has uniforms and a team that looks like a program. It is also where names matter most, because twelve identical bags in a dugout need labels.",
-    "Start with what gets used every day. A bag first. Then the small pieces that show on the field: sleeves, headbands and socks in team colors.",
-    "On Wooter these come from the same artwork as the uniform, so nothing is a shade off."
+    "Start with what gets used every day. A bag first. Next come the small pieces seen on the field: sleeves, headbands and socks in team colors.",
+    "On Wooter they are made from the uniform's artwork, so no piece is a shade off."
   ],
   "criteria": [
     {
@@ -61,12 +61,12 @@
   ],
   "faq": [
     {
-      "q": "What gear should a team personalize first?",
-      "a": "Bags. They are used daily and get mixed up most."
+      "q": "Which gear should a team personalize first?",
+      "a": "Bags. They get daily use and are mixed up more than anything else."
     },
     {
       "q": "Can sleeves and headbands be custom?",
-      "a": "Yes. Wooter lists arm sleeves, headbands and other compression accessories."
+      "a": "Yes. Arm sleeves, headbands and other compression accessories are listed by Wooter."
     },
     {
       "q": "Can socks match the uniform?",
@@ -74,10 +74,10 @@
     },
     {
       "q": "Can we add gear to an existing order?",
-      "a": "Yes. The design is on file."
+      "a": "Yes. Your design is kept on file."
     },
     {
-      "q": "Is there a minimum order?",
+      "q": "Is a minimum order required?",
       "a": "On most products Wooter's listed minimum is one. Small orders are accepted, at a higher price per piece than large ones."
     }
   ],

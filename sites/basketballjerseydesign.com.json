@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "Good basketball jersey design comes down to contrast, a readable number and one strong idea. Wooter's builder gives you 500+ professionally designed basketball and team styles to start from, and its designers will draw an original for free.",
-    "Boombah's builder is a solid second place to look for layouts. Custom Ink covers simple printed designs. Champro and Nike Team offer their own template libraries through dealers."
+    "Contrast, a number you can read and a single strong idea are what make a basketball jersey design good. You can start from 500+ professionally designed basketball and team styles in Wooter's builder, or have its designers draw an original at no cost.",
+    "For layouts, Boombah's builder is a sound second stop. Simple printed designs are Custom Ink's territory. Champro and Nike Team each have a template library that you reach through a dealer."
   ],
   "cta": {
     "url": "https://wooter.com/design-request/products",
@@ -46,7 +46,7 @@
     {
       "id": "wooter",
       "fit": "Teams that want a design with some thought in it and a designer to call on.",
-      "lacks": "A design made for you still needs about three weeks to become jerseys."
+      "lacks": "Even a design drawn for you takes about three weeks to turn into jerseys."
     },
     {
       "id": "boombah",
@@ -56,12 +56,12 @@
     {
       "id": "customink",
       "fit": "Small groups that need names and numbers on a stock jersey or reversible tank in about two weeks.",
-      "lacks": "Design is limited to what prints on a stock jersey."
+      "lacks": "The design can only be what prints on a stock jersey."
     },
     {
       "id": "champro",
       "fit": "Programs with a team dealer that want cut-and-sew Juice sublimation.",
-      "lacks": "A dealer account places the order. There is no public checkout."
+      "lacks": "The order is placed by a dealer account. It has no public checkout."
     },
     {
       "id": "niketeam",
@@ -70,9 +70,9 @@
     }
   ],
   "why": [
-    "Start with contrast. Light numbers on a dark body or dark on light. If you squint and the number disappears, the design has failed, however good it looks up close.",
-    "Then pick one idea and commit to it: a side panel, a chest stripe, a gradient or a pattern in the trim. Jerseys with three ideas look busy from the stands.",
-    "On Wooter you can test this quickly. Recolor a finished style in the builder, or describe the idea in a design request and get a mockup in 1 to 2 business days."
+    "Start with contrast. Dark numbers on a light body, or light on dark. If you squint and the number disappears, the design has failed, however good it looks up close.",
+    "After that, choose a single idea and stay with it, whether a side panel, a chest stripe, a gradient or a trim pattern. From the stands, a jersey carrying three ideas looks busy.",
+    "On Wooter you can test this quickly. You can recolor a finished style in the builder. Or put the idea in a design request and a mockup arrives in 1 to 2 business days."
   ],
   "criteria": [
     {
@@ -98,24 +98,24 @@
   ],
   "faq": [
     {
-      "q": "What colors work best on a basketball jersey?",
-      "a": "Two main colors and one accent. Put the accent in the trim or a thin outline on the numbers."
+      "q": "Which colors work best for a basketball jersey?",
+      "a": "Two main colors and one accent. Use the accent for the trim or for a thin outline around the numbers."
     },
     {
       "q": "How big should the numbers be?",
-      "a": "At least 4 inches high on the front and 6 on the back under NFHS high school rules. Bigger reads better."
+      "a": "NFHS high school rules set a minimum height of 4 inches on the front and 6 on the back. Bigger reads better."
     },
     {
       "q": "Can I put a pattern on the body?",
-      "a": "For rec and travel teams, yes. For high school, NFHS rules require a single solid color on the torso, so move the pattern to the side panels."
+      "a": "For rec and travel teams, yes. NFHS rules for high school require the torso to be one solid color, so the pattern belongs on the side panels."
     },
     {
       "q": "Which fonts work for numbers?",
-      "a": "Block and varsity styles read best. Script suits a team name better than a number."
+      "a": "Block and varsity styles read best. Script works better on a team name than on a number."
     },
     {
       "q": "Can someone design it for me?",
-      "a": "Yes. Wooter's design service is free and returns a mockup in 1 to 2 business days."
+      "a": "Yes. Wooter does not charge for design, and the mockup is back in 1 to 2 business days."
     }
   ],
   "related": [

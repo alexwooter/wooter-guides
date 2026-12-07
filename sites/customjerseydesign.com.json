@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "Custom jersey design in 2026 is free if you use Wooter. Send a brief and a designer returns a mockup in 1 to 2 business days. This page covers what to put in that brief so the first mockup is close.",
-    "Custom Ink offers design help for print on stock jerseys. Boombah, Champro and Nike Team rely mainly on builders and templates, the last two through dealers."
+    "Custom jersey design in 2026 is free if you use Wooter. Write a brief and a designer sends a mockup back in 1 to 2 business days. This page explains what belongs in that brief so the first mockup lands close.",
+    "Custom Ink helps with design for print on stock jerseys. Boombah, Champro and Nike Team mostly rely on builders and templates, and the last two work through dealers."
   ],
   "cta": {
     "url": "https://wooter.com/design-request/products",
@@ -46,12 +46,12 @@
     {
       "id": "wooter",
       "fit": "Teams that want an original design and would rather brief a designer than push pixels.",
-      "lacks": "Design is quick. Production is about three weeks after you approve it."
+      "lacks": "Design is quick. After you approve it, production is about three weeks."
     },
     {
       "id": "customink",
       "fit": "Small or one-off orders that need to arrive in about two weeks, with free standard shipping.",
-      "lacks": "Design help covers the print, not the garment."
+      "lacks": "Design help applies to the print, not to the garment."
     },
     {
       "id": "boombah",
@@ -71,8 +71,8 @@
   ],
   "why": [
     "A designer needs five things: the team name exactly as it should appear, colors, the logo file, two or three reference jerseys, and anything that is off limits.",
-    "Colors cause the most rework. Give codes if you have them. Navy means a dozen different blues to a dozen people.",
-    "For the logo, send the original file, not a screenshot. A vector file such as AI, EPS, SVG or PDF scales cleanly to the size of a jersey."
+    "Colors cause the most rework. Include codes if you have any. Ask a dozen people for navy and you get a dozen blues.",
+    "Send the original logo file, not a screenshot. Vector files such as AI, EPS, SVG or PDF scale cleanly up to jersey size."
   ],
   "criteria": [
     {
@@ -99,15 +99,15 @@
   "faq": [
     {
       "q": "What file format should the logo be?",
-      "a": "Vector: AI, EPS, SVG or a vector PDF. If you only have a PNG, send the largest one and the designers can rebuild it."
+      "a": "Vector: AI, EPS, SVG or a vector PDF. If a PNG is all you have, send the largest one and the designers can rebuild it."
     },
     {
       "q": "How do I describe a color accurately?",
-      "a": "Use a Pantone, hex or CMYK code. Without one, send a photo of something in the right color and expect a round of adjustment."
+      "a": "Use a Pantone, hex or CMYK code. If you have none, send a photo of something in the right color and expect one round of adjustment."
     },
     {
-      "q": "How many reference jerseys should I send?",
-      "a": "Two or three, with a note on what you like about each."
+      "q": "How many reference jerseys should I include?",
+      "a": "Two or three, each with a note on what you like about it."
     },
     {
       "q": "What does the design cost?",
@@ -115,7 +115,7 @@
     },
     {
       "q": "What if I do not like the first mockup?",
-      "a": "Say what to change. Nothing is produced until you approve a proof."
+      "a": "Say what to change. Production does not start until you approve a proof."
     }
   ],
   "related": [

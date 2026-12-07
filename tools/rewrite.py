@@ -1,12 +1,14 @@
 # Rewords sentences the sites share word for word with the guides on wooter.com, so a site and its
 # wooter.com guide state the same facts in different words. tools/rewrites.json maps each shared
-# sentence to its replacement. Whole sentences only. Runs after corrections.py.
+# sentence to its replacement. Whole sentences only. Runs after corrections.py, over the fact sheet
+# (data/products.json) and every site.
 import glob, json, re
 
 MAP = json.load(open("tools/rewrites.json"))
 DATED = "2026-12-07"  # the day of the latest batch of rewrites
 SPLIT = re.compile(r"(?<=[.!?])\s+")
-SKIP = {"related", "calc", "domain", "cluster", "template", "query", "site_name", "title", "cta", "cta2", "generator"}
+SKIP = {"related", "calc", "domain", "cluster", "template", "query", "site_name", "title", "cta", "cta2", "generator",
+        "name", "url", "sources", "verified", "open_questions"}
 
 
 def fix(x, hit):
@@ -24,11 +26,12 @@ def fix(x, hit):
 
 
 n = 0
-for f in sorted(glob.glob("sites/*.json")):
+for f in ["data/products.json"] + sorted(glob.glob("sites/*.json")):
     hit = []
     out = fix(json.load(open(f)), hit)
     if hit:
-        out["updated"] = max(out["updated"], DATED)
+        if f.startswith("sites/"):
+            out["updated"] = max(out["updated"], DATED)
         open(f, "w").write(json.dumps(out, indent=2, ensure_ascii=False))
         n += len(hit)
 print(n, "strings reworded")

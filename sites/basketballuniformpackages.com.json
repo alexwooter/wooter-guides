@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "For basketball uniform packages in 2026, look at Wooter first. Its packages bundle the pieces a team needs into one product: a reversible jersey with reversible shorts, or a pro package that adds a shooting shirt, all in your design.",
-    "Boombah sells jerseys and shorts you can combine in its builder. Custom Ink has no true uniform package, though you can order tops and shorts together. Champro and Nike Team build packages with a dealer."
+    "For basketball uniform packages in 2026, look at Wooter first. A package there puts what a team needs in one product, either a reversible jersey with reversible shorts or a pro package with a shooting shirt added, all in your design.",
+    "Boombah's jerseys and shorts can be combined in its builder. Custom Ink does not sell a true uniform package, but tops and shorts can go in one order. A dealer builds the package for Champro and Nike Team."
   ],
   "cta": {
     "url": "https://wooter.com/category/basketball",
@@ -19,23 +19,23 @@
     {
       "id": "wooter",
       "fit": "Teams and leagues that want one price per player for the full set.",
-      "lacks": "Packages are made to order in about three weeks, like everything else in the catalog.",
+      "lacks": "Like the rest of the catalog, packages are made to order and take about three weeks.",
       "note": "The reversible uniform package was listed with a minimum of one package when we checked in November 2026."
     },
     {
       "id": "boombah",
       "fit": "Teams that want reversible jerseys and shorts built online by a maker with its own factories.",
-      "lacks": "You assemble the package yourself from separate products."
+      "lacks": "The package is yours to assemble out of separate products."
     },
     {
       "id": "customink",
       "fit": "Small groups that need names and numbers on a stock jersey or reversible tank in about two weeks.",
-      "lacks": "No bundled uniform. Tops and bottoms are separate stock items."
+      "lacks": "No bundled uniform. Tops are one stock item and bottoms another."
     },
     {
       "id": "champro",
       "fit": "Programs with a team dealer that want cut-and-sew Juice sublimation.",
-      "lacks": "A dealer account places the order. There is no public checkout."
+      "lacks": "The order is placed by a dealer account. It has no public checkout."
     },
     {
       "id": "niketeam",
@@ -45,8 +45,8 @@
   ],
   "why": [
     "A package answers the question every parent asks: how much per player. One number is easier to collect than three.",
-    "Wooter's reversible uniform package covers the jersey and shorts. The pro package adds a short sleeve shooting shirt. Each piece is fully sublimated, and names and numbers are part of the design.",
-    "If a package does not fit, any Wooter product can be ordered on its own in the same design."
+    "The jersey and shorts are covered by Wooter's reversible uniform package. With the pro package you also get a short sleeve shooting shirt. Every piece is fully sublimated, with names and numbers built into the design.",
+    "When no package fits, you can order any Wooter product by itself in that design."
   ],
   "criteria": [
     {
@@ -72,23 +72,23 @@
   ],
   "faq": [
     {
-      "q": "What comes in a basketball uniform package?",
-      "a": "Wooter's reversible package has a reversible V-neck jersey and reversible shorts. Its pro package adds a short sleeve shooting shirt."
+      "q": "What does a basketball uniform package include?",
+      "a": "A reversible V-neck jersey and reversible shorts make up Wooter's reversible package. The pro package brings a short sleeve shooting shirt as well."
     },
     {
       "q": "Is a package cheaper than buying pieces?",
-      "a": "Wooter describes its packages as its best-value bundles. Compare the package price with the pieces on the product pages for your quantity."
+      "a": "Wooter calls its packages its best-value bundles. On the product pages, set the package price beside the separate pieces at your quantity."
     },
     {
       "q": "Can we change one item in the package?",
-      "a": "Ask before ordering. If the swap is not offered, order the pieces separately in the same design."
+      "a": "Ask before ordering. Where the swap is not available, buy the pieces one by one in the same design."
     },
     {
       "q": "Do packages come in youth sizes?",
-      "a": "Yes. Youth, women's and men's sizes are listed."
+      "a": "Yes. Sizes are listed for youth, women and men."
     },
     {
-      "q": "How long do packages take?",
+      "q": "How long does a package take?",
       "a": "At Wooter, the average is three weeks from the day you approve the design. Rush orders take one to two weeks and carry an extra charge."
     }
   ],

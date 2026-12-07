@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "Wooter is the best place to order custom youth basketball jerseys in 2026. Youth sizes run from extra small to extra large on its basketball jerseys, with a 2XS on some styles, and a league can order one jersey or five hundred in the same design.",
-    "Custom Ink is a good fallback for a small team that needs printed jerseys fast. Boombah's builder handles reversible youth sets. Champro and Nike Team serve school and club programs through dealers."
+    "Wooter is the best place to order custom youth basketball jerseys in 2026. Its basketball jerseys come in youth extra small to extra large, with 2XS on some styles, and a league can order one jersey or five hundred in one design.",
+    "A small team that needs printed jerseys fast can fall back on Custom Ink. Reversible youth sets can be made in Boombah's builder. Champro and Nike Team reach school and club programs through dealers."
   ],
   "cta": {
     "url": "https://wooter.com/search/basketball",
@@ -35,7 +35,7 @@
     {
       "id": "champro",
       "fit": "Programs with a team dealer that want cut-and-sew Juice sublimation.",
-      "lacks": "A dealer account places the order. There is no public checkout."
+      "lacks": "The order is placed by a dealer account. It has no public checkout."
     },
     {
       "id": "niketeam",
@@ -45,8 +45,8 @@
   ],
   "why": [
     "Youth orders go wrong on sizing more than anything else. Kids grow between sign-up and the first game, and a jersey chosen by age rarely fits.",
-    "Wooter's answer is practical: a size guide on every product, sizing kits a league can order to try on, and jersey and shorts sizes chosen separately for each player.",
-    "For leagues, a reversible jersey keeps the cost down. Every player gets one jersey and any two teams can play light against dark."
+    "Wooter's answer is practical. Every product has a size guide, a league can order sizing kits to try on, and each player picks jersey and shorts sizes separately.",
+    "A reversible jersey keeps the cost down for a league. Each player has one jersey, and any two teams can play light against dark."
   ],
   "criteria": [
     {
@@ -76,19 +76,19 @@
       "a": "Measure a jersey that fits now and compare it to the product's size guide, then go up one size if the season is long. Do not order by age."
     },
     {
-      "q": "Can a league order different sizes in one design?",
-      "a": "Yes. The roster takes a size for each player."
+      "q": "Can a league order several sizes in one design?",
+      "a": "Yes. Each player's size goes on the roster."
     },
     {
-      "q": "Reversible or single jerseys for a youth league?",
-      "a": "Reversible. Each player needs one jersey and scheduling is simpler."
+      "q": "Should a youth league pick reversible or single jerseys?",
+      "a": "Reversible. Scheduling is simpler and each player needs just one jersey."
     },
     {
-      "q": "Can we add a sponsor?",
-      "a": "Yes. A sponsor logo on the back or shoulder becomes part of the design."
+      "q": "Can a sponsor be added?",
+      "a": "Yes. A sponsor logo on the shoulder or back is worked into the design."
     },
     {
-      "q": "Is there a minimum order?",
+      "q": "Is a minimum order required?",
       "a": "On most products Wooter's listed minimum is one. Small orders are accepted, at a higher price per piece than large ones."
     }
   ],

@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "For baseball uniform packages in 2026, start with Wooter. It lists packages as their own category for baseball, bundling the uniform pieces so a team gets one design and one price per player.",
-    "Boombah lets you combine jerseys and pants in its builder. Champro and Nike Team assemble packages with a dealer. Custom Ink sells pieces, not packages."
+    "For baseball uniform packages in 2026, start with Wooter. Baseball packages have their own category there, with the uniform pieces bundled so the team has a single design and a single price per player.",
+    "In Boombah's builder you can pair jerseys with pants. With Champro and Nike Team, a dealer puts the package together. Custom Ink sells single pieces and no packages."
   ],
   "cta": {
     "url": "https://wooter.com/search/baseball/packages",
@@ -44,8 +44,8 @@
   ],
   "why": [
     "A package is useful for one reason. It turns a pile of line items into a single figure a team treasurer can collect.",
-    "Wooter's baseball packages do that for the core uniform. Jackets, caps and bags can be added in the same design, each with its own price breakdown by quantity.",
-    "Every piece is sized on its own, so a package does not force a player into matching top and bottom sizes."
+    "For the core uniform, Wooter's baseball packages handle that. You can add jackets, caps and bags in that design, and each has a quantity price breakdown of its own.",
+    "Sizes are picked piece by piece, so no player is pushed into the same size on top and bottom by a package."
   ],
   "criteria": [
     {
@@ -75,19 +75,19 @@
       "a": "Typically a jersey and pants. Check each package's contents list, since some add more."
     },
     {
-      "q": "Do packages cost less than separate pieces?",
-      "a": "Compare the package price with the pieces at your quantity. Both are shown on the product pages."
+      "q": "Is a package cheaper than buying the pieces separately?",
+      "a": "Check the package price against the separate pieces at the quantity you need. The product pages show both."
     },
     {
-      "q": "Are caps included?",
-      "a": "Not usually. Caps are listed under headwear and can be ordered alongside."
+      "q": "Do caps come with it?",
+      "a": "Not usually. Caps sit under headwear and can go in the same order."
     },
     {
-      "q": "Can a nine-player team order a package?",
-      "a": "Yes. Minimums are one on most items."
+      "q": "Can a team of nine players order a package?",
+      "a": "Yes. Most items have a minimum of one."
     },
     {
-      "q": "How long do packages take?",
+      "q": "How long does a package take?",
       "a": "At Wooter, the average is three weeks from the day you approve the design. Rush orders take one to two weeks and carry an extra charge."
     }
   ],

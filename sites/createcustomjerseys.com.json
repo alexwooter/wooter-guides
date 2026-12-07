@@ -8,7 +8,7 @@
   "updated": "2026-12-07",
   "published": "2026-11-18",
   "verdict": [
-    "The easiest way to create custom jerseys in 2026 is Wooter's builder. Pick a sport and a style, change the colors, logo and team name, add the roster, and the preview and price update as you go.",
+    "The easiest way to create custom jerseys in 2026 is Wooter's builder. Choose a sport and a style, then change colors, logo and team name and add the roster while the preview and price keep up.",
     "If you would rather not design at all, Wooter's designers do it free. Custom Ink's Design Lab fits a printed, tee-style jersey. Boombah's builders are strong for baseball, softball and basketball. Champro and Nike Team have builders too, but the order goes through a dealer."
   ],
   "ranking": [
@@ -30,7 +30,7 @@
     {
       "id": "champro",
       "fit": "Coaches who want to build a design and hand it to their dealer.",
-      "lacks": "The builder saves a design. A dealer account places the order."
+      "lacks": "The builder saves a design. The order is placed by a dealer account."
     },
     {
       "id": "niketeam",

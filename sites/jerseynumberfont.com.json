@@ -5,11 +5,11 @@
   "query": "jersey number font",
   "site_name": "Jersey Number Font",
   "title": "Jersey Number Font (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "The best jersey number font is the one a referee can read from across the field. Block and varsity styles do that best, which is why most teams use them. This page covers the main styles and the rules that limit your choice.",
-    "Pick the number style before the rest of the design. It is the largest thing on the jersey."
+    "The best jersey number font is one a referee can read from the far side of the field. Block and varsity styles are best at that, which explains why most teams use them. This page goes through the main styles and the rules that narrow your choice.",
+    "Choose the number style before you design anything else. Nothing on the jersey is larger."
   ],
   "cta": {
     "url": "https://wooter.com/design-request/products",
@@ -19,13 +19,13 @@
     {
       "h": "The main number styles",
       "list": [
-        "Block: plain, heavy and square. The most legible, and the default in most sports.",
-        "Varsity: block with small serifs or notched corners. The classic school look.",
-        "Outlined block: a block number with a contrasting border. Popular in football and basketball.",
-        "Rounded: softer corners for a modern look. Still readable.",
-        "Stencil: breaks in the strokes for a military feel. Lose some legibility.",
-        "Script: for names and wordmarks, not numbers.",
-        "Custom: drawn for your team. Test it from a distance first."
+        "Block: square, heavy and plain. It is the easiest to read and the default in most sports.",
+        "Varsity: a block number with small serifs or notched corners. The classic school look.",
+        "Outlined block: a block number inside a contrasting border. Popular in football and basketball.",
+        "Rounded: corners are softened for a modern look. Still readable.",
+        "Stencil: strokes are broken for a military feel. Lose some legibility.",
+        "Script: meant for names and wordmarks, not for numbers.",
+        "Custom: a set drawn for your team. First test it from a distance."
       ]
     },
     {
@@ -59,48 +59,48 @@
       "h": "How to choose",
       "list": [
         "Contrast first. Light on dark or dark on light.",
-        "Thick strokes. Thin numbers vanish at distance.",
-        "Test it small. Shrink the mockup on your screen and see if you can still read it.",
-        "Match the name. Use the same family for the player name, or a simple block.",
+        "Thick strokes. At a distance thin numbers vanish.",
+        "Test it small. Shrink the mockup on screen and check that it is still readable.",
+        "Match the name. Set the player name in the same family or in a simple block.",
         "One outline is plenty. Two starts to blur."
       ]
     },
     {
       "h": "Printed, sewn or pressed",
       "list": [
-        "Sublimated: dyed into the fabric. Light, permanent and any color.",
-        "Tackle twill: fabric numbers sewn on. Heavy, traditional and textured.",
-        "Heat pressed: a film applied to the surface. Cheap and quick, but it can crack over time."
+        "Sublimated: the dye goes into the fabric. Permanent, light and open to any color.",
+        "Tackle twill: numbers cut from fabric and sewn on. Textured, traditional and heavy.",
+        "Heat pressed: a film that is applied to the surface. It is cheap and quick, though it can crack with time."
       ]
     }
   ],
   "ranking": [],
   "pub_title": "Numbers done for you",
   "why": [
-    "Wooter's designers set the numbers as part of the free design, and the proof shows them at real proportions before anything is made.",
-    "Tell them your sport and level so the size and style meet your rules."
+    "Numbers are set by Wooter's designers within the free design, and you see them at real proportions on the proof before anything is made.",
+    "Give them your sport and level, and the size and style will meet your rules."
   ],
   "criteria": [],
   "faq": [
     {
-      "q": "What font is used for jersey numbers?",
+      "q": "Which font do jersey numbers use?",
       "a": "Most teams use a block or varsity style. There is no single official font. Leagues regulate size, color and legibility."
     },
     {
-      "q": "How big should jersey numbers be?",
-      "a": "In high school basketball, at least 4 inches on the front and 6 on the back. Other sports and levels differ, so check your rulebook."
+      "q": "What size should jersey numbers be?",
+      "a": "At least 4 inches on the front and 6 on the back in high school basketball. It differs in other sports and levels, so look at your rulebook."
     },
     {
-      "q": "Can jersey numbers have an outline?",
-      "a": "Usually. NFHS basketball allows up to two solid borders of 1/4 inch."
+      "q": "Is an outline allowed on jersey numbers?",
+      "a": "Usually. Up to two solid borders of 1/4 inch are allowed in NFHS basketball."
     },
     {
-      "q": "Why can't basketball players wear 6, 7, 8 or 9?",
-      "a": "Under NFHS rules numbers use only digits 0 through 5, so officials can signal a number with one hand per digit."
+      "q": "Why are 6, 7, 8 and 9 off limits for basketball players?",
+      "a": "NFHS rules limit numbers to the digits 0 through 5, which lets officials signal a number with one hand per digit."
     },
     {
-      "q": "Can I use a script font for numbers?",
-      "a": "It is a poor idea. Script numbers are hard to read at distance and may not meet your rules."
+      "q": "Can numbers be set in a script font?",
+      "a": "That is a poor idea. At a distance script numbers are hard to read, and they may not meet your rules."
     }
   ],
   "related": [

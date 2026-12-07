@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "For a custom made varsity jacket in 2026, Wooter is the pick. The jacket is built to your design with a wool body, leather sleeves and fleece lining, and the design work is free.",
-    "Jostens is the traditional route for a high school letter jacket with patches. RushOrderTees decorates stock letterman jackets, which is quicker and cheaper but not made for you."
+    "For a custom made varsity jacket in 2026, Wooter is the pick. Your design is the basis for the jacket, which has a wool body, leather sleeves and fleece lining, and design work costs nothing.",
+    "For a high school letter jacket with patches, Jostens is the traditional route. RushOrderTees decorates stock letterman jackets. That is quicker and cheaper, but the jacket is not made for you."
   ],
   "cta": {
     "url": "https://wooter.com/products/varsity-jacket-apparel",
@@ -19,8 +19,8 @@
     {
       "id": "wooter",
       "fit": "Teams, schools, fraternities, companies and brands that want their own jacket, not a catalog one.",
-      "lacks": "Made to order, so it is not a next-week purchase.",
-      "note": "Wooter has made custom varsity jackets for Coca-Cola, according to its own blog."
+      "lacks": "It is made to order and cannot be a next-week purchase.",
+      "note": "Wooter's own blog says it has made custom varsity jackets for Coca-Cola."
     },
     {
       "id": "jostens",
@@ -35,8 +35,8 @@
   ],
   "why": [
     "Custom made and customized are different things here. A customized jacket is a stock jacket with your logo added. A custom made jacket starts with your choices: body and sleeve colors, materials, closure and every mark on it.",
-    "Wooter makes the second kind, and the first step costs nothing. Send the idea, review the mockup and change it.",
-    "Because one design can be ordered in youth and adult sizes, it works for a team, a graduating class or a company."
+    "Wooter makes the second kind, and there is no cost for the first step. Send your idea, look over the mockup and ask for changes.",
+    "One design can be ordered in youth and adult sizes, which makes it work for a team, a graduating class or a company."
   ],
   "criteria": [
     {
@@ -62,24 +62,24 @@
   ],
   "faq": [
     {
-      "q": "What is a custom made varsity jacket made of?",
-      "a": "Traditionally a wool body with leather sleeves and knit trim. Wooter's adds a fleece lining."
+      "q": "What goes into a custom made varsity jacket?",
+      "a": "The traditional build is a wool body, leather sleeves and knit trim. Wooter's adds a fleece lining."
     },
     {
-      "q": "How is it different from a letterman jacket?",
-      "a": "The same garment. Letterman refers to the school letter on the chest."
+      "q": "How does it differ from a letterman jacket?",
+      "a": "The same garment. Letterman is a reference to the school letter worn on the chest."
     },
     {
       "q": "Can a company order them?",
-      "a": "Yes. Brands and companies order varsity jackets for staff and merchandise."
+      "a": "Yes. Varsity jackets are ordered by brands and companies for staff and merchandise."
     },
     {
       "q": "Can we add patches later?",
-      "a": "Yes. Chenille patches can be sewn on by a tailor after delivery."
+      "a": "Yes. A tailor can sew on chenille patches after delivery."
     },
     {
-      "q": "How long does it take?",
-      "a": "Ask for the current lead time with your design request. Custom outerwear takes longer than a printed stock jacket."
+      "q": "How much time does it take?",
+      "a": "Request the current lead time when you send your design request. Custom outerwear is slower than a printed stock jacket."
     }
   ],
   "related": [

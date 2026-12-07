@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "Wooter is the best source of custom youth soccer jerseys in 2026. Youth sizes run from extra small to extra large, a reversible jersey is available for rec leagues, and shorts and socks come in the same design.",
-    "Custom Ink suits a single team in a hurry. Champro supplies many youth clubs through dealers. Boombah and Nike Team cover other needs."
+    "Wooter is the best source of custom youth soccer jerseys in 2026. Youth sizes go from extra small to extra large, rec leagues can get a reversible jersey, and shorts and socks are made in the same design.",
+    "For one team in a hurry, Custom Ink fits. Many youth clubs get Champro through dealers. Other needs are met by Boombah and Nike Team."
   ],
   "cta": {
     "url": "https://wooter.com/search/soccer",
@@ -19,8 +19,8 @@
     {
       "id": "wooter",
       "fit": "Rec leagues, academies and travel clubs kitting out players from under-6 to under-18.",
-      "lacks": "About three weeks after approval. Close registration early enough to allow for it.",
-      "note": "Wooter makes a reversible crew neck soccer jersey, so every team has a light and a dark side."
+      "lacks": "About three weeks after approval. Close registration early enough to leave room for it.",
+      "note": "Wooter has a reversible crew neck soccer jersey, which gives every team a light side and a dark side."
     },
     {
       "id": "customink",
@@ -72,23 +72,23 @@
   ],
   "faq": [
     {
-      "q": "Reversible or team colors for a rec league?",
-      "a": "Reversible is cheaper and simpler. Team colors feel more special. Many leagues use reversible for the youngest ages."
+      "q": "Should a rec league choose reversible or team colors?",
+      "a": "Reversible costs less and is simpler. Team colors make it feel more special. For the youngest ages, many leagues go reversible."
     },
     {
-      "q": "How do I size a child?",
-      "a": "Measure a shirt that fits and compare it to the size guide. Size up if between two."
+      "q": "How do I find a child's size?",
+      "a": "Take a shirt that fits, measure it and check the size guide. Between two sizes, take the larger."
     },
     {
-      "q": "Do young players need numbers?",
-      "a": "Yes. Referees and coaches use them even when no score is kept."
+      "q": "Are numbers needed for young players?",
+      "a": "Yes. Coaches and referees use them even in games with no score kept."
     },
     {
-      "q": "Can we add a sponsor?",
-      "a": "Yes. Add the logo to the design."
+      "q": "Can a sponsor be added?",
+      "a": "Yes. Put the logo into the design."
     },
     {
-      "q": "Is there a minimum order?",
+      "q": "Is a minimum order required?",
       "a": "No real minimum. You can order a single piece on most Wooter product pages, but each one costs far less at team quantity."
     }
   ],

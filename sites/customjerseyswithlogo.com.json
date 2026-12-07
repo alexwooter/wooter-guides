@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "For custom jerseys with your logo in 2026, order from Wooter. The logo is sublimated into the jersey at any size and in any number of colors, and if your file is poor, the designers rebuild it for free.",
-    "Custom Ink prints a logo on stock jerseys and is quick. Boombah places logos in its builders. Champro and Nike Team add logos through their dealers."
+    "For custom jerseys with your logo in 2026, order from Wooter. Sublimation puts the logo into the jersey at any size and with any number of colors, and the designers rebuild a poor file for free.",
+    "Custom Ink is quick and prints your logo on stock jerseys. Logos are placed in Boombah's builders. Logos at Champro and Nike Team are added through their dealers."
   ],
   "cta": {
     "url": "https://wooter.com/design-request/products",
@@ -43,9 +43,9 @@
     }
   ],
   "why": [
-    "Most logo problems are file problems. A logo saved from a website is a few hundred pixels wide. Printed across a chest it turns to mush.",
-    "Send a vector file if one exists: AI, EPS, SVG or PDF. If it does not, send the largest image you have and ask for it to be redrawn.",
-    "Then decide where it goes. Left chest for a crest, center chest for a wordmark, sleeve or back for a sponsor."
+    "Most logo problems are file problems. Save a logo from a website and it is a few hundred pixels wide. Printed across a chest it turns to mush.",
+    "If a vector file exists, send it: AI, EPS, SVG or PDF. If not, send your largest image and ask to have it redrawn.",
+    "Then decide where it goes. A crest goes on the left chest, a wordmark on the center chest, a sponsor on the sleeve or back."
   ],
   "criteria": [
     {
@@ -88,7 +88,7 @@
     },
     {
       "q": "How many colors can the logo have?",
-      "a": "As many as you like on a sublimated jersey."
+      "a": "On a sublimated jersey, as many as you want."
     }
   ],
   "related": [

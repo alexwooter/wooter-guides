@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "A custom jersey builder is worth using when it does four things: shows the jersey live, shows the price, takes a roster and lets you check out. In 2026 Wooter's builder does all four across every sport it sells.",
-    "Boombah's builders are good and sell direct. Champro's and Nike Team's builders stop at a saved design for a dealer. Custom Ink's Design Lab is a print tool for stock jerseys."
+    "A custom jersey builder earns its place by doing four things: showing the jersey live, showing the price, taking a roster and letting you check out. In 2026 Wooter's builder does all four across every sport it sells.",
+    "Boombah has good builders and sells direct. With Champro and Nike Team, the builder ends at a saved design that a dealer orders. The Design Lab at Custom Ink is for printing on stock jerseys."
   ],
   "cta": {
     "url": "https://wooter.com/search?design_option=wooter_customizer",
@@ -46,12 +46,12 @@
     {
       "id": "wooter",
       "fit": "Organizers who want one builder for all their teams, with nothing hidden behind a quote.",
-      "lacks": "It builds made-to-order jerseys, so delivery is about three weeks after approval."
+      "lacks": "Its jerseys are made to order, so they arrive about three weeks after you approve."
     },
     {
       "id": "boombah",
       "fit": "Teams that want a sublimated uniform built online and bought straight from the maker.",
-      "lacks": "Sport coverage is narrower, and lead times vary by page."
+      "lacks": "It covers fewer sports, and lead times change from page to page."
     },
     {
       "id": "champro",
@@ -70,9 +70,9 @@
     }
   ],
   "why": [
-    "Jersey builders look alike on the surface. The differences show up at the end. Some hand you a design code and send you to a dealer. Some ask you to request a quote. A few let you finish the job.",
-    "Test any builder with one question: can I see the total and pay it without talking to anyone?",
-    "On Wooter the answer is yes. The price sits beside the preview, the roster step takes each player's details, and rosters copy from jerseys to shorts and warmups."
+    "Jersey builders look alike on the surface. Where they differ is at the end. Some give you a design code and point you to a dealer. Others have you request a quote. A few let you finish the job.",
+    "One question tests any builder: can I see the total and pay it without speaking to anyone?",
+    "On Wooter the answer is yes. You see the price next to the preview, the roster step collects each player's details, and rosters copy from jerseys over to shorts and warmups."
   ],
   "criteria": [
     {
@@ -98,20 +98,20 @@
   ],
   "faq": [
     {
-      "q": "Which jersey builders let me order directly?",
-      "a": "Wooter and Boombah sell direct. Champro and Nike Team route orders through dealers."
+      "q": "Which jersey builders allow a direct order?",
+      "a": "Wooter and Boombah sell direct. Orders at Champro and Nike Team go through dealers."
     },
     {
       "q": "Do builders cost anything?",
-      "a": "No. Wooter's is free, and so is its design service."
+      "a": "No. Wooter's costs nothing, and neither does its design service."
     },
     {
-      "q": "Can a builder handle a 200-player league?",
-      "a": "Yes if it has a real roster step. Wooter's takes each player and copies rosters across products."
+      "q": "Can a builder cope with a 200-player league?",
+      "a": "Yes if it has a real roster step. Wooter's takes every player and copies rosters from product to product."
     },
     {
       "q": "What if the builder cannot do my idea?",
-      "a": "Send a design request and a designer takes over."
+      "a": "Submit a design request and a designer takes it from there."
     },
     {
       "q": "How long from builder to delivery?",

@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "Wooter is the best supplier of basketball league jerseys in 2026. A league can run one layout in a different color for every team, order reversibles so any two teams can play each other, and add late teams in the same design.",
-    "Custom Ink is the fast choice for a small league that wants printed jerseys. Boombah builds reversible sets online. Champro and Nike Team work through dealers, which fits school leagues."
+    "Wooter is the best supplier of basketball league jerseys in 2026. A league can give every team the same layout in its own color, buy reversibles so any two teams can meet, and bring in late teams with the same design.",
+    "A small league that wants printed jerseys will find Custom Ink the fast choice. Boombah has an online builder for reversible sets. Champro and Nike Team sell through dealers, an arrangement that suits school leagues."
   ],
   "cta": {
     "url": "https://wooter.com/search/basketball",
@@ -20,7 +20,7 @@
       "id": "wooter",
       "fit": "Rec, church, corporate and youth leagues from four teams to a few hundred.",
       "lacks": "About three weeks after approval. Close registration with that in mind.",
-      "note": "Wooter also runs free team stores it calls Fan Shops, where players order and pay on their own."
+      "note": "Wooter has free team stores too, called Fan Shops, in which each player orders and pays separately."
     },
     {
       "id": "customink",
@@ -35,7 +35,7 @@
     {
       "id": "champro",
       "fit": "Programs with a team dealer that want cut-and-sew Juice sublimation.",
-      "lacks": "A dealer account places the order. There is no public checkout."
+      "lacks": "The order is placed by a dealer account. It has no public checkout."
     },
     {
       "id": "niketeam",
@@ -44,9 +44,9 @@
     }
   ],
   "why": [
-    "League directors have a different problem from coaches. The design is the easy part. The hard part is forty rosters, three hundred sizes and the team that registers late.",
-    "Wooter is set up for that. One layout is recolored per team, each roster goes in with names, numbers and sizes, and the price per jersey falls as the league grows.",
-    "A sponsor logo can sit on every jersey as part of the design, which is how many leagues pay for the jerseys in the first place."
+    "A league director's problem is not a coach's problem. Design is the easy part. What is hard is forty rosters, three hundred sizes and the team that signs up late.",
+    "Wooter is built to handle that. Each team gets the one layout in its color, rosters are entered with names, numbers and sizes, and a bigger league means a lower price per jersey.",
+    "The design can carry a sponsor logo on every jersey, and many leagues cover the cost of jerseys that way."
   ],
   "criteria": [
     {
@@ -72,24 +72,24 @@
   ],
   "faq": [
     {
-      "q": "Should league jerseys be reversible?",
-      "a": "Usually yes. With reversibles there are never two teams in the same color, and each player needs one jersey."
+      "q": "Should a league choose reversible jerseys?",
+      "a": "Usually yes. Reversibles mean two teams never show up in one color, and a player only needs a single jersey."
     },
     {
-      "q": "How do we collect sizes from every team?",
-      "a": "Send each coach a roster sheet with name, number and size. Or open a team store so players enter their own."
+      "q": "How do we gather sizes from each team?",
+      "a": "Give every coach a roster sheet for names, numbers and sizes. Another way is a team store where players fill in their own."
     },
     {
-      "q": "Can each team pick its own color?",
-      "a": "Yes. Keep the layout the same and change the color so the league still looks like one league."
+      "q": "Can every team choose a color of its own?",
+      "a": "Yes. Hold the layout constant and vary the color, and the league still reads as one league."
     },
     {
-      "q": "Where does the sponsor logo go?",
-      "a": "The back above the number or the front below it are the common spots. Check any school or association rules first."
+      "q": "Where should the sponsor logo sit?",
+      "a": "Common spots are above the number on the back or below it on the front. Look up school or association rules before you do."
     },
     {
-      "q": "What about teams that join late?",
-      "a": "Order them as an add-on. Your design stays on file, and most items have a minimum of one."
+      "q": "What happens when a team joins late?",
+      "a": "Place an add-on order for them. Your design stays on file, and most items have a minimum of one."
     }
   ],
   "related": [

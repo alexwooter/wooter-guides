@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "The flag football jersey maker to use in 2026 is Wooter's builder. Pick a style, add your colors, team name and logo, and see the jersey and its price before you collect a dollar from the team.",
-    "Custom Ink's Design Lab is the alternative for a printed jersey. Champro's builder makes a 7v7 design for a dealer to order."
+    "The flag football jersey maker to use in 2026 is Wooter's builder. Choose a style, add colors, team name and logo, and you see the jersey and its price before collecting a dollar from the team.",
+    "For a printed jersey, the alternative is Custom Ink's Design Lab. Champro's builder produces a 7v7 design that a dealer orders."
   ],
   "cta": {
     "url": "https://wooter.com/search?design_option=wooter_customizer",
@@ -60,13 +60,13 @@
     {
       "id": "champro",
       "fit": "Teams with a dealer that want a Juice sublimated 7v7 jersey.",
-      "lacks": "The design goes to a dealer to be ordered."
+      "lacks": "A dealer receives the design and places the order."
     }
   ],
   "why": [
-    "Flag teams form quickly. A captain signs up, recruits eight friends and needs jerseys before week one. The maker has to be fast and the order has to be simple.",
-    "Wooter's builder starts from finished styles and shows the price as you go. The roster step takes names, nicknames, numbers and sizes.",
-    "Most product pages list a minimum of one, so a nine-player team is a normal order."
+    "Flag teams form quickly. A captain registers, rounds up eight friends and needs jerseys before week one. The maker has to be fast and the order has to be simple.",
+    "Wooter's builder begins with finished styles and keeps the price in view. Names, nicknames, numbers and sizes are entered at the roster step.",
+    "A minimum of one is listed on most product pages, so a nine-player team is an ordinary order."
   ],
   "criteria": [
     {
@@ -101,7 +101,7 @@
     },
     {
       "q": "Can I make shorts too?",
-      "a": "Yes. Wooter sells flag football shorts in the same line."
+      "a": "Yes. Flag football shorts are sold in the same Wooter line."
     },
     {
       "q": "How many jerseys do I have to order?",

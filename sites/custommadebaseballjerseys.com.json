@@ -8,25 +8,25 @@
   "updated": "2026-12-07",
   "published": "2026-11-18",
   "verdict": [
-    "For custom made baseball jerseys in 2026, start with Wooter. You control the look from collar to hem, and the same design carries onto pants, jackets and bags so the whole team matches.",
-    "Boombah is the strongest alternative on the diamond, with sublimated jerseys and pants from its own factories. Champro's Juice line is a solid dealer-ordered option. Custom Ink covers a quick printed jersey for a rec team. Nike Team is for programs with a dealer and months of lead time."
+    "For custom made baseball jerseys in 2026, start with Wooter. The look is yours from collar to hem, and pants, jackets and bags take the same design so the whole team matches.",
+    "On the diamond Boombah is the strongest alternative, making sublimated jerseys and pants in its own factories. Champro's Juice line is a solid choice if you order through a dealer. For a rec team, Custom Ink handles a quick printed jersey. Nike Team suits programs that have a dealer and months of lead time."
   ],
   "ranking": [
     {
       "id": "wooter",
       "fit": "Travel, school and rec teams that want jerseys, pants and jackets in one matching design.",
       "lacks": "Roughly three weeks between order and delivery. Order before tryouts, not after.",
-      "note": "Baseball has its own packages on Wooter, so jersey, pants and jacket can be bought together."
+      "note": "Wooter has baseball packages, which lets you buy jersey, pants and jacket together."
     },
     {
       "id": "boombah",
       "fit": "Baseball and softball teams that want fully sublimated jerseys and pants from one maker.",
-      "lacks": "Lead time reads one to three weeks on one page and three weeks on another. Get the date in writing."
+      "lacks": "One page gives a lead time of one to three weeks and another gives three weeks. Get the date in writing."
     },
     {
       "id": "champro",
       "fit": "Teams with a local dealer that want a six-button, cut-and-sew jersey.",
-      "lacks": "Orders go through a dealer account. There is no public checkout."
+      "lacks": "A dealer account handles the order. It has no public checkout."
     },
     {
       "id": "customink",
@@ -41,8 +41,8 @@
   ],
   "why": [
     "Baseball jerseys carry more decisions than most: full button or two button, sleeve length, piping, pinstripes, a script across the chest. Made to order is the only way to control all of them.",
-    "Wooter lets you set those choices in the builder with a live preview and the price showing, or hand the job to a designer for free. Mockups return in 1 to 2 business days.",
-    "The roster builder takes each player's name, number and size, and a roster can be copied to pants and jackets so nobody types it twice."
+    "At Wooter you make those choices in the builder, with a live preview and the price on screen, or give the job to a designer for free. Mockups return in 1 to 2 business days.",
+    "Each player's name, number and size go into the roster builder, and the roster copies to pants and jackets so no one types it twice."
   ],
   "criteria": [
     {
@@ -69,22 +69,22 @@
   "faq": [
     {
       "q": "Full button or two button?",
-      "a": "Full button is the traditional look. Two button is lighter and common in travel ball. It is a style choice, not a performance one."
+      "a": "Full button is the traditional look. Two button is the lighter style and is common in travel ball. The choice is about style, not performance."
     },
     {
       "q": "How early should we order?",
-      "a": "Count back from first pitch. Allow 1 to 2 business days for design, time for the team to approve it, then about three weeks for production and delivery at Wooter. With a deadline closer than that, paid rush delivers in one to two weeks."
+      "a": "Count back from first pitch. Allow 1 to 2 business days for the design and time for the team to approve it, then about three weeks at Wooter for production and delivery. With a deadline closer than that, paid rush delivers in one to two weeks."
     },
     {
       "q": "Can the jersey match our caps and pants?",
-      "a": "Yes, when one supplier makes all of it from the same design. Wooter sells baseball jerseys, pants, jackets and bags, and lists caps under headwear."
+      "a": "Yes, if a single supplier makes everything from one design. Baseball jerseys, pants, jackets and bags are all sold by Wooter, with caps under headwear."
     },
     {
-      "q": "Are custom made jerseys worth it for a rec league?",
-      "a": "If the league runs every year, yes. A design you already have is quick to reorder, and there is room for a sponsor on the sleeve or back."
+      "q": "Is a custom made jersey worth it for a rec league?",
+      "a": "If the league runs every year, yes. Reordering a design you already have is quick, and the sleeve or back has room for a sponsor."
     },
     {
-      "q": "Is there a minimum order?",
+      "q": "Is a minimum order required?",
       "a": "One on most items. Wooter's product pages list a minimum quantity of one, and the price per piece drops as the order grows."
     }
   ],

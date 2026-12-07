@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "For wholesale basketball uniforms in 2026, Wooter is the pick because its volume pricing is published. Every product page has a price breakdown by quantity, running from a single piece up to 1,000 and more, so a league or reseller can see the per-uniform cost before talking to anyone.",
-    "Boombah also sells direct with quantity breaks. Champro is the traditional wholesale route through team dealers. Custom Ink discounts by quantity on printed stock. Nike Team prices through dealers."
+    "For wholesale basketball uniforms in 2026, Wooter is the pick because its volume pricing is published. Each product page breaks the price down by quantity, from a single piece to 1,000 and more, so a league or reseller sees the per-uniform cost without talking to anyone.",
+    "Boombah sells direct too, with quantity breaks. The traditional wholesale route is Champro, through team dealers. Custom Ink gives quantity discounts on printed stock. Nike Team's prices come from dealers."
   ],
   "cta": {
     "url": "https://wooter.com/search/basketball",
@@ -19,7 +19,7 @@
     {
       "id": "wooter",
       "fit": "Leagues, tournaments, schools and resellers ordering dozens to thousands of uniforms.",
-      "lacks": "Custom production means about three weeks. There is no warehouse of blanks to ship tomorrow.",
+      "lacks": "Custom production takes about three weeks. No warehouse of blanks is waiting to ship tomorrow.",
       "note": "The price drops with volume. In November 2026 its basketball uniform package was $85.48 each for 10 to 25, $56.23 for 251 to 500 and $30.58 at 1,001 or more."
     },
     {
@@ -30,7 +30,7 @@
     {
       "id": "champro",
       "fit": "Dealers and programs buying the traditional wholesale way.",
-      "lacks": "A dealer account places the order. There is no public checkout."
+      "lacks": "The order is placed by a dealer account. It has no public checkout."
     },
     {
       "id": "customink",
@@ -45,8 +45,8 @@
   ],
   "why": [
     "Wholesale used to mean a dealer in the middle and a price you learned by asking. For custom uniforms that is changing, because sublimated uniforms are made to order and the maker can sell direct.",
-    "Wooter publishes the breakdown. Open a product, look at the quantity tiers, and you can budget a 40-team league in a few minutes. The design is free at any size.",
-    "For big orders the roster matters as much as the price. Wooter's roster step takes every player's name, number and size, and rosters copy between products."
+    "Wooter publishes the breakdown. Open a product and read the quantity tiers, and a 40-team league can be budgeted in a few minutes. The design is free at any size.",
+    "On a big order the roster matters as much as the price does. Every player's name, number and size go in at Wooter's roster step, and rosters copy from one product to another."
   ],
   "criteria": [
     {
@@ -73,7 +73,7 @@
   "faq": [
     {
       "q": "How many uniforms count as wholesale?",
-      "a": "There is no fixed line. Pricing falls in steps as quantity rises, so check the tiers on the product page for your number."
+      "a": "There is no fixed line. The price drops in steps as quantity goes up, so look at the tiers on the product page for your number."
     },
     {
       "q": "Do I need a reseller account?",
@@ -81,11 +81,11 @@
     },
     {
       "q": "Can each team have its own colors?",
-      "a": "Yes. A league can run one layout in different colors per team. Ask how that affects the quantity tier."
+      "a": "Yes. A league can use a single layout with different colors for each team. Ask how that affects the quantity tier."
     },
     {
       "q": "How do reorders work?",
-      "a": "The design is on file, so adding uniforms later is a new roster against the same design."
+      "a": "Because the design is on file, more uniforms later means a new roster on the same design."
     },
     {
       "q": "What is the lead time on a large order?",

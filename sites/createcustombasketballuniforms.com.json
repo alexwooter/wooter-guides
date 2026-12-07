@@ -8,7 +8,7 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "The simplest way to create custom basketball uniforms in 2026 is to let Wooter's designers do it. Fill in a free design request with your team name, colors and logo, and a mockup of the jersey and shorts comes back in 1 to 2 business days. You pay only when you order.",
+    "The simplest way to create custom basketball uniforms in 2026 is to let Wooter's designers do it. A free design request asks for your team name, colors and logo, and the jersey and shorts mockup is back in 1 to 2 business days. Nothing is charged until you order.",
     "If you want hands on the controls, Wooter's builder and Boombah's builder both let you create a set yourself. Custom Ink suits a printed jersey. Champro and Nike Team create through dealers."
   ],
   "cta": {
@@ -62,7 +62,7 @@
     {
       "id": "champro",
       "fit": "Programs with a team dealer that want cut-and-sew Juice sublimation.",
-      "lacks": "A dealer account places the order. There is no public checkout."
+      "lacks": "The order is placed by a dealer account. It has no public checkout."
     },
     {
       "id": "niketeam",
@@ -115,7 +115,7 @@
       "a": "Yes. Wooter sells shooting shirts, warmup jackets and hoodies that take the same design."
     },
     {
-      "q": "Is there a minimum order?",
+      "q": "Is a minimum order required?",
       "a": "One on most items. Wooter's product pages list a minimum quantity of one, and the price per piece drops as the order grows."
     }
   ],

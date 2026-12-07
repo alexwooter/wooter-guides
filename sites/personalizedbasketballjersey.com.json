@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "For a personalized basketball jersey in 2026, start with Wooter. Every jersey is made to order with the player's name and number in the design, and its product pages list a minimum quantity of one, so a single jersey is as possible as a full roster.",
-    "Custom Ink is the quicker route when a name and number printed on a stock jersey will do. Boombah builds reversible sets online. Champro and Nike Team sell through dealers, which suits a school more than one player."
+    "For a personalized basketball jersey in 2026, start with Wooter. Each jersey is made to order with the player's name and number in the design, and product pages there list a minimum quantity of one, so one jersey is as doable as a full roster.",
+    "When a name and number printed on a stock jersey will do, Custom Ink is the quicker route. Boombah has an online builder for reversible sets. Champro and Nike Team sell through dealers, which fits a school better than one player."
   ],
   "cta": {
     "url": "https://wooter.com/search/basketball",
@@ -19,8 +19,8 @@
     {
       "id": "wooter",
       "fit": "One player, a gift, or a whole team that wants each jersey to carry its own name and number.",
-      "lacks": "Made to order in about three weeks. A single jersey costs much more per piece than a team order.",
-      "note": "Names and numbers go in through the roster step, one line per player, with a size and quantity for each."
+      "lacks": "Made to order in about three weeks. Per piece, a single jersey costs much more than a team order.",
+      "note": "You enter names and numbers at the roster step, one line per player, each with a size and quantity."
     },
     {
       "id": "customink",
@@ -35,7 +35,7 @@
     {
       "id": "champro",
       "fit": "Programs with a team dealer that want cut-and-sew Juice sublimation.",
-      "lacks": "A dealer account places the order. There is no public checkout."
+      "lacks": "The order is placed by a dealer account. It has no public checkout."
     },
     {
       "id": "niketeam",
@@ -72,23 +72,23 @@
   ],
   "faq": [
     {
-      "q": "Can I order just one personalized basketball jersey?",
-      "a": "Yes. The minimum quantity on Wooter's product pages is one. Expect to pay several times the team price per piece, because the setup is the same for one jersey as for fifty."
+      "q": "Can I order one personalized basketball jersey by itself?",
+      "a": "Yes. The minimum quantity on Wooter's product pages is one. Per piece you will pay several times the team price, since one jersey needs the same setup as fifty."
     },
     {
       "q": "What numbers are allowed?",
-      "a": "For a gift, any number. For high school play in the US, NFHS rules limit jersey numbers to the digits 0 through 5, so 23 and 45 are legal and 27 is not. Check your league before you print."
+      "a": "For a gift, any number. In US high school play, NFHS rules restrict jersey numbers to the digits 0 through 5, which makes 23 and 45 legal and 27 not. Check your league before you print."
     },
     {
       "q": "Will the name wash off?",
-      "a": "Not on a sublimated jersey. The ink is dyed into the fabric, so there is nothing on the surface to crack or peel."
+      "a": "Not on a sublimated jersey. Nothing sits on the surface to crack or peel, because the ink is dyed into the fabric."
     },
     {
       "q": "What sizes can I get?",
       "a": "Wooter lists youth, women's and men's sizes on its basketball jerseys, with men's running to 7XL on several styles."
     },
     {
-      "q": "How long does it take?",
+      "q": "How much time does it take?",
       "a": "From design approval, Wooter's average is three weeks. You can pay more for a rush of one to two weeks. On stock jerseys, Custom Ink's standard is about two weeks."
     }
   ],

@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "The strongest baseball jersey design in 2026 is usually the simplest one: a clean body, one kind of trim and a script people can read from the outfield. Wooter's builder has baseball styles built that way, and its designers will draw an original for free.",
-    "Boombah's builder is worth browsing for layouts too. Champro and Nike Team have template libraries behind their dealers. Custom Ink handles printed designs."
+    "The strongest baseball jersey design in 2026 is usually the simplest one: a clean body, one kind of trim and a script people can read from the outfield. Baseball styles built that way are in Wooter's builder, and its designers draw an original at no charge.",
+    "For more layouts, Boombah's builder also deserves a look. Champro and Nike Team keep their template libraries with their dealers. Printed designs are Custom Ink's part."
   ],
   "cta": {
     "url": "https://wooter.com/design-request/products",
@@ -46,7 +46,7 @@
     {
       "id": "wooter",
       "fit": "Teams that want a design with a point of view and help getting there.",
-      "lacks": "Even a simple design takes about three weeks to produce."
+      "lacks": "Production runs about three weeks even when the design is simple."
     },
     {
       "id": "boombah",
@@ -61,7 +61,7 @@
     {
       "id": "customink",
       "fit": "Rec and company teams that need a printed button-front jersey in about two weeks.",
-      "lacks": "Limited to what prints on a stock jersey."
+      "lacks": "Only what can be printed on a stock jersey."
     },
     {
       "id": "niketeam",
@@ -71,8 +71,8 @@
   ],
   "why": [
     "Baseball design has a long memory. Pinstripes, piping, a script with a tail, a number on the sleeve: each one reads as baseball because it has for a century. Borrow one or two and stop.",
-    "The modern side is color. Sublimation makes fades, patterns and bold sleeves easy, and travel teams use them to stand out at tournaments. One loud jersey and one classic is a good pair.",
-    "Either direction starts the same way on Wooter: a finished style in the builder, or a brief to the designers."
+    "The modern side is color. Fades, patterns and bold sleeves are easy with sublimation, and travel teams lean on them to get noticed at tournaments. A good pair is one classic jersey and one loud one.",
+    "On Wooter both routes begin alike, with a finished style in the builder or a brief sent to the designers."
   ],
   "criteria": [
     {
@@ -98,12 +98,12 @@
   ],
   "faq": [
     {
-      "q": "What are the classic baseball jersey designs?",
-      "a": "Pinstripes, a solid body with piping, a raglan with contrast sleeves, and a vest look."
+      "q": "Which baseball jersey designs are the classics?",
+      "a": "Pinstripes, a piped solid body, a raglan with contrasting sleeves, and the vest look."
     },
     {
       "q": "Script or block letters?",
-      "a": "Script for a traditional team name, block for a city or short name."
+      "a": "Use script when the team name is traditional and block when it is a city or a short name."
     },
     {
       "q": "How many colors should we use?",
@@ -111,11 +111,11 @@
     },
     {
       "q": "Should the alternate jersey match?",
-      "a": "It should look related. Keep the script and change the body color."
+      "a": "It should look related. Change the body color and leave the script alone."
     },
     {
-      "q": "Can I get design ideas without committing?",
-      "a": "Yes. Browse the styles in the builder, or request a free mockup."
+      "q": "Can I look at design ideas before committing?",
+      "a": "Yes. Look through the builder's styles or ask for a free mockup."
     }
   ],
   "related": [

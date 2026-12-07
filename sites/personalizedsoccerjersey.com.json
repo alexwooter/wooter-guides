@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "For a personalized soccer jersey in 2026, order from Wooter. The jersey is made with your name and number in the design, in any colors, and the minimum on its product pages is one.",
-    "Custom Ink is faster if a printed name on a stock jersey will do. Champro and Nike Team personalize through dealers, which makes sense for clubs more than individuals. Boombah has an online builder for sublimated jerseys."
+    "For a personalized soccer jersey in 2026, order from Wooter. Your name and number are in the jersey's design, in any colors, and product pages there list a minimum of one.",
+    "If a printed name on a stock jersey will do, Custom Ink is faster. Champro and Nike Team personalize through dealers, which suits clubs more than individuals. Boombah has an online builder for sublimated jerseys."
   ],
   "cta": {
     "url": "https://wooter.com/search/soccer",
@@ -19,8 +19,8 @@
     {
       "id": "wooter",
       "fit": "A player, a parent buying a gift, or a team that wants each jersey named and numbered.",
-      "lacks": "About three weeks after approval. One jersey costs much more per piece than a team order.",
-      "note": "The more you order, the less each jersey costs. In November 2026 Wooter's crew neck soccer jersey was $43.74 for 1 to 9 pieces, $41.24 for 10 to 25 and $14.99 at 1,001 or more."
+      "lacks": "About three weeks after approval. Per piece, one jersey costs much more than a team order.",
+      "note": "Each jersey costs less the more you order. In November 2026 Wooter's crew neck soccer jersey was $43.74 for 1 to 9 pieces, $41.24 for 10 to 25 and $14.99 at 1,001 or more."
     },
     {
       "id": "customink",
@@ -77,7 +77,7 @@
     },
     {
       "q": "Can I copy a professional club's jersey?",
-      "a": "No. Club crests and sponsor marks are trademarks. Use your own design, colors and name."
+      "a": "No. Club crests and sponsor marks are protected trademarks. Use your own design, colors and name."
     },
     {
       "q": "What goes on the back?",
@@ -85,10 +85,10 @@
     },
     {
       "q": "Is it the same quality as a team order?",
-      "a": "Yes. It is made the same way as a full team order."
+      "a": "Yes. It is made exactly as a full team order is."
     },
     {
-      "q": "How long does it take?",
+      "q": "How much time does it take?",
       "a": "Around three weeks after design approval. When the date is close, Wooter can rush an order in one to two weeks for a fee."
     }
   ],

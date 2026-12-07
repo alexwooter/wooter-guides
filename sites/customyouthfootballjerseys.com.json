@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "Wooter is the best supplier of custom youth football jerseys in 2026. Jerseys come in youth sizes from 2XS to XL, packages pair them with pants, and sizing kits let a league fit players over pads before the order goes in.",
-    "Champro is the long-standing dealer option for youth leagues. Custom Ink covers flag and club teams. Nike Team is for school programs with a dealer."
+    "Wooter is the best supplier of custom youth football jerseys in 2026. Youth jersey sizes go from 2XS to XL, packages add pants, and a league can use sizing kits to fit players over pads before it orders.",
+    "For youth leagues, Champro is the long-standing dealer option. Flag and club teams are covered by Custom Ink. Nike Team is for school programs that have a dealer."
   ],
   "cta": {
     "url": "https://wooter.com/search/football",
@@ -19,8 +19,8 @@
     {
       "id": "wooter",
       "fit": "Youth leagues and middle schools that want game jerseys, pants and a matching away set.",
-      "lacks": "About three weeks after approval. Order after the draft, well before the first game.",
-      "note": "Packages include a jersey with pants, a home and away set, and a uniform with integrated pads."
+      "lacks": "About three weeks after approval. Place the order after the draft and well ahead of the first game.",
+      "note": "The packages are a jersey with pants, a home and away set, and a uniform with integrated pads."
     },
     {
       "id": "champro",
@@ -40,8 +40,8 @@
   ],
   "why": [
     "Youth football sizing is the hard part. The jersey goes over shoulder pads, the player is growing, and a size that looked right in June is tight by October.",
-    "Wooter sells youth sizing kits for its football jerseys. Players try them on with pads, and the league orders real sizes instead of guesses.",
-    "The design is free, and a league can run the same layout in each team's colors."
+    "Wooter sells youth sizing kits for football jerseys. Players try them over pads, so the league orders real sizes and not guesses.",
+    "Design is free, and a league can use one layout in every team's colors."
   ],
   "criteria": [
     {
@@ -67,23 +67,23 @@
   ],
   "faq": [
     {
-      "q": "How should a youth football jersey fit?",
-      "a": "Snug over the pads without pulling at the shoulders. Loose jerseys are easy to grab."
+      "q": "What is the right fit for a youth football jersey?",
+      "a": "It should be snug over the pads and not pull at the shoulders. A loose jersey is easy to grab."
     },
     {
-      "q": "Do we need home and away jerseys?",
-      "a": "Most leagues require a dark and a light. A package with both saves money."
+      "q": "Are home and away jerseys both needed?",
+      "a": "A dark and a light are required by most leagues. You save with a package that has both."
     },
     {
-      "q": "What numbers can youth players wear?",
-      "a": "Leagues usually follow high school rules: 0 through 99, with position ranges. Ask your league."
+      "q": "Which numbers may youth players wear?",
+      "a": "Most leagues follow high school rules, which means 0 through 99 with position ranges. Ask your league."
     },
     {
-      "q": "Can each team in a league get its own colors?",
-      "a": "Yes. One layout recolored per team."
+      "q": "Can every team in a league have its own colors?",
+      "a": "Yes. A single layout, recolored for each team."
     },
     {
-      "q": "Is there a minimum order?",
+      "q": "Is a minimum order required?",
       "a": "No real minimum. You can order a single piece on most Wooter product pages, but each one costs far less at team quantity."
     }
   ],

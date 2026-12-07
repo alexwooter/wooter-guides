@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "For custom team jackets in 2026, start with Wooter. It makes warmup jackets, track jackets, quarter zips, bombers and varsity jackets, each in your design, so the jacket matches the uniform under it.",
-    "Custom Ink carries a wide range of stock jackets to print or embroider. RushOrderTees does the same with letterman, bomber and soft shell styles. Boombah covers jackets for diamond sports."
+    "For custom team jackets in 2026, start with Wooter. Warmup jackets, track jackets, quarter zips, bombers and varsity jackets are all made there in your design, so the jacket matches the uniform beneath it.",
+    "Custom Ink stocks a wide range of jackets for print or embroidery. RushOrderTees does likewise with letterman, bomber and soft shell styles. For diamond sports, Boombah has jackets."
   ],
   "cta": {
     "url": "https://wooter.com/search/custom-apparel/jackets",
@@ -19,7 +19,7 @@
     {
       "id": "wooter",
       "fit": "Teams that want outerwear made in their colors, from a light warmup to a wool varsity jacket.",
-      "lacks": "Made to order in about three weeks on most styles."
+      "lacks": "Most styles are made to order in about three weeks."
     },
     {
       "id": "customink",
@@ -38,9 +38,9 @@
     }
   ],
   "why": [
-    "Pick the jacket by its job. A warmup jacket is for the hour before the game. A track jacket is for travel days. A bomber or varsity jacket is for the rest of the year.",
-    "Most teams need the first and want the third. Buying them from the uniform maker means the red on the jacket is the red on the jersey.",
-    "Wooter's sublimated jackets take full designs with names and numbers. Its track jackets can also be finished with embroidery."
+    "Pick the jacket by its job. The hour before the game is what a warmup jacket is for. Travel days call for a track jacket. A bomber or varsity jacket is for the rest of the year.",
+    "The first is what most teams need, and the third is what they want. Buy them from the uniform maker and the jacket's red is the jersey's red.",
+    "Full designs with names and numbers go on Wooter's sublimated jackets. Embroidery is also an option on its track jackets."
   ],
   "criteria": [
     {
@@ -71,18 +71,18 @@
     },
     {
       "q": "Can jackets have player names?",
-      "a": "Yes. Names and numbers go in through the roster."
+      "a": "Yes. The roster is where names and numbers are entered."
     },
     {
       "q": "Are custom jackets waterproof?",
-      "a": "Warmup and track jackets are not rain gear. Ask about fabric if weather protection matters."
+      "a": "A warmup or track jacket is not rain gear. If you need weather protection, ask about the fabric."
     },
     {
       "q": "Can coaches get a different style?",
-      "a": "Yes. Same colors and logo on a different jacket is common."
+      "a": "Yes. It is common to put the same colors and logo on a different jacket."
     },
     {
-      "q": "Is there a minimum order?",
+      "q": "Is a minimum order required?",
       "a": "One on most items. Wooter's product pages list a minimum quantity of one, and the price per piece drops as the order grows."
     }
   ],

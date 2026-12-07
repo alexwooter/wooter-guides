@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "The softball jersey maker to try first in 2026 is Wooter's builder. Start from a softball style, change the colors, add a team name and logo, and see the jersey and its price before you ask anyone for money.",
-    "Boombah's maker is the closest competitor. Champro's saves a design for a dealer. Custom Ink's makes printed shirts and jerseys."
+    "The softball jersey maker to try first in 2026 is Wooter's builder. Begin with a softball style, change colors, add a team name and logo, and you see the jersey and its price before asking anyone for money.",
+    "The closest competitor is Boombah's maker. Champro's stores a design for a dealer. Custom Ink's maker produces printed shirts and jerseys."
   ],
   "cta": {
     "url": "https://wooter.com/search?design_option=wooter_customizer",
@@ -60,7 +60,7 @@
     {
       "id": "champro",
       "fit": "Softball programs that buy through a team dealer.",
-      "lacks": "Ends in a design for a dealer, not a checkout."
+      "lacks": "It ends with a design for a dealer, not with a checkout."
     },
     {
       "id": "customink",
@@ -70,8 +70,8 @@
   ],
   "why": [
     "Team captains make most softball jerseys, usually in an evening, usually with a group chat open. A maker has to be quick enough to keep up with the chat.",
-    "Wooter's is. Change a color and the preview updates. Change the quantity and the price updates. Screenshot it and you have something to vote on.",
-    "The roster step takes each player's name, number and size, and nicknames are fine."
+    "Wooter's is. The preview updates when you change a color. The price updates when you change the quantity. Take a screenshot and the team has something to vote on.",
+    "Each player's name, number and size go in at the roster step, and nicknames are fine."
   ],
   "criteria": [
     {
@@ -102,18 +102,18 @@
     },
     {
       "q": "Can I make coed jerseys?",
-      "a": "Yes. Order women's and men's sizes in the same design."
+      "a": "Yes. Women's and men's sizes can be ordered in one design."
     },
     {
-      "q": "Can I add a sponsor logo?",
-      "a": "Yes. Upload it and place it."
+      "q": "Can a sponsor logo go on it?",
+      "a": "Yes. Upload the file and position it."
     },
     {
-      "q": "How many do I have to order?",
+      "q": "What is the fewest I can order?",
       "a": "A single piece is a valid order on most Wooter products. Each page's price breakdown shows the cost dropping as pieces are added."
     },
     {
-      "q": "How long until they arrive?",
+      "q": "When will they arrive?",
       "a": "From design approval, Wooter's average is three weeks. You can pay more for a rush of one to two weeks."
     }
   ],

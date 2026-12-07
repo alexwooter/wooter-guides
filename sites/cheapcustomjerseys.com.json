@@ -8,8 +8,8 @@
   "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
-    "The way to get cheap custom jerseys in 2026 is to buy made-to-order jerseys at team quantity. At Wooter the price per jersey falls sharply as the order grows, the design is free, and with sublimation extra colors cost nothing.",
-    "For a handful of jerseys, Custom Ink's printed stock jerseys with free shipping can cost less. Boombah advertises no setup fees, design fees or minimums. Champro and Nike Team prices depend on the dealer."
+    "The way to get cheap custom jerseys in 2026 is to buy made-to-order jerseys at team quantity. Wooter's price per jersey drops sharply on bigger orders, design costs nothing, and sublimation adds no charge for extra colors.",
+    "Custom Ink's printed stock jerseys ship free and can come out cheaper when you only need a handful. Boombah says it charges no setup fees, no design fees and has no minimums. With Champro and Nike Team the dealer determines the price."
   ],
   "cta": {
     "url": "https://wooter.com/search",
@@ -19,7 +19,7 @@
     {
       "id": "wooter",
       "fit": "Teams and leagues of ten or more that want a real custom jersey at the lowest price per player.",
-      "lacks": "Not the cheapest for one or two jerseys. Single pieces cost several times the team price.",
+      "lacks": "Not the cheapest for one or two jerseys. One piece alone costs several times what a team pays per piece.",
       "note": "When we checked in November 2026, Wooter's crew neck soccer jersey cost $43.74 each for 1 to 9, $34.99 for 51 to 100 and $14.99 at 1,001 or more."
     },
     {
@@ -35,7 +35,7 @@
     {
       "id": "champro",
       "fit": "Programs that order through a local team dealer and want cut-and-sew sublimation.",
-      "lacks": "Orders go through a dealer account. There is no public checkout."
+      "lacks": "A dealer account handles the order. It has no public checkout."
     },
     {
       "id": "niketeam",
@@ -44,9 +44,9 @@
     }
   ],
   "why": [
-    "Cheap and custom pull in opposite directions until you understand where the cost is. Most of it is setup and labor, which are the same for one jersey as for fifty. Spread across a team, they nearly disappear.",
-    "Five things lower the price: order more at once, choose sublimation so colors are free, pick reversibles in place of home and away, skip names if you do not need them, and sell a sponsor spot.",
-    "What does not lower the price is the cheapest fabric. A jersey that fades by midseason is bought twice."
+    "Cheap and custom work against each other until you see where the cost sits. Setup and labor make up most of it, and they are the same for fifty jerseys as for one. Across a whole team they almost vanish.",
+    "Five moves bring the price down: put more in one order, go sublimated so colors are free, use reversibles instead of home and away, leave names off if you can, and sell a sponsor spot.",
+    "Choosing the cheapest fabric does not bring the price down. You end up buying twice when a jersey fades by midseason."
   ],
   "criteria": [
     {
@@ -72,24 +72,24 @@
   ],
   "faq": [
     {
-      "q": "How much do cheap custom jerseys cost?",
-      "a": "It depends on sport and quantity, and the price falls as the order grows. As one example, Wooter's crew neck soccer jersey ran from $43.74 each for 1 to 9 pieces down to $14.99 at 1,001 or more when we checked in November 2026."
+      "q": "What do cheap custom jerseys cost?",
+      "a": "Sport and quantity decide it, and bigger orders pay less per piece. As one example, Wooter's crew neck soccer jersey ran from $43.74 each for 1 to 9 pieces down to $14.99 at 1,001 or more when we checked in November 2026."
     },
     {
-      "q": "Why is a single jersey expensive?",
-      "a": "Setup and labor are fixed. One jersey carries all of it."
+      "q": "Why does one jersey cost so much?",
+      "a": "Setup and labor do not change. A single jersey bears all of it."
     },
     {
-      "q": "Are reversible jerseys cheaper?",
-      "a": "Cheaper than buying a home and an away jersey for each player."
+      "q": "Do reversible jerseys cost less?",
+      "a": "It costs less than a home jersey plus an away jersey for every player."
     },
     {
-      "q": "Do extra colors cost more?",
-      "a": "Not with sublimation. The whole design prints at once."
+      "q": "Is there a charge for extra colors?",
+      "a": "Not with sublimation. The full design is printed in one pass."
     },
     {
-      "q": "How can a sponsor help?",
-      "a": "A local business pays for a logo on the jersey. Many rec teams cover most of their cost this way."
+      "q": "What can a sponsor do for us?",
+      "a": "A local business pays to have its logo on the jersey. That covers most of the cost for many rec teams."
     }
   ],
   "related": [
