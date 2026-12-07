@@ -5,7 +5,7 @@
   "query": "personalized football jersey",
   "site_name": "Personalized Football Jersey",
   "title": "Personalized Football Jersey (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The best place to get a personalized football jersey in 2026 is Wooter. The jersey is made to order with your name and number in the design, in youth or men's sizes, and the minimum is one.",
@@ -94,5 +94,13 @@
     "footballjerseydesign.com",
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What a personalized football jersey costs",
+    "products": [
+      "football",
+      "fbpractice"
+    ],
+    "qty": 30
+  }
 }

@@ -5,7 +5,7 @@
   "query": "custom team backpacks",
   "site_name": "Custom Team Backpacks",
   "title": "Custom Team Backpacks (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For custom team backpacks in 2026, Wooter is the pick. Its backpacks and duffles are made in your team's design with names and numbers, and the baseball and softball backpack holds up to four bats in side holders.",
@@ -90,5 +90,13 @@
     "customshootingshirts.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom team backpacks cost",
+    "products": [
+      "backpack"
+    ],
+    "qty": 15,
+    "event": "date you need it"
+  }
 }

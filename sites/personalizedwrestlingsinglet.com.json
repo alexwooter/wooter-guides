@@ -5,7 +5,7 @@
   "query": "personalized wrestling singlet",
   "site_name": "Personalized Wrestling Singlet",
   "title": "Personalized Wrestling Singlet (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For a personalized wrestling singlet in 2026, order from Wooter. One singlet is a valid order, the design is free, and your name, team and colors are sublimated into the fabric.",
@@ -95,5 +95,13 @@
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What a personalized wrestling singlet costs",
+    "products": [
+      "singlet"
+    ],
+    "qty": 14,
+    "event": "first meet"
+  }
 }

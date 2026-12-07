@@ -5,7 +5,7 @@
   "query": "custom jerseys with logo",
   "site_name": "Custom Jerseys with Logo",
   "title": "Custom Jerseys with Logo (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For custom jerseys with your logo in 2026, order from Wooter. The logo is sublimated into the jersey at any size and in any number of colors, and if your file is poor, the designers rebuild it for free.",
@@ -99,5 +99,19 @@
     "customdesignedjerseys.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom jerseys with a logo cost",
+    "products": [
+      "bballjersey",
+      "soccerjersey",
+      "baseballjersey",
+      "football",
+      "volleyjersey",
+      "flagjersey",
+      "softballjersey",
+      "singlet"
+    ],
+    "qty": 15
+  }
 }

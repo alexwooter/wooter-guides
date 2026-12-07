@@ -5,7 +5,7 @@
   "query": "soccer jersey maker",
   "site_name": "Soccer Jersey Maker",
   "title": "Soccer Jersey Maker (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The soccer jersey maker to open first in 2026 is Wooter's builder. Pick a soccer style, set your colors, add the crest and a sponsor, and the kit and its price update as you edit.",
@@ -130,5 +130,12 @@
     "customyouthsoccerjerseys.com",
     "randomteamnamegenerator.com",
     "jerseydesignideas.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "soccerjersey"
+    ],
+    "qty": 18
+  }
 }

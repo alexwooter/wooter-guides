@@ -5,7 +5,7 @@
   "query": "soccer uniforms for teams",
   "site_name": "Soccer Uniforms for Teams",
   "title": "Soccer Uniforms for Teams (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The best place to buy soccer uniforms for teams in 2026 is Wooter. It handles the parts of a team order that cause trouble: one design across jersey, shorts and socks, a roster with every name, number and size, and reorders that match.",
@@ -100,5 +100,12 @@
     "soccerjerseymaker.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What soccer uniforms for teams cost",
+    "products": [
+      "soccerjersey"
+    ],
+    "qty": 18
+  }
 }

@@ -1,0 +1,386 @@
+{
+ "checked": "2026-12-07",
+ "source": "https://wooter.com",
+ "note": "Wooter list prices per piece by order quantity, read from each product page's price table.",
+ "tiers": [
+  [
+   1,
+   9
+  ],
+  [
+   10,
+   25
+  ],
+  [
+   26,
+   50
+  ],
+  [
+   51,
+   100
+  ],
+  [
+   101,
+   250
+  ],
+  [
+   251,
+   500
+  ],
+  [
+   501,
+   1000
+  ],
+  [
+   1001,
+   10000
+  ]
+ ],
+ "products": {
+  "bballjersey": {
+   "name": "V-neck basketball jersey",
+   "plural": "v-neck basketball jerseys",
+   "url": "https://wooter.com/products/v-neck-basketball-jerseys-basketball",
+   "prices": [
+    67.49,
+    47.49,
+    43.74,
+    41.24,
+    37.49,
+    31.24,
+    24.99,
+    16.99
+   ]
+  },
+  "revbball": {
+   "name": "Reversible basketball jersey",
+   "plural": "reversible basketball jerseys",
+   "url": "https://wooter.com/products/reversible-v-neck-basketball-jerseys-basketball",
+   "prices": [
+    84.99,
+    59.99,
+    56.24,
+    49.99,
+    47.49,
+    43.74,
+    37.49,
+    24.99
+   ]
+  },
+  "bballpkg": {
+   "name": "Basketball uniform package",
+   "plural": "basketball uniform packages",
+   "url": "https://wooter.com/packages/basketball-uniform",
+   "prices": [
+    89.98,
+    85.48,
+    78.73,
+    74.23,
+    67.48,
+    56.23,
+    44.98,
+    30.58
+   ]
+  },
+  "shooting": {
+   "name": "Short sleeve shooting shirt",
+   "plural": "shooting shirts",
+   "url": "https://wooter.com/products/short-sleeved-shooting-shirts-basketball",
+   "prices": [
+    56.24,
+    37.49,
+    34.99,
+    31.24,
+    28.74,
+    24.99,
+    22.49,
+    14.99
+   ]
+  },
+  "soccerjersey": {
+   "name": "Crew neck soccer jersey",
+   "plural": "crew neck soccer jerseys",
+   "url": "https://wooter.com/products/crew-neck-soccer-jerseys-soccer",
+   "prices": [
+    43.74,
+    41.24,
+    37.49,
+    34.99,
+    31.24,
+    28.74,
+    22.49,
+    14.99
+   ]
+  },
+  "baseballjersey": {
+   "name": "2-button baseball jersey",
+   "plural": "2-button baseball jerseys",
+   "url": "https://wooter.com/products/2-button-baseball-jerseys-baseball",
+   "prices": [
+    53.74,
+    49.99,
+    44.99,
+    42.49,
+    37.49,
+    31.24,
+    28.74,
+    19.99
+   ]
+  },
+  "baseballpkg": {
+   "name": "Baseball uniform package",
+   "plural": "baseball uniform packages",
+   "url": "https://wooter.com/packages/baseball-uniform-softball-uniform",
+   "prices": [
+    101.99,
+    93.99,
+    91.99,
+    84.99,
+    79.99,
+    73.99,
+    65.99,
+    49.99
+   ]
+  },
+  "softballjersey": {
+   "name": "2-button softball jersey",
+   "plural": "2-button softball jerseys",
+   "url": "https://wooter.com/products/2-button-baseball-jerseys-softball",
+   "prices": [
+    53.74,
+    49.99,
+    44.99,
+    42.49,
+    37.49,
+    31.24,
+    28.74,
+    19.99
+   ]
+  },
+  "softballpkg": {
+   "name": "Softball uniform package",
+   "plural": "softball uniform packages",
+   "url": "https://wooter.com/packages/custom-softball-uniform",
+   "prices": [
+    101.23,
+    93.35,
+    91.1,
+    84.35,
+    79.85,
+    73.1,
+    65.23,
+    46.78
+   ]
+  },
+  "football": {
+   "name": "Football jersey",
+   "plural": "football jerseys",
+   "url": "https://wooter.com/products/pro-football-jerseys-football",
+   "prices": [
+    84.99,
+    56.24,
+    56.24,
+    56.24,
+    49.99,
+    46.24,
+    41.24,
+    29.99
+   ]
+  },
+  "fbpractice": {
+   "name": "Practice football jersey",
+   "plural": "practice football jerseys",
+   "url": "https://wooter.com/products/practice-football-jersey-football",
+   "prices": [
+    74.99,
+    49.99,
+    49.99,
+    49.99,
+    39.99,
+    34.99,
+    29.99,
+    24.99
+   ]
+  },
+  "flagjersey": {
+   "name": "Flag football jersey",
+   "plural": "flag football jerseys",
+   "url": "https://wooter.com/products/classic-flag-football-jerseys-flag-football-7v7",
+   "prices": [
+    84.99,
+    56.24,
+    56.24,
+    53.74,
+    49.99,
+    46.24,
+    41.24,
+    29.99
+   ]
+  },
+  "flagpkg": {
+   "name": "Flag football uniform package",
+   "plural": "flag football uniform packages",
+   "url": "https://wooter.com/packages/flag-football-uniform",
+   "prices": [
+    101.23,
+    93.35,
+    89.98,
+    85.48,
+    78.73,
+    69.73,
+    59.6,
+    42.28
+   ]
+  },
+  "sevenpkg": {
+   "name": "7v7 Pro package",
+   "plural": "7v7 Pro packages",
+   "url": "https://wooter.com/packages/flag-football-7v7-pro-package",
+   "prices": [
+    139.99,
+    139.99,
+    139.99,
+    139.99,
+    139.99,
+    139.99,
+    139.99,
+    139.99
+   ]
+  },
+  "volleyjersey": {
+   "name": "Short sleeve volleyball jersey",
+   "plural": "short sleeve volleyball jerseys",
+   "url": "https://wooter.com/products/short-sleeved-crew-neck-volleyball-jerseys-volleyball",
+   "prices": [
+    81.24,
+    56.24,
+    53.74,
+    49.99,
+    47.49,
+    43.74,
+    41.24,
+    29.99
+   ]
+  },
+  "singlet": {
+   "name": "Wrestling singlet",
+   "plural": "wrestling singlets",
+   "url": "https://wooter.com/products/wrestling-singlets-wrestling",
+   "prices": [
+    84.99,
+    59.99,
+    56.24,
+    53.74,
+    49.99,
+    47.49,
+    43.74,
+    32.99
+   ]
+  },
+  "cheerpkg": {
+   "name": "Cheer uniform package",
+   "plural": "cheer uniform packages",
+   "url": "https://wooter.com/packages/cheerleading-uniform",
+   "prices": [
+    74.23,
+    67.48,
+    67.48,
+    67.48,
+    62.98,
+    51.73,
+    44.98,
+    35.98
+   ]
+  },
+  "hoodie": {
+   "name": "Hoodie",
+   "plural": "hoodies",
+   "url": "https://wooter.com/products/hoodies-basketball",
+   "prices": [
+    67.49,
+    47.49,
+    44.99,
+    42.49,
+    37.49,
+    34.99,
+    31.24,
+    22.99
+   ]
+  },
+  "warmup": {
+   "name": "Warm up jacket",
+   "plural": "warm up jackets",
+   "url": "https://wooter.com/products/warmup-jackets-basketball",
+   "prices": [
+    73.74,
+    49.99,
+    47.49,
+    43.74,
+    41.24,
+    37.49,
+    31.24,
+    22.99
+   ]
+  },
+  "jacket": {
+   "name": "Bomber jacket",
+   "plural": "bomber jackets",
+   "url": "https://wooter.com/products/bomber-jackets-apparel",
+   "prices": [
+    101.24,
+    68.74,
+    66.24,
+    62.49,
+    59.99,
+    56.24,
+    53.74,
+    39.99
+   ]
+  },
+  "varsity": {
+   "name": "Varsity jacket",
+   "plural": "varsity jackets",
+   "url": "https://wooter.com/products/varsity-jacket-apparel",
+   "prices": [
+    224.99,
+    156.99,
+    144.99,
+    124.99,
+    111.99,
+    107.99,
+    103.99,
+    79.99
+   ]
+  },
+  "backpack": {
+   "name": "Backpack",
+   "plural": "backpacks",
+   "url": "https://wooter.com/products/basketball-backpacks-apparel",
+   "prices": [
+    109.99,
+    74.99,
+    71.24,
+    68.74,
+    66.24,
+    62.49,
+    58.74,
+    44.99
+   ]
+  },
+  "compression": {
+   "name": "Short sleeve compression shirt",
+   "plural": "compression shirts",
+   "url": "https://wooter.com/products/short-sleeved-compression-shirts-compression",
+   "prices": [
+    59.99,
+    41.24,
+    41.24,
+    41.24,
+    37.49,
+    31.24,
+    24.99,
+    19.99
+   ]
+  }
+ }
+}

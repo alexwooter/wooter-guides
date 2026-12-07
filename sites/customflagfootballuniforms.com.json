@@ -5,7 +5,7 @@
   "query": "custom flag football uniforms",
   "site_name": "Custom Flag Football Uniforms",
   "title": "Custom Flag Football Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For custom flag football uniforms in 2026, Wooter is the pick. It makes flag jerseys and shorts, reversible uniforms and compression gear for men, women and kids, all fully sublimated in your design.",
@@ -90,5 +90,14 @@
     "customjerseybuilder.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom flag football uniforms cost",
+    "products": [
+      "flagpkg",
+      "flagjersey",
+      "sevenpkg"
+    ],
+    "qty": 10
+  }
 }

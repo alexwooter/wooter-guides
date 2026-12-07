@@ -5,7 +5,7 @@
   "query": "custom youth baseball jerseys",
   "site_name": "Custom Youth Baseball Jerseys",
   "title": "Custom Youth Baseball Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For custom youth baseball jerseys in 2026, go to Wooter. Its baseball jerseys come in youth sizes from extra small to extra large, a league can add a sponsor to the design, and the minimum is one, so a single late sign-up is not a problem.",
@@ -100,5 +100,13 @@
     "personalizedbaseballjerseys.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom youth baseball jerseys cost",
+    "products": [
+      "baseballjersey",
+      "baseballpkg"
+    ],
+    "qty": 15
+  }
 }

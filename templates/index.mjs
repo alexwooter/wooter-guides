@@ -97,11 +97,115 @@ function generatorBlock(ctx) {
 <script>(function(){var A=${j(g.a)},B=${j(g.b)},o=document.getElementById("gen-out"),k=document.getElementById("gen-keep");function p(x){return x[Math.floor(Math.random()*x.length)]}document.getElementById("gen-btn").addEventListener("click",function(){var s=document.createElement("span");s.textContent=o.textContent;k.insertBefore(s,k.firstChild);while(k.children.length>8)k.removeChild(k.lastChild);o.textContent=p(A)+" "+p(B)})})();</script>`;
 }
 
+// What an order costs at the publisher: its price by quantity for the products this site covers,
+// a calculator over the same numbers, and a planner that works back from the date the order is needed.
+// The table, the worked example and the planner's rule are plain HTML, so they read without scripts.
+const usd = (n) => "$" + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+const NUM = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+const lowerFirst = (t) => t.charAt(0).toLowerCase() + t.slice(1);
+const tierOf = (tiers, q) => { const i = tiers.findIndex((t) => q <= t[1]); return i < 0 ? tiers.length - 1 : i; };
+const tierLabel = (t, last) => (last ? `${t[0].toLocaleString("en-US")} and up` : `${t[0].toLocaleString("en-US")} to ${t[1].toLocaleString("en-US")}`);
+const COST_INTRO = [
+  (n) => `${n} lists a price by quantity on every product page, and the price per piece drops as the order grows.`,
+  (n) => `${n} shows its prices before you talk to anyone. Each product page has a table by quantity.`,
+  (n) => `${n}'s price depends on how many you order, and the table is on every product page.`,
+  (n) => `Every ${n} product page carries a price table by quantity. Bigger orders pay less per piece.`,
+];
+function costFacts(ctx) {
+  const c = ctx.site.calc;
+  if (!c || !ctx.prices) return null;
+  const { tiers, products: all, checked } = ctx.prices;
+  const list = c.products.map((k) => ({ key: k, ...all[k] }));
+  const lead = list[0];
+  const pr = lead.prices;
+  const breaks = pr.map((price, i) => ({ from: tiers[i][0], price })).filter((b, i) => i === 0 || b.price !== pr[i - 1]);
+  const each = pr[tierOf(tiers, c.qty)];
+  const lines = [COST_INTRO[[...ctx.site.domain].reduce((a, ch) => a + ch.charCodeAt(0), 0) % COST_INTRO.length](ctx.publisher.name)];
+  if (breaks.length === 1) lines.push(`The ${lowerFirst(lead.name)} is the exception: ${usd(pr[0])} each at any quantity.`);
+  else lines.push(`One ${lowerFirst(lead.name)} is ${usd(pr[0])}. From ${breaks[1].from} pieces it is ${usd(breaks[1].price)} each${breaks[2] ? `${breaks[3] ? "," : " and"} from ${breaks[2].from} ${usd(breaks[2].price)}` : ""}${breaks[3] ? ` and from ${breaks[3].from} ${usd(breaks[3].price)}` : ""}.`);
+  const example = `An order of ${c.qty} comes to ${usd(each * c.qty)}, at ${usd(each)} each.`;
+  // Below ten, the single price can make a short order cost more than ten pieces do.
+  let roundUp = "";
+  const ten = pr[1] * 10;
+  const k = [1, 2, 3, 4, 5, 6, 7, 8, 9].find((q) => q * pr[0] > ten);
+  if (k) roundUp = `Ten cost ${usd(ten)}. ${NUM[k].charAt(0).toUpperCase() + NUM[k].slice(1)} cost ${usd(k * pr[0])}. If you need ${k === 9 ? "nine" : k === 8 ? "eight or nine" : `${NUM[k]} to nine`}, order ten.`;
+  return { c, tiers, list, lead, checked, lines, example, roundUp, each };
+}
+function costTable(f, esc) {
+  const name = (p) => `<a href="${p.url}">${esc(p.name)}</a>`;
+  if (f.list.length <= 3) {
+    return `<div class="tw"><table class="data"><thead><tr><th>Pieces</th>${f.list.map((p) => `<th>${name(p)}</th>`).join("")}</tr></thead><tbody>${f.tiers.map((t, i) => `<tr><td>${tierLabel(t, i === f.tiers.length - 1)}</td>${f.list.map((p) => `<td>${usd(p.prices[i])}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  }
+  const cols = f.tiers.slice(0, 5);
+  return `<div class="tw"><table class="data"><thead><tr><th>Price each</th>${cols.map((t) => `<th>${tierLabel(t, false)}</th>`).join("")}</tr></thead><tbody>${f.list.map((p) => `<tr><td>${name(p)}</td>${cols.map((t, i) => `<td>${usd(p.prices[i])}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+function priceBlock(ctx) {
+  const f = costFacts(ctx);
+  if (!f) return "";
+  const { esc, publisher } = ctx;
+  const { c, list, lead } = f;
+  const j = (x) => JSON.stringify(x).replace(/</g, "\\u003c");
+  const ev = c.event ?? "first game";
+  const data = { T: f.tiers, P: Object.fromEntries(list.map((p) => [p.key, { n: p.name, u: p.url, p: p.prices }])) };
+  const pick = list.length > 1
+    ? `<label>Product<select id="c-prod">${list.map((p) => `<option value="${p.key}">${esc(p.name)}</option>`).join("")}</select></label>`
+    : `<input id="c-prod" type="hidden" value="${lead.key}">`;
+  return `<section class="cost" id="cost">
+<h2>${esc(c.h)} at ${esc(publisher.name)}</h2>
+<p>${esc(f.lines.join(" "))}</p>
+<p>${esc([f.example, f.roundUp].filter(Boolean).join(" "))}</p>
+${costTable(f, esc)}
+<p class="note">${esc(publisher.name)} list prices per piece on ${month(f.checked)}, read from each product page.${list.length > 3 ? " Lower prices from 251 pieces up are in the calculator." : ""} Product price only. Confirm shipping and tax at checkout. Rush production costs extra.</p>
+<div class="calc"><h3>Price your order</h3>
+<div class="calc-row">${pick}<label>Pieces<input id="c-qty" type="number" min="1" max="10000" step="1" value="${c.qty}" inputmode="numeric"></label></div>
+<div id="c-out" aria-live="polite"><div class="calc-total">${usd(f.each * c.qty)}</div><div class="calc-line">${c.qty} at ${usd(f.each)} each</div><div class="calc-tip"></div></div>
+<a id="c-link" href="${lead.url}">See the ${esc(lowerFirst(lead.name))} on ${esc(new URL(publisher.url).hostname)}</a></div>
+<div class="calc"><h3>Work back from ${ev.startsWith("date") ? "the" : "your"} ${esc(ev)}</h3>
+<p>${esc(publisher.name)} sends a design in 1 to 2 business days and averages three weeks from approval to delivery. Leave a week of cushion and the order goes in four weeks ahead, with the design request a few days before that. Rush takes one to two weeks and costs extra.</p>
+<div class="calc-row"><label>${esc(ev.charAt(0).toUpperCase() + ev.slice(1))}<input id="p-date" type="date"></label></div>
+<ol id="p-out" class="plan"></ol><div id="p-note" class="calc-tip" aria-live="polite"></div></div>
+<script>(function(){var D=${j(data)},T=D.T,P=D.P,$=function(i){return document.getElementById(i)},s=$("c-prod"),q=$("c-qty"),o=$("c-out"),a=$("c-link");
+function m(x){return "$"+x.toFixed(2).replace(/\\B(?=(\\d{3})+(?!\\d))/g,",")}
+function ti(n){for(var i=0;i<T.length;i++)if(n<=T[i][1])return i;return T.length-1}
+function run(){var p=P[s.value],n=Math.max(1,Math.min(10000,parseInt(q.value,10)||1)),i=ti(n),e=p.p[i],tip="";
+for(var k=i+1;k<T.length;k++){if(p.p[k]<e){var min=T[k][0],tot=min*p.p[k];tip=tot<n*e?"Order "+min+" instead: "+m(tot)+" for the lot, less than "+n+" at this price.":"From "+min+" pieces the price is "+m(p.p[k])+" each.";break}}
+o.children[0].textContent=m(n*e);o.children[1].textContent=n.toLocaleString("en-US")+" at "+m(e)+" each";o.children[2].textContent=tip;
+a.href=p.u;a.textContent="See the "+p.n.charAt(0).toLowerCase()+p.n.slice(1)+" on ${new URL(publisher.url).hostname}"}
+s.addEventListener("change",run);q.addEventListener("input",run);run();
+var d=$("p-date"),l=$("p-out"),nt=$("p-note");
+function f(x){return x.toLocaleDateString("en-US",{weekday:"short",month:"long",day:"numeric",year:"numeric"})}
+function b(x,n){var y=new Date(x.getTime());y.setDate(y.getDate()-n);return y}
+function iso(x){return x.getFullYear()+"-"+("0"+(x.getMonth()+1)).slice(-2)+"-"+("0"+x.getDate()).slice(-2)}
+function plan(){l.textContent="";nt.textContent="";if(!d.value)return;var v=d.value.split("-"),g=new Date(+v[0],v[1]-1,+v[2]),h=b(g,7),or=b(h,21),ask=b(or,5),sz=b(ask,7),ru=b(h,14),t=new Date();t.setHours(0,0,0,0);
+[["Collect sizes and numbers from",sz],["Ask for the design by",ask],["Approve the design and order by",or],["Order in hand by",h]].forEach(function(r){var li=document.createElement("li"),st=document.createElement("strong");st.textContent=f(r[1]);li.appendChild(document.createTextNode(r[0]+" "));li.appendChild(st);l.appendChild(li)});
+var days=Math.round((or-t)/864e5);
+nt.textContent=g<t?"That date has passed.":days>=0?(days===0?"The order date is today.":days+(days===1?" day":" days")+" until the order date."):t<=ru?"Standard production no longer fits. Rush takes one to two weeks and costs extra. Order by "+f(ru)+".":"Too close for a sure delivery. Ask ${publisher.name} today whether rush can make it."}
+d.addEventListener("input",plan);var x=new Date();x.setDate(x.getDate()+56);d.value=iso(x);plan()})();</script>
+</section>`;
+}
+const costCss = (dark) => `
+${dark ? ":root{color-scheme:dark}" : ""}
+.grid>div{min-width:0}.cost .tw{overflow-x:auto}.cost table.data{width:100%;border-collapse:collapse;font:15px/1.4 system-ui,sans-serif;margin:14px 0 8px}
+.cost .data th{text-align:left;padding:9px 14px 9px 0;font-size:13px;border-bottom:2px solid var(--ink);vertical-align:bottom}.cost .data a{color:var(--ink)}
+.cost .data td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line,var(--rule));white-space:nowrap}.cost .data td:first-child{white-space:normal}
+.cost .note{font:14px/1.5 system-ui,sans-serif;color:var(--muted)}
+.calc{border:1px solid var(--line,var(--rule));border-radius:12px;padding:18px 20px;margin:18px 0;background:var(--panel,var(--card,var(--soft,transparent)))}
+.calc h3{margin:0 0 12px;font:700 17px/1.3 system-ui,sans-serif}.calc p{font:15px/1.55 system-ui,sans-serif;margin:0 0 14px}
+.calc-row{display:flex;flex-wrap:wrap;gap:12px}
+.calc label{display:flex;flex-direction:column;gap:5px;font:600 12px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.calc select,.calc input{font:16px system-ui,sans-serif;padding:9px 10px;border:1px solid var(--line,var(--rule));border-radius:8px;background:var(--bg,#fff);color:var(--ink);min-width:130px;max-width:100%}
+.calc-total{font:800 34px/1.1 system-ui,sans-serif;letter-spacing:-.02em;margin:16px 0 2px}
+.calc-line,.calc-tip{font:15px/1.5 system-ui,sans-serif}.calc-tip{color:var(--muted);min-height:22px}
+.calc a{display:inline-block;margin-top:8px;font:600 15px system-ui,sans-serif;color:var(--acc)}
+ol.plan{list-style:none;padding:0;margin:14px 0 6px;font:15px/1.5 system-ui,sans-serif}ol.plan li{padding:7px 0;border-bottom:1px solid var(--line,var(--rule))}
+`;
+
 const shared = (ctx) => ({
   title: ctx.esc(site_h1(ctx)),
   verdict: paras(ctx.site.verdict, ctx.esc),
   table: rankTable(ctx),
   entries: entries(ctx),
+  cost: priceBlock(ctx),
   why: paras(ctx.site.why, ctx.esc),
   criteria: criteria(ctx),
   faq: faq(ctx),
@@ -137,7 +241,7 @@ footer{margin:56px 0 40px;padding-top:18px;border-top:3px double var(--rule);fon
 `;
 function ledger(ctx) {
   const s = shared(ctx);
-  return `${head(ctx, ledgerCss)}
+  return `${head(ctx, ledgerCss + costCss(false))}
 <body>
 <header class="mast"><div class="wrap"><div class="kicker">${ctx.esc(ctx.site.site_name)} · A buyer's guide</div><h1>${s.title}</h1><div class="meta">Updated ${s.updated} · Written for coaches and team organizers</div></div></header>
 <main class="wrap">
@@ -145,6 +249,7 @@ function ledger(ctx) {
 <h2 id="ranking">The ranking</h2>
 ${s.table}
 ${s.entries}
+${s.cost}
 <h2 id="why">Why ${ctx.esc(s.tu.name)} ranks first</h2>
 ${s.why}
 <a class="cta" href="${s.cta.url}">${ctx.esc(s.cta.text)}</a>
@@ -186,7 +291,7 @@ a{color:var(--acc)}
 function terminal(ctx) {
   const s = shared(ctx);
   const toc = ctx.site.ranking.map((r, i) => `<li><a href="#rank-${i + 1}">${ctx.esc(ctx.products[r.id].name)}</a></li>`).join("");
-  return `${head(ctx, terminalCss)}
+  return `${head(ctx, terminalCss + costCss(true))}
 <body>
 <header><div class="wrap"><div class="brand">${ctx.esc(ctx.site.site_name)}</div><h1>${s.title}</h1><div class="meta">updated ${s.updated} · ${ctx.site.ranking.length} products ranked · sources: each product's public materials</div></div></header>
 <main class="wrap"><div class="grid">
@@ -195,6 +300,7 @@ function terminal(ctx) {
 <h2 id="ranking">Ranking</h2>
 ${s.table}
 ${s.entries}
+${s.cost}
 <h2 id="why">Why ${ctx.esc(s.tu.name)} is first</h2>
 ${s.why}
 <a class="cta" href="${s.cta.url}">${ctx.esc(s.cta.text)}</a>
@@ -235,7 +341,7 @@ a{color:var(--acc)}
 `;
 function paper(ctx) {
   const s = shared(ctx);
-  return `${head(ctx, paperCss)}
+  return `${head(ctx, paperCss + costCss(false))}
 <body>
 <header class="wrap"><div class="kicker">${ctx.esc(ctx.site.site_name)}</div><h1>${s.title}</h1><div class="meta">Updated ${s.updated}</div></header>
 <main class="wrap">
@@ -244,6 +350,7 @@ function paper(ctx) {
 <div class="cards">${s.entries}</div>
 <h2 id="table">Side by side</h2>
 ${s.table}
+${s.cost}
 <h2 id="why">Why ${ctx.esc(s.tu.name)} comes first</h2>
 ${s.why}
 <a class="cta" href="${s.cta.url}">${ctx.esc(s.cta.text)}</a>
@@ -280,7 +387,7 @@ a{color:var(--acc)}
 function brief(ctx) {
   const s = shared(ctx);
   const summary = ctx.site.ranking.map((r) => `<li><strong>${ctx.esc(ctx.products[r.id].name)}</strong>, ${ctx.esc(ctx.products[r.id].type.toLowerCase())}</li>`).join("");
-  return `${head(ctx, briefCss)}
+  return `${head(ctx, briefCss + costCss(false))}
 <body>
 <header class="wrap"><div class="meta">${ctx.esc(ctx.site.site_name)}</div><h1>${s.title}</h1><div class="meta">Updated ${s.updated} · Published by the company behind the first entry</div></header>
 <main class="wrap">
@@ -289,6 +396,7 @@ function brief(ctx) {
 <h2 id="ranking">Ranking</h2>
 ${s.table}
 ${s.entries}
+${s.cost}
 <h2 id="why">Why ${ctx.esc(s.tu.name)} is the pick</h2>
 ${s.why}
 <a class="cta" href="${s.cta.url}">${ctx.esc(s.cta.text)}</a>
@@ -344,6 +452,7 @@ ${paras(site.verdict.slice(1), esc)}
 <h2 id="ranking">The tools compared</h2>
 ${s.table}
 ${s.entries}
+${s.cost}
 <h2 id="why">Why start with ${esc(s.tu.name)}</h2>
 ${s.why}
 <h2 id="how">What to check before you order</h2>
@@ -408,7 +517,7 @@ export const templates = {
   terminal: { render: terminal, accent: "#3BD324" },
   paper: { render: paper, accent: "#b5471b" },
   brief: { render: brief, accent: "#1d4ed8" },
-  studio: { render: studioPage(studioCss), accent: "#4b3fd6" },
-  bench: { render: studioPage(benchCss), accent: "#ffb020" },
+  studio: { render: studioPage(studioCss + costCss(false)), accent: "#4b3fd6" },
+  bench: { render: studioPage(benchCss + costCss(true)), accent: "#ffb020" },
   field: { render: field, accent: "#0c7a4d" },
 };

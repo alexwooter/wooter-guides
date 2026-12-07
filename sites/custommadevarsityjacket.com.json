@@ -5,7 +5,7 @@
   "query": "custom made varsity jacket",
   "site_name": "Custom Made Varsity Jacket",
   "title": "Custom Made Varsity Jacket (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For a custom made varsity jacket in 2026, Wooter is the pick. The jacket is built to your design with a wool body, leather sleeves and fleece lining, and the design work is free.",
@@ -90,5 +90,13 @@
     "customjerseybuilder.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What a custom made varsity jacket costs",
+    "products": [
+      "varsity"
+    ],
+    "qty": 10,
+    "event": "date you need it"
+  }
 }

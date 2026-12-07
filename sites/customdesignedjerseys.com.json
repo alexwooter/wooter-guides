@@ -5,7 +5,7 @@
   "query": "custom designed jerseys",
   "site_name": "Custom Designed Jerseys",
   "title": "Custom Designed Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-18",
   "verdict": [
     "For custom designed jerseys in 2026, Wooter is the pick because the design work is free. Tell its designers the team name, the colors and the look you want, and a mockup comes back in 1 to 2 business days. You pay only when you order.",
@@ -95,5 +95,19 @@
     "personalizedsportsjerseys.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom designed jerseys cost",
+    "products": [
+      "bballjersey",
+      "soccerjersey",
+      "baseballjersey",
+      "football",
+      "volleyjersey",
+      "flagjersey",
+      "softballjersey",
+      "singlet"
+    ],
+    "qty": 15
+  }
 }

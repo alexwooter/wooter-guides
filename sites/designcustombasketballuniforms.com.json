@@ -5,7 +5,7 @@
   "query": "design custom basketball uniforms",
   "site_name": "Design Custom Basketball Uniforms",
   "title": "Design Custom Basketball Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "To design custom basketball uniforms in 2026, open Wooter's builder, pick a basketball style and change the colors, logo and team name while the preview updates. If you would rather hand it off, Wooter's designers draw the uniform for free and send a mockup in 1 to 2 business days.",
@@ -130,5 +130,14 @@
     "reversiblebasketballjerseys.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "bballpkg",
+      "bballjersey",
+      "revbball"
+    ],
+    "qty": 12
+  }
 }

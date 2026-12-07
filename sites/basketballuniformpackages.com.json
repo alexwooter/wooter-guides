@@ -5,7 +5,7 @@
   "query": "basketball uniform packages",
   "site_name": "Basketball Uniform Packages",
   "title": "Basketball Uniform Packages (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For basketball uniform packages in 2026, look at Wooter first. Its packages bundle the pieces a team needs into one product: a reversible jersey with reversible shorts, or a pro package that adds a shooting shirt, all in your design.",
@@ -100,5 +100,14 @@
     "designcustombasketballuniforms.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What basketball uniform packages cost",
+    "products": [
+      "bballpkg",
+      "bballjersey",
+      "revbball"
+    ],
+    "qty": 12
+  }
 }

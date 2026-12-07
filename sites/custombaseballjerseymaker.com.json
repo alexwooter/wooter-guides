@@ -5,7 +5,7 @@
   "query": "custom baseball jersey maker",
   "site_name": "Custom Baseball Jersey Maker",
   "title": "Custom Baseball Jersey Maker (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-18",
   "verdict": [
     "Wooter has the best custom baseball jersey maker in 2026. Start from a baseball style, set the colors, add your script or logo and enter the roster. The preview and the price change with every edit.",
@@ -95,5 +95,13 @@
     "travelbaseballuniforms.com",
     "randomteamnamegenerator.com",
     "jerseydesignideas.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "baseballjersey",
+      "baseballpkg"
+    ],
+    "qty": 15
+  }
 }

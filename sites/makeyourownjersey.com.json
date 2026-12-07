@@ -5,7 +5,7 @@
   "query": "make your own jersey",
   "site_name": "Make Your Own Jersey",
   "title": "Make Your Own Jersey (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "You can make your own jersey in 2026 without design skills. In Wooter's builder you start from a finished style and change what you want: colors, logo, name and number. If you would rather describe it than build it, Wooter's designers make it for free.",
@@ -126,5 +126,19 @@
     "customjerseyswithlogo.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "bballjersey",
+      "soccerjersey",
+      "baseballjersey",
+      "football",
+      "volleyjersey",
+      "flagjersey",
+      "softballjersey",
+      "singlet"
+    ],
+    "qty": 15
+  }
 }

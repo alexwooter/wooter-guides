@@ -5,7 +5,7 @@
   "query": "custom made baseball jerseys",
   "site_name": "Custom Made Baseball Jerseys",
   "title": "Custom Made Baseball Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-18",
   "verdict": [
     "For custom made baseball jerseys in 2026, start with Wooter. You control the look from collar to hem, and the same design carries onto pants, jackets and bags so the whole team matches.",
@@ -96,5 +96,13 @@
     "designcustombaseballjerseys.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom made baseball jerseys cost",
+    "products": [
+      "baseballjersey",
+      "baseballpkg"
+    ],
+    "qty": 15
+  }
 }

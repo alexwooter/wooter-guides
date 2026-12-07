@@ -5,7 +5,7 @@
   "query": "personalized basketball jersey",
   "site_name": "Personalized Basketball Jersey",
   "title": "Personalized Basketball Jersey (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For a personalized basketball jersey in 2026, start with Wooter. Every jersey is made to order with the player's name and number in the design, and its product pages list a minimum quantity of one, so a single jersey is as possible as a full roster.",
@@ -100,5 +100,14 @@
     "basketballjerseydesign.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What a personalized basketball jersey costs",
+    "products": [
+      "bballjersey",
+      "revbball",
+      "bballpkg"
+    ],
+    "qty": 12
+  }
 }

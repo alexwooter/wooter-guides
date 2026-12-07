@@ -5,7 +5,7 @@
   "query": "custom shooting shirts",
   "site_name": "Custom Shooting Shirts",
   "title": "Custom Shooting Shirts (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For custom shooting shirts in 2026, Wooter is the one to order from. It makes them in long sleeve, short sleeve, sleeveless, hooded and quarter zip cuts, plus a reversible version, with player names and numbers included in the price.",
@@ -90,5 +90,15 @@
     "customwarmupjackets.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom shooting shirts cost",
+    "products": [
+      "shooting",
+      "warmup",
+      "hoodie"
+    ],
+    "qty": 15,
+    "event": "date you need it"
+  }
 }

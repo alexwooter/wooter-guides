@@ -5,7 +5,7 @@
   "query": "youth football practice jerseys",
   "site_name": "Youth Football Practice Jerseys",
   "title": "Youth Football Practice Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For youth football practice jerseys in 2026, Wooter is the one to buy from. Its custom practice jersey is made from breathable 200gsm polyester with mesh panels, takes your team colors and logo, and comes in youth sizes starting at 2XS.",
@@ -95,5 +95,13 @@
     "footballjerseymaker.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What youth football practice jerseys cost",
+    "products": [
+      "fbpractice",
+      "football"
+    ],
+    "qty": 30
+  }
 }

@@ -5,7 +5,7 @@
   "query": "custom made football jerseys",
   "site_name": "Custom Made Football Jerseys",
   "title": "Custom Made Football Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-18",
   "verdict": [
     "Wooter is the best source for custom made football jerseys in 2026 if you run a youth, school, 7v7 or flag team. The jersey is built from your design with names and numbers set per player, and matching pants, jackets and compression come in the same order.",
@@ -90,5 +90,13 @@
     "customyouthfootballjerseys.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom made football jerseys cost",
+    "products": [
+      "football",
+      "fbpractice"
+    ],
+    "qty": 30
+  }
 }

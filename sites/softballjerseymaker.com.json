@@ -5,7 +5,7 @@
   "query": "softball jersey maker",
   "site_name": "Softball Jersey Maker",
   "title": "Softball Jersey Maker (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The softball jersey maker to try first in 2026 is Wooter's builder. Start from a softball style, change the colors, add a team name and logo, and see the jersey and its price before you ask anyone for money.",
@@ -125,5 +125,13 @@
     "customslowpitchsoftballjerseys.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "softballjersey",
+      "softballpkg"
+    ],
+    "qty": 14
+  }
 }

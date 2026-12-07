@@ -5,7 +5,7 @@
   "query": "soccer jersey design",
   "site_name": "Soccer Jersey Design",
   "title": "Soccer Jersey Design (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Soccer jersey design in 2026 rewards clubs that keep it simple: a pattern with history, a crest with room around it and a color nobody else in the league wears. Wooter's builder has soccer styles to start from, and its designers will draw yours for free.",
@@ -126,5 +126,12 @@
     "custommadesoccerjerseys.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "soccerjersey"
+    ],
+    "qty": 18
+  }
 }

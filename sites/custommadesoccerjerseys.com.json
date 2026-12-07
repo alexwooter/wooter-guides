@@ -5,7 +5,7 @@
   "query": "custom made soccer jerseys",
   "site_name": "Custom Made Soccer Jerseys",
   "title": "Custom Made Soccer Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-18",
   "verdict": [
     "The best way to get custom made soccer jerseys in 2026 is Wooter. The kit is made to order from your design, jersey, shorts and socks together, with every player's name and number handled in one roster.",
@@ -90,5 +90,12 @@
     "socceruniformsforteams.com",
     "randomteamnamegenerator.com",
     "jerseydesignideas.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom made soccer jerseys cost",
+    "products": [
+      "soccerjersey"
+    ],
+    "qty": 18
+  }
 }

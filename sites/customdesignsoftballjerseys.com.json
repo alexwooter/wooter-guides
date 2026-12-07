@@ -5,7 +5,7 @@
   "query": "custom design softball jerseys",
   "site_name": "Custom Design Softball Jerseys",
   "title": "Custom Design Softball Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "To custom design softball jerseys in 2026, use Wooter. Its builder lets you recolor a finished softball style and add your team name, logo and roster, and its designers will create an original for free if you send a brief.",
@@ -125,5 +125,13 @@
     "fastpitchsoftballuniforms.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "softballjersey",
+      "softballpkg"
+    ],
+    "qty": 14
+  }
 }

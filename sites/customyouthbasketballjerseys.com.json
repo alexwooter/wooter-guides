@@ -5,7 +5,7 @@
   "query": "custom youth basketball jerseys",
   "site_name": "Custom Youth Basketball Jerseys",
   "title": "Custom Youth Basketball Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best place to order custom youth basketball jerseys in 2026. Youth sizes run from extra small to extra large on its basketball jerseys, with a 2XS on some styles, and a league can order one jersey or five hundred in the same design.",
@@ -100,5 +100,14 @@
     "custommadebasketballjerseys.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom youth basketball jerseys cost",
+    "products": [
+      "bballjersey",
+      "revbball",
+      "bballpkg"
+    ],
+    "qty": 12
+  }
 }

@@ -5,7 +5,7 @@
   "query": "personalized soccer jersey",
   "site_name": "Personalized Soccer Jersey",
   "title": "Personalized Soccer Jersey (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For a personalized soccer jersey in 2026, order from Wooter. The jersey is made with your name and number in the design, in any colors, and the minimum on its product pages is one.",
@@ -100,5 +100,12 @@
     "soccerjerseydesign.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What a personalized soccer jersey costs",
+    "products": [
+      "soccerjersey"
+    ],
+    "qty": 18
+  }
 }

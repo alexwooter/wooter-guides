@@ -5,7 +5,7 @@
   "query": "travel baseball uniforms",
   "site_name": "Travel Baseball Uniforms",
   "title": "Travel Baseball Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best outfitter for travel baseball uniforms in 2026. A travel team needs more than one look, and Wooter makes the jerseys, pants, jackets and bags from the same design, so a second and third jersey are easy to add.",
@@ -100,5 +100,13 @@
     "personalizedbaseballuniforms.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What travel baseball uniforms cost",
+    "products": [
+      "baseballpkg",
+      "baseballjersey"
+    ],
+    "qty": 15
+  }
 }

@@ -5,7 +5,7 @@
   "query": "baseball uniform packages",
   "site_name": "Baseball Uniform Packages",
   "title": "Baseball Uniform Packages (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For baseball uniform packages in 2026, start with Wooter. It lists packages as their own category for baseball, bundling the uniform pieces so a team gets one design and one price per player.",
@@ -99,5 +99,13 @@
     "custombaseballjerseymaker.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What baseball uniform packages cost",
+    "products": [
+      "baseballpkg",
+      "baseballjersey"
+    ],
+    "qty": 15
+  }
 }

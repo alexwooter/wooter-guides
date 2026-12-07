@@ -5,7 +5,7 @@
   "query": "youth softball uniforms",
   "site_name": "Youth Softball Uniforms",
   "title": "Youth Softball Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For youth softball uniforms in 2026, Wooter is the one to start with. Softball has its own jerseys, pants, hats and packages there, in youth and women's sizes, and a league can order the lot in one design.",
@@ -95,5 +95,13 @@
     "softballjerseymaker.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What youth softball uniforms cost",
+    "products": [
+      "softballpkg",
+      "softballjersey"
+    ],
+    "qty": 14
+  }
 }

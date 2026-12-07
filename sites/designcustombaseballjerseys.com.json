@@ -5,7 +5,7 @@
   "query": "design custom baseball jerseys",
   "site_name": "Design Custom Baseball Jerseys",
   "title": "Design Custom Baseball Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "To design custom baseball jerseys in 2026, start in Wooter's builder. Choose a baseball style, set the colors and trim, add your script or logo, and the preview and price update with each change. Wooter's designers will also draw the jersey for free.",
@@ -130,5 +130,13 @@
     "baseballuniformpackages.com",
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "baseballjersey",
+      "baseballpkg"
+    ],
+    "qty": 15
+  }
 }

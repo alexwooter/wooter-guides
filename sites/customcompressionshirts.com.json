@@ -5,7 +5,7 @@
   "query": "custom compression shirts",
   "site_name": "Custom Compression Shirts",
   "title": "Custom Compression Shirts (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best source of custom compression shirts in 2026. It makes short sleeve, long sleeve, sleeveless, racerback and hooded compression tops, each fully sublimated in your design with names and numbers included.",
@@ -85,5 +85,14 @@
     "customteambackpacks.com",
     "randomteamnamegenerator.com",
     "jerseydesignideas.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom compression shirts cost",
+    "products": [
+      "compression",
+      "shooting"
+    ],
+    "qty": 15,
+    "event": "date you need it"
+  }
 }

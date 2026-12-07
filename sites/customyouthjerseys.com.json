@@ -5,7 +5,7 @@
   "query": "custom youth jerseys",
   "site_name": "Custom Youth Jerseys",
   "title": "Custom Youth Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For custom youth jerseys in 2026, across any sport, start with Wooter. Youth sizes are listed on its jerseys in every sport, sizing kits let kids try samples, and leagues can order one layout in a color per team.",
@@ -99,5 +99,19 @@
     "jerseydesignideas.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom youth jerseys cost",
+    "products": [
+      "bballjersey",
+      "soccerjersey",
+      "baseballjersey",
+      "football",
+      "volleyjersey",
+      "flagjersey",
+      "softballjersey",
+      "singlet"
+    ],
+    "qty": 15
+  }
 }

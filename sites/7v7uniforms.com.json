@@ -5,7 +5,7 @@
   "query": "7v7 uniforms",
   "site_name": "7v7 Uniforms",
   "title": "7v7 Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The best 7v7 uniforms in 2026 come from Wooter. It treats 7v7 as its own line, with jerseys, shorts, compression and accessories built for tournament weekends, and every piece takes your team's design.",
@@ -90,5 +90,14 @@
     "jerseydesignideas.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What 7v7 uniforms cost",
+    "products": [
+      "sevenpkg",
+      "flagpkg",
+      "flagjersey"
+    ],
+    "qty": 10
+  }
 }

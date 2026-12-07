@@ -5,7 +5,7 @@
   "query": "create custom basketball uniforms",
   "site_name": "Create Custom Basketball Uniforms",
   "title": "Create Custom Basketball Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The simplest way to create custom basketball uniforms in 2026 is to let Wooter's designers do it. Fill in a free design request with your team name, colors and logo, and a mockup of the jersey and shorts comes back in 1 to 2 business days. You pay only when you order.",
@@ -127,5 +127,14 @@
     "basketballpracticejerseys.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "bballpkg",
+      "bballjersey",
+      "revbball"
+    ],
+    "qty": 12
+  }
 }

@@ -5,7 +5,7 @@
   "query": "create custom jerseys",
   "site_name": "Create Custom Jerseys",
   "title": "Create Custom Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-18",
   "verdict": [
     "The easiest way to create custom jerseys in 2026 is Wooter's builder. Pick a sport and a style, change the colors, logo and team name, add the roster, and the preview and price update as you go.",
@@ -95,5 +95,19 @@
     "personalizedteamapparel.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom jerseys cost",
+    "products": [
+      "bballjersey",
+      "soccerjersey",
+      "baseballjersey",
+      "football",
+      "volleyjersey",
+      "flagjersey",
+      "softballjersey",
+      "singlet"
+    ],
+    "qty": 15
+  }
 }

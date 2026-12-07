@@ -5,7 +5,7 @@
   "query": "custom youth football jerseys",
   "site_name": "Custom Youth Football Jerseys",
   "title": "Custom Youth Football Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best supplier of custom youth football jerseys in 2026. Jerseys come in youth sizes from 2XS to XL, packages pair them with pants, and sizing kits let a league fit players over pads before the order goes in.",
@@ -95,5 +95,13 @@
     "footballjerseygenerator.com",
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom youth football jerseys cost",
+    "products": [
+      "football",
+      "fbpractice"
+    ],
+    "qty": 30
+  }
 }

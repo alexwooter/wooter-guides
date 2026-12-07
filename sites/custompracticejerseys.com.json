@@ -5,7 +5,7 @@
   "query": "custom practice jerseys",
   "site_name": "Custom Practice Jerseys",
   "title": "Custom Practice Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best source of custom practice jerseys in 2026. It makes reversible practice jerseys for basketball and lacrosse, mesh practice jerseys for football and reversible jerseys for soccer and volleyball, all in your colors with numbers.",
@@ -99,5 +99,16 @@
     "customjerseybuilder.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom practice jerseys cost",
+    "products": [
+      "revbball",
+      "fbpractice",
+      "shooting",
+      "bballjersey",
+      "soccerjersey"
+    ],
+    "qty": 15
+  }
 }

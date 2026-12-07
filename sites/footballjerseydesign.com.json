@@ -5,7 +5,7 @@
   "query": "football jersey design",
   "site_name": "Football Jersey Design",
   "title": "Football Jersey Design (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Football jersey design in 2026 is about numbers first and everything else second. Wooter's builder has football styles that leave the numbers room, and its designers will create an original for free.",
@@ -121,5 +121,13 @@
     "youthfootballpracticejerseys.com",
     "jerseydesignideas.com",
     "cheapcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "football",
+      "fbpractice"
+    ],
+    "qty": 30
+  }
 }

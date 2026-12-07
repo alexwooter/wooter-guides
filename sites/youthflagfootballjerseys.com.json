@@ -5,7 +5,7 @@
   "query": "youth flag football jerseys",
   "site_name": "Youth Flag Football Jerseys",
   "title": "Youth Flag Football Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best place to order youth flag football jerseys in 2026. Youth sizes run from extra small to extra large, a reversible jersey is available for leagues, and matching shorts come from the same design.",
@@ -89,5 +89,13 @@
     "randomteamnamegenerator.com",
     "jerseydesignideas.com",
     "cheapcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What youth flag football jerseys cost",
+    "products": [
+      "flagjersey",
+      "flagpkg"
+    ],
+    "qty": 10
+  }
 }

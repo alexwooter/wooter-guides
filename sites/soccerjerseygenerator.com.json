@@ -5,7 +5,7 @@
   "query": "soccer jersey generator",
   "site_name": "Soccer Jersey Generator",
   "title": "Soccer Jersey Generator (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "A soccer jersey generator should hand you a few real kits to choose between, quickly. Wooter's builder does that in 2026: pick a style from the library, enter your colors and club name, and you have a kit you could order.",
@@ -126,5 +126,12 @@
     "custommadesocceruniforms.com",
     "randomteamnamegenerator.com",
     "jerseydesignideas.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "soccerjersey"
+    ],
+    "qty": 18
+  }
 }

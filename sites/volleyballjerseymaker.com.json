@@ -5,7 +5,7 @@
   "query": "volleyball jersey maker",
   "site_name": "Volleyball Jersey Maker",
   "title": "Volleyball Jersey Maker (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The volleyball jersey maker to try in 2026 is Wooter's builder. Choose a style, apply your colors, add the team name and logo, and make the libero version by swapping the colors.",
@@ -130,5 +130,12 @@
     "jerseydesignideas.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "volleyjersey"
+    ],
+    "qty": 12
+  }
 }

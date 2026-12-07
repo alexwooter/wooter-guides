@@ -5,7 +5,7 @@
   "query": "personalized baseball uniforms",
   "site_name": "Personalized Baseball Uniforms",
   "title": "Personalized Baseball Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For personalized baseball uniforms in 2026, choose Wooter. Every player gets a jersey and pants in their own sizes with their own name and number, and the roster that drives it is entered once.",
@@ -99,5 +99,13 @@
     "customyouthbaseballjerseys.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What personalized baseball uniforms cost",
+    "products": [
+      "baseballpkg",
+      "baseballjersey"
+    ],
+    "qty": 15
+  }
 }

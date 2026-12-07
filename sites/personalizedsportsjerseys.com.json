@@ -5,7 +5,7 @@
   "query": "personalized sports jerseys",
   "site_name": "Personalized Sports Jerseys",
   "title": "Personalized Sports Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best place to order personalized sports jerseys in 2026. In every sport it sells, the jersey is made with each player's name and number in the design, and one jersey is as welcome as a full roster.",
@@ -99,5 +99,19 @@
     "fundraisingideasforsportsteams.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What personalized sports jerseys cost",
+    "products": [
+      "bballjersey",
+      "soccerjersey",
+      "baseballjersey",
+      "football",
+      "volleyjersey",
+      "flagjersey",
+      "softballjersey",
+      "singlet"
+    ],
+    "qty": 15
+  }
 }

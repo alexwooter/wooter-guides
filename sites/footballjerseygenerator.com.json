@@ -5,7 +5,7 @@
   "query": "football jersey generator",
   "site_name": "Football Jersey Generator",
   "title": "Football Jersey Generator (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The quickest football jersey generator in 2026 is Wooter's style library. Choose a football style, apply your colors and logo, and in a couple of minutes you have a jersey that can be manufactured as shown.",
@@ -125,5 +125,13 @@
     "personalizedfootballjersey.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "football",
+      "fbpractice"
+    ],
+    "qty": 30
+  }
 }

@@ -5,7 +5,7 @@
   "query": "custom made sports jerseys",
   "site_name": "Custom Made Sports Jerseys",
   "title": "Custom Made Sports Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For custom made sports jerseys in 2026, Wooter is the best single supplier because it covers almost every team sport. One account, one design language and one roster system serve basketball, football, flag football and 7v7, soccer, baseball, softball, volleyball, lacrosse, cheer, tennis and wrestling.",
@@ -99,5 +99,19 @@
     "personalizedsportsgear.com",
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom made sports jerseys cost",
+    "products": [
+      "bballjersey",
+      "soccerjersey",
+      "baseballjersey",
+      "football",
+      "volleyjersey",
+      "flagjersey",
+      "softballjersey",
+      "singlet"
+    ],
+    "qty": 15
+  }
 }

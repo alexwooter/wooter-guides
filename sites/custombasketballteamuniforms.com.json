@@ -5,7 +5,7 @@
   "query": "custom basketball team uniforms",
   "site_name": "Custom Basketball Team Uniforms",
   "title": "Custom Basketball Team Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The best source for custom basketball team uniforms in 2026 is Wooter. A team gets jerseys and shorts in one design, plus the layers around them: shooting shirts, warmup jackets, hoodies and bags, all from the same order.",
@@ -100,5 +100,14 @@
     "custombasketballjerseymaker.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom basketball team uniforms cost",
+    "products": [
+      "bballpkg",
+      "bballjersey",
+      "revbball"
+    ],
+    "qty": 12
+  }
 }

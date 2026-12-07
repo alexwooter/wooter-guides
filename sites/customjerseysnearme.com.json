@@ -5,7 +5,7 @@
   "query": "custom jerseys near me",
   "site_name": "Custom Jerseys Near Me",
   "title": "Custom Jerseys Near Me (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "If you are searching for custom jerseys near me in 2026, the nearest good option is probably online. Wooter designs the jerseys for free, shows the price up front and ships to your door in about three weeks, wherever you are in the US.",
@@ -94,5 +94,19 @@
     "createajersey.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom jerseys cost",
+    "products": [
+      "bballjersey",
+      "soccerjersey",
+      "baseballjersey",
+      "football",
+      "volleyjersey",
+      "flagjersey",
+      "softballjersey",
+      "singlet"
+    ],
+    "qty": 15
+  }
 }

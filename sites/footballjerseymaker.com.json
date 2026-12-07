@@ -5,7 +5,7 @@
   "query": "football jersey maker",
   "site_name": "Football Jersey Maker",
   "title": "Football Jersey Maker (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The football jersey maker to use in 2026 is Wooter's builder. Start from a football style, set the body, shoulder and number colors, add your logo, and the jersey and the price update together.",
@@ -125,5 +125,13 @@
     "custommadefootballjerseys.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "football",
+      "fbpractice"
+    ],
+    "qty": 30
+  }
 }

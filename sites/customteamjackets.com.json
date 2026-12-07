@@ -5,7 +5,7 @@
   "query": "custom team jackets",
   "site_name": "Custom Team Jackets",
   "title": "Custom Team Jackets (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For custom team jackets in 2026, start with Wooter. It makes warmup jackets, track jackets, quarter zips, bombers and varsity jackets, each in your design, so the jacket matches the uniform under it.",
@@ -94,5 +94,15 @@
     "customcompressionshirts.com",
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom team jackets cost",
+    "products": [
+      "jacket",
+      "warmup",
+      "varsity"
+    ],
+    "qty": 15,
+    "event": "date you need it"
+  }
 }

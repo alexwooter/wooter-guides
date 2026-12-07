@@ -5,7 +5,7 @@
   "query": "baseball jersey design",
   "site_name": "Baseball Jersey Design",
   "title": "Baseball Jersey Design (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The strongest baseball jersey design in 2026 is usually the simplest one: a clean body, one kind of trim and a script people can read from the outfield. Wooter's builder has baseball styles built that way, and its designers will draw an original for free.",
@@ -126,5 +126,13 @@
     "custommadebaseballuniforms.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "baseballjersey",
+      "baseballpkg"
+    ],
+    "qty": 15
+  }
 }

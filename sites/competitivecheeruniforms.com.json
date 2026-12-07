@@ -5,7 +5,7 @@
   "query": "competitive cheer uniforms",
   "site_name": "Competitive Cheer Uniforms",
   "title": "Competitive Cheer Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For competitive cheer uniforms in 2026, the right maker depends on the look. Wooter is the pick for a fully sublimated competition uniform delivered in about three weeks at a published price. For rhinestones, mesh insets and couture detail, talk to Fly Athletics or Varsity Spirit.",
@@ -99,5 +99,13 @@
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What competitive cheer uniforms cost",
+    "products": [
+      "cheerpkg"
+    ],
+    "qty": 20,
+    "event": "first event"
+  }
 }

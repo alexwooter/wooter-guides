@@ -5,7 +5,7 @@
   "query": "custom jersey creator",
   "site_name": "Custom Jersey Creator",
   "title": "Custom Jersey Creator (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The custom jersey creator to use in 2026 is Wooter's builder. Choose your sport, pick one of 500+ styles, and change the colors, logo, team name and roster with a live preview and the price on screen.",
@@ -130,5 +130,19 @@
     "personalizedsportsapparel.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "bballjersey",
+      "soccerjersey",
+      "baseballjersey",
+      "football",
+      "volleyjersey",
+      "flagjersey",
+      "softballjersey",
+      "singlet"
+    ],
+    "qty": 15
+  }
 }

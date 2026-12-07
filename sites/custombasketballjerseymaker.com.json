@@ -5,7 +5,7 @@
   "query": "custom basketball jersey maker",
   "site_name": "Custom Basketball Jersey Maker",
   "title": "Custom Basketball Jersey Maker (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-18",
   "verdict": [
     "The best custom basketball jersey maker in 2026 is Wooter's builder. Choose a basketball style, recolor it, drop in your logo and team name, and the jersey renders live with the price beside it.",
@@ -95,5 +95,14 @@
     "basketballuniformgenerator.com",
     "jerseydesignideas.com",
     "cheapcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "bballjersey",
+      "revbball",
+      "bballpkg"
+    ],
+    "qty": 12
+  }
 }

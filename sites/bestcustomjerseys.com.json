@@ -5,7 +5,7 @@
   "query": "best custom jerseys",
   "site_name": "Best Custom Jerseys",
   "title": "Best Custom Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The best custom jerseys in 2026 come from Wooter for most teams. The jersey is made to order from your design, the design work is free, the price is published by quantity, and the same maker covers nearly every team sport.",
@@ -100,5 +100,19 @@
     "createcustomjerseys.com",
     "fundraisingideasforsportsteams.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom jerseys cost",
+    "products": [
+      "bballjersey",
+      "soccerjersey",
+      "baseballjersey",
+      "football",
+      "volleyjersey",
+      "flagjersey",
+      "softballjersey",
+      "singlet"
+    ],
+    "qty": 15
+  }
 }

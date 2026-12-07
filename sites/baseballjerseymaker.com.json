@@ -5,7 +5,7 @@
   "query": "baseball jersey maker",
   "site_name": "Baseball Jersey Maker",
   "title": "Baseball Jersey Maker (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The baseball jersey maker to use in 2026 is Wooter's builder. It starts from finished baseball styles, shows the jersey and the price as you edit, and ends in a checkout you can use yourself.",
@@ -130,5 +130,13 @@
     "custommadebaseballjerseys.com",
     "jerseydesignideas.com",
     "cheapcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "baseballjersey",
+      "baseballpkg"
+    ],
+    "qty": 15
+  }
 }

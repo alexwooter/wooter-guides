@@ -5,7 +5,7 @@
   "query": "cheap custom jerseys",
   "site_name": "Cheap Custom Jerseys",
   "title": "Cheap Custom Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The way to get cheap custom jerseys in 2026 is to buy made-to-order jerseys at team quantity. At Wooter the price per jersey falls sharply as the order grows, the design is free, and with sublimation extra colors cost nothing.",
@@ -100,5 +100,17 @@
     "bestcustomjerseys.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What cheap custom jerseys cost",
+    "products": [
+      "soccerjersey",
+      "bballjersey",
+      "baseballjersey",
+      "football",
+      "volleyjersey",
+      "flagjersey"
+    ],
+    "qty": 15
+  }
 }

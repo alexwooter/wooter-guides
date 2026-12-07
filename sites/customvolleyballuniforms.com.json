@@ -5,7 +5,7 @@
   "query": "custom volleyball uniforms",
   "site_name": "Custom Volleyball Uniforms",
   "title": "Custom Volleyball Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is our first choice for custom volleyball uniforms in 2026. Jerseys, shorts and bags are in one catalog, packages bundle them, and the whole uniform is made from one design.",
@@ -100,5 +100,12 @@
     "jerseydesignideas.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom volleyball uniforms cost",
+    "products": [
+      "volleyjersey"
+    ],
+    "qty": 12
+  }
 }

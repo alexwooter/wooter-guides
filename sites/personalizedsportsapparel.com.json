@@ -5,7 +5,7 @@
   "query": "personalized sports apparel",
   "site_name": "Personalized Sports Apparel",
   "title": "Personalized Sports Apparel (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the pick for personalized sports apparel in 2026 if you want it made for you. Shirts, hoodies, jackets and shorts are produced in your design with your name, and the minimum on most items is one.",
@@ -89,5 +89,18 @@
     "jerseysizechart.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What personalized sports apparel costs",
+    "products": [
+      "hoodie",
+      "warmup",
+      "jacket",
+      "backpack",
+      "compression",
+      "shooting"
+    ],
+    "qty": 15,
+    "event": "date you need it"
+  }
 }

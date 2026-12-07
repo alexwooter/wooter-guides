@@ -5,7 +5,7 @@
   "query": "custom made baseball uniforms",
   "site_name": "Custom Made Baseball Uniforms",
   "title": "Custom Made Baseball Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For custom made baseball uniforms in 2026, Wooter is the place to start. The jersey, pants and jacket are made to order from one design, caps sit in the same catalog, and a roster entered once carries across every piece.",
@@ -100,5 +100,13 @@
     "baseballjerseymaker.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom made baseball uniforms cost",
+    "products": [
+      "baseballpkg",
+      "baseballjersey"
+    ],
+    "qty": 15
+  }
 }

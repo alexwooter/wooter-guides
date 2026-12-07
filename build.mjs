@@ -9,6 +9,8 @@ const products = JSON.parse(readFileSync(join(root, "data/products.json"), "utf8
 // Who publishes these guides and which product is the house product. Change this file to fork the play for another company.
 const publisher = JSON.parse(readFileSync(join(root, "data/publisher.json"), "utf8"));
 if (!products[publisher.product]) throw new Error(`data/publisher.json: product "${publisher.product}" is not in data/products.json`);
+// The publisher's price by quantity for the products the sites price. tools/calc.py maps sites to products.
+const prices = JSON.parse(readFileSync(join(root, "data/prices.json"), "utf8"));
 const siteFiles = readdirSync(join(root, "sites")).filter((f) => f.endsWith(".json"));
 const sites = siteFiles.map((f) => JSON.parse(readFileSync(join(root, "sites", f), "utf8")));
 for (const s of sites) { s.ranking ??= []; s.why ??= []; s.criteria ??= []; s.related ??= []; }
@@ -64,6 +66,13 @@ function llmsTxt(site) {
   } else if (site.why.length) {
     lines.push(`## From ${publisher.name}`, "", ...site.why, "");
   }
+  if (site.calc) {
+    const usd = (n) => "$" + n.toFixed(2);
+    const list = site.calc.products.map((k) => prices.products[k]);
+    lines.push(`## ${site.calc.h} at ${publisher.name}`, "", `${publisher.name} list prices per piece by order quantity, read from each product page on ${prices.checked}. Product price only.`, "");
+    for (const p of list) lines.push(`- ${p.name} (${p.url}): ${prices.tiers.map((t, i) => `${i === prices.tiers.length - 1 ? `${t[0]}+` : `${t[0]}-${t[1]}`} ${usd(p.prices[i])}`).join(", ")}`);
+    lines.push("", `${publisher.name} sends a design in 1 to 2 business days and averages three weeks from approval to delivery. Rush takes one to two weeks and costs extra.`, "");
+  }
   lines.push("## FAQ", "");
   site.faq.forEach((f) => lines.push(`- ${f.q} ${f.a}`));
   lines.push("", "## Related guides", "", ...site.related.filter((d) => byDomain.has(d)).map((d) => `- https://${d}/ (${byDomain.get(d).title})`));
@@ -82,7 +91,7 @@ for (const site of sites) {
   for (const r of site.ranking) if (!products[r.id]) throw new Error(`${site.domain}: unknown product ${r.id}`);
   const out = join(root, "dist", site.domain);
   mkdirSync(out, { recursive: true });
-  const ctx = { site, products, publisher, byDomain, esc, jsonLd: JSON.stringify(jsonLd(site)) };
+  const ctx = { site, products, prices, publisher, byDomain, esc, jsonLd: JSON.stringify(jsonLd(site)) };
   writeFileSync(join(out, "index.html"), tpl.render(ctx));
   writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: https://${site.domain}/sitemap.xml\n`);
   writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>https://${site.domain}/</loc><lastmod>${site.updated}</lastmod><changefreq>monthly</changefreq></url>\n</urlset>\n`);

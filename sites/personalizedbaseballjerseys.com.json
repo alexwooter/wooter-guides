@@ -5,7 +5,7 @@
   "query": "personalized baseball jerseys",
   "site_name": "Personalized Baseball Jerseys",
   "title": "Personalized Baseball Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best place to order personalized baseball jerseys in 2026. Each jersey is made with the player's name and number in the design, the minimum is one on most product pages, and sizes run from youth through men's.",
@@ -100,5 +100,13 @@
     "baseballjerseydesign.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What personalized baseball jerseys cost",
+    "products": [
+      "baseballjersey",
+      "baseballpkg"
+    ],
+    "qty": 15
+  }
 }

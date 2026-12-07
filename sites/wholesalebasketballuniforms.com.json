@@ -5,7 +5,7 @@
   "query": "wholesale basketball uniforms",
   "site_name": "Wholesale Basketball Uniforms",
   "title": "Wholesale Basketball Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For wholesale basketball uniforms in 2026, Wooter is the pick because its volume pricing is published. Every product page has a price breakdown by quantity, running from a single piece up to 1,000 and more, so a league or reseller can see the per-uniform cost before talking to anyone.",
@@ -100,5 +100,14 @@
     "personalizedbasketballjersey.com",
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What wholesale basketball uniforms cost",
+    "products": [
+      "bballpkg",
+      "bballjersey",
+      "revbball"
+    ],
+    "qty": 12
+  }
 }

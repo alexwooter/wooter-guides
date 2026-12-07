@@ -5,7 +5,7 @@
   "query": "custom youth wrestling singlets",
   "site_name": "Custom Youth Wrestling Singlets",
   "title": "Custom Youth Wrestling Singlets (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is our pick for custom youth wrestling singlets in 2026. A club can order any number in youth sizes, the design is free, and a sizing kit lets kids try a singlet on before the order.",
@@ -94,5 +94,13 @@
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom youth wrestling singlets cost",
+    "products": [
+      "singlet"
+    ],
+    "qty": 14,
+    "event": "first meet"
+  }
 }

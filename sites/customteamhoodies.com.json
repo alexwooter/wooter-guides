@@ -5,7 +5,7 @@
   "query": "custom team hoodies",
   "site_name": "Custom Team Hoodies",
   "title": "Custom Team Hoodies (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter makes the best custom team hoodies in 2026 for teams that want the hoodie to match the uniform. They come fully sublimated or in a cotton blend with embroidery, vinyl or tackle twill, and player names and numbers are included.",
@@ -90,5 +90,14 @@
     "customteamjackets.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom team hoodies cost",
+    "products": [
+      "hoodie",
+      "warmup"
+    ],
+    "qty": 15,
+    "event": "date you need it"
+  }
 }

@@ -5,7 +5,7 @@
   "query": "custom made soccer uniforms",
   "site_name": "Custom Made Soccer Uniforms",
   "title": "Custom Made Soccer Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For custom made soccer uniforms in 2026, Wooter is the best starting point. The uniform is made to order as a full kit: jersey, shorts and socks from one design, with a goalkeeper kit in the same style and warmup jackets to match.",
@@ -100,5 +100,12 @@
     "personalizedsoccerjersey.com",
     "jerseydesignideas.com",
     "cheapcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom made soccer uniforms cost",
+    "products": [
+      "soccerjersey"
+    ],
+    "qty": 18
+  }
 }

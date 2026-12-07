@@ -5,7 +5,7 @@
   "query": "reversible basketball jerseys",
   "site_name": "Reversible Basketball Jerseys",
   "title": "Reversible Basketball Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The best reversible basketball jerseys in 2026 come from Wooter. Both sides are fully sublimated with your design, there are V-neck, round neck, racerback and sleeved cuts, and a lighter single-ply version exists for teams that find two layers too warm.",
@@ -100,5 +100,14 @@
     "custombasketballteamuniforms.com",
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What reversible basketball jerseys cost",
+    "products": [
+      "revbball",
+      "bballjersey",
+      "bballpkg"
+    ],
+    "qty": 12
+  }
 }

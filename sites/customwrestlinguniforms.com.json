@@ -5,7 +5,7 @@
   "query": "custom wrestling uniforms",
   "site_name": "Custom Wrestling Uniforms",
   "title": "Custom Wrestling Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For custom wrestling uniforms in 2026, Wooter is where to start. Its singlets are fully sublimated in your design, the minimum is one, delivery is about three weeks, and shorts and outerwear come from the same catalog.",
@@ -95,5 +95,13 @@
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom wrestling uniforms cost",
+    "products": [
+      "singlet"
+    ],
+    "qty": 14,
+    "event": "first meet"
+  }
 }

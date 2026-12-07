@@ -5,7 +5,7 @@
   "query": "custom warm up jackets",
   "site_name": "Custom Warm Up Jackets",
   "title": "Custom Warm Up Jackets (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best place to order custom warm up jackets in 2026. Its warmup jackets are fully sublimated in your team's design, come in full zip, cuffless and quarter zip cuts, and run from youth sizes to large adult sizes.",
@@ -90,5 +90,15 @@
     "customteamhoodies.com",
     "randomteamnamegenerator.com",
     "jerseydesignideas.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom warm up jackets cost",
+    "products": [
+      "warmup",
+      "jacket",
+      "hoodie"
+    ],
+    "qty": 15,
+    "event": "date you need it"
+  }
 }

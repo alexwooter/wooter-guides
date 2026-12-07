@@ -5,7 +5,7 @@
   "query": "basketball practice jerseys",
   "site_name": "Basketball Practice Jerseys",
   "title": "Basketball Practice Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For basketball practice jerseys in 2026, Wooter is the first place to look. Its reversible practice jersey gives a squad two colors in one lightweight top, each side printed with your team name and numbers, in youth, women's and men's sizes.",
@@ -100,5 +100,14 @@
     "basketballuniformpackages.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What basketball practice jerseys cost",
+    "products": [
+      "revbball",
+      "bballjersey",
+      "shooting"
+    ],
+    "qty": 12
+  }
 }

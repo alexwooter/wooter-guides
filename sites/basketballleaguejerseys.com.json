@@ -5,7 +5,7 @@
   "query": "basketball league jerseys",
   "site_name": "Basketball League Jerseys",
   "title": "Basketball League Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best supplier of basketball league jerseys in 2026. A league can run one layout in a different color for every team, order reversibles so any two teams can play each other, and add late teams in the same design.",
@@ -100,5 +100,14 @@
     "createcustombasketballuniforms.com",
     "randomteamnamegenerator.com",
     "jerseydesignideas.com"
-  ]
+  ],
+  "calc": {
+    "h": "What basketball league jerseys cost",
+    "products": [
+      "bballjersey",
+      "revbball",
+      "bballpkg"
+    ],
+    "qty": 12
+  }
 }

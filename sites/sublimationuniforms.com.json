@@ -5,7 +5,7 @@
   "query": "sublimation uniforms",
   "site_name": "Sublimation Uniforms",
   "title": "Sublimation Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For sublimation uniforms in 2026, Wooter is our first choice. Its custom uniforms are fully sublimated, which means any color and any pattern at the same price, with names, numbers and logos dyed into the fabric.",
@@ -99,5 +99,17 @@
     "customjerseydesign.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What sublimation uniforms cost",
+    "products": [
+      "bballpkg",
+      "baseballpkg",
+      "softballpkg",
+      "flagpkg",
+      "cheerpkg",
+      "soccerjersey"
+    ],
+    "qty": 15
+  }
 }

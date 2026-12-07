@@ -5,7 +5,7 @@
   "query": "youth cheer uniforms",
   "site_name": "Youth Cheer Uniforms",
   "title": "Youth Cheer Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best source of youth cheer uniforms in 2026 for rec leagues and youth football programs. The uniforms are sublimated, the design is free, a sizing kit lets every child try one on, and the order arrives in about three weeks.",
@@ -99,5 +99,13 @@
     "bestcustomjerseys.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What youth cheer uniforms cost",
+    "products": [
+      "cheerpkg"
+    ],
+    "qty": 20,
+    "event": "first event"
+  }
 }

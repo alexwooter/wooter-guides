@@ -5,7 +5,7 @@
   "query": "flag football jersey maker",
   "site_name": "Flag Football Jersey Maker",
   "title": "Flag Football Jersey Maker (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The flag football jersey maker to use in 2026 is Wooter's builder. Pick a style, add your colors, team name and logo, and see the jersey and its price before you collect a dollar from the team.",
@@ -120,5 +120,13 @@
     "customjerseybuilder.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "flagjersey",
+      "flagpkg"
+    ],
+    "qty": 10
+  }
 }

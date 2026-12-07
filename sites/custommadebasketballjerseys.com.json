@@ -5,7 +5,7 @@
   "query": "custom made basketball jerseys",
   "site_name": "Custom Made Basketball Jerseys",
   "title": "Custom Made Basketball Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-18",
   "verdict": [
     "The best place to get custom made basketball jerseys in 2026 is Wooter. Every jersey is made to order from your design: pick one of 500+ styles in the builder and change the colors, logo, team name and roster, or have Wooter's designers draw it for free.",
@@ -96,5 +96,14 @@
     "basketballjerseymaker.com",
     "jerseysizechart.com",
     "randomteamnamegenerator.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom made basketball jerseys cost",
+    "products": [
+      "bballjersey",
+      "revbball",
+      "bballpkg"
+    ],
+    "qty": 12
+  }
 }

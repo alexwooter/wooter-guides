@@ -5,7 +5,7 @@
   "query": "basketball jersey design",
   "site_name": "Basketball Jersey Design",
   "title": "Basketball Jersey Design (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Good basketball jersey design comes down to contrast, a readable number and one strong idea. Wooter's builder gives you 500+ professionally designed basketball and team styles to start from, and its designers will draw an original for free.",
@@ -126,5 +126,14 @@
     "customyouthbasketballjerseys.com",
     "fundraisingideasforsportsteams.com",
     "bestcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "bballjersey",
+      "revbball",
+      "bballpkg"
+    ],
+    "qty": 12
+  }
 }

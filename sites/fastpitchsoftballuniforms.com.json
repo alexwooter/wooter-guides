@@ -5,7 +5,7 @@
   "query": "fastpitch softball uniforms",
   "site_name": "Fastpitch Softball Uniforms",
   "title": "Fastpitch Softball Uniforms (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is our pick for fastpitch softball uniforms in 2026. A fastpitch team needs jerseys, pants and usually more than one look for a tournament weekend, and Wooter makes them from one design with the roster entered once.",
@@ -94,5 +94,13 @@
     "youthsoftballuniforms.com",
     "jerseydesignideas.com",
     "cheapcustomjerseys.com"
-  ]
+  ],
+  "calc": {
+    "h": "What fastpitch softball uniforms cost",
+    "products": [
+      "softballpkg",
+      "softballjersey"
+    ],
+    "qty": 14
+  }
 }

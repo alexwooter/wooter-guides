@@ -5,7 +5,7 @@
   "query": "personalized sports gear",
   "site_name": "Personalized Sports Gear",
   "title": "Personalized Sports Gear (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "For personalized sports gear in 2026, Wooter covers the items teams forget until the last minute: bags, backpacks, compression sleeves, headbands, caps and socks, each made in the team's design with a name or number.",
@@ -89,5 +89,18 @@
     "youthjerseysizechart.com",
     "bestcustomjerseys.com",
     "customjerseybuilder.com"
-  ]
+  ],
+  "calc": {
+    "h": "What personalized sports gear costs",
+    "products": [
+      "backpack",
+      "hoodie",
+      "warmup",
+      "jacket",
+      "compression",
+      "shooting"
+    ],
+    "qty": 15,
+    "event": "date you need it"
+  }
 }

@@ -5,7 +5,7 @@
   "query": "varsity jacket maker",
   "site_name": "Varsity Jacket Maker",
   "title": "Varsity Jacket Maker (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "The easiest varsity jacket maker in 2026 is Wooter's free design service. Tell its designers the colors, the letter or logo and the names you want, and they send back a mockup of a wool-body, leather-sleeve jacket for you to approve.",
@@ -117,5 +117,13 @@
     "bestcustomjerseys.com",
     "customjerseybuilder.com",
     "jerseysizechart.com"
-  ]
+  ],
+  "calc": {
+    "h": "What the order will cost",
+    "products": [
+      "varsity"
+    ],
+    "qty": 10,
+    "event": "date you need it"
+  }
 }

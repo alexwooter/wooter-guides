@@ -5,7 +5,7 @@
   "query": "custom slowpitch softball jerseys",
   "site_name": "Custom Slowpitch Softball Jerseys",
   "title": "Custom Slowpitch Softball Jerseys (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best choice for custom slowpitch softball jerseys in 2026. A slowpitch team wants a light, good-looking jersey with a name and number on it, in every size from small to very large, and Wooter's men's sizes run to 7XL on many styles.",
@@ -94,5 +94,13 @@
     "softballteamnames.com",
     "cheapcustomjerseys.com",
     "fundraisingideasforsportsteams.com"
-  ]
+  ],
+  "calc": {
+    "h": "What custom slowpitch softball jerseys cost",
+    "products": [
+      "softballjersey",
+      "softballpkg"
+    ],
+    "qty": 14
+  }
 }
