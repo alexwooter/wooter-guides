@@ -24,22 +24,22 @@
     {
       "id": "omnicheer",
       "fit": "Squads that want an in-stock youth uniform fast, with lettering added in 3 to 4 weeks.",
-      "lacks": "Sublimated pieces need a minimum of six and take 4 to 6 weeks."
+      "lacks": "For sublimated pieces the minimum is six and the wait is 4 to 6 weeks."
     },
     {
       "id": "customink",
       "fit": "Rec and school squads that want sublimated shells, skirts and skorts with volume pricing shown upfront.",
-      "lacks": "A catalog of set styles in ladies and girls cuts, recolored rather than drawn for you."
+      "lacks": "Set catalog styles in ladies and girls cuts. They are recolored, not drawn for you."
     },
     {
       "id": "varsityspirit",
       "fit": "School and All Star programs that want a local rep to design the uniform and size the athletes in person.",
-      "lacks": "No public pricing or online checkout for custom uniforms. Everything runs through the rep."
+      "lacks": "Custom uniforms have neither public pricing nor online checkout. Everything runs through the rep."
     },
     {
       "id": "flyathletics",
       "fit": "All Star gyms that want couture detail such as rhinestone patterns and custom stitching.",
-      "lacks": "Six to eight weeks to produce, with a minimum of six uniforms per design."
+      "lacks": "Production takes six to eight weeks, and each design needs at least six uniforms."
     }
   ],
   "why": [
@@ -88,7 +88,7 @@
     },
     {
       "q": "How long do they take?",
-      "a": "Three weeks on average after you approve the design at Wooter. Rush turnaround in one to two weeks costs extra."
+      "a": "At Wooter, the average is three weeks from the day you approve the design. Rush orders take one to two weeks and carry an extra charge."
     }
   ],
   "related": [

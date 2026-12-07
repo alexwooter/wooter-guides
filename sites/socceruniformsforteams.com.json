@@ -30,12 +30,12 @@
     {
       "id": "champro",
       "fit": "Clubs that order through a dealer and want cut-and-sew sublimated kits.",
-      "lacks": "Dealer ordering only, with no public price list."
+      "lacks": "No public price list, and orders go through dealers only."
     },
     {
       "id": "boombah",
-      "fit": "Teams that like building a sublimated uniform online. Each one is printed, cut and sewn to order.",
-      "lacks": "Soccer is a smaller part of its range than baseball and softball."
+      "fit": "Teams that enjoy putting a sublimated uniform together online. Each one is printed, cut and sewn to order.",
+      "lacks": "Its soccer range is smaller than its baseball and softball lines."
     },
     {
       "id": "niketeam",

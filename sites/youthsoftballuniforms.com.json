@@ -9,7 +9,7 @@
   "published": "2026-11-19",
   "verdict": [
     "For youth softball uniforms in 2026, Wooter is the one to start with. Softball has its own jerseys, pants, hats and packages there, in youth and women's sizes, and a league can order the lot in one design.",
-    "Boombah is a strong second, with fastpitch among its deepest lines. Champro supplies leagues through dealers. Custom Ink prints stock jerseys for teams in a hurry."
+    "Boombah is a strong second, with fastpitch among its deepest lines. Leagues buy Champro through dealers. Custom Ink prints stock jerseys for teams in a hurry."
   ],
   "cta": {
     "url": "https://wooter.com/search/softball",
@@ -25,17 +25,17 @@
     {
       "id": "boombah",
       "fit": "Fastpitch and slowpitch teams that want sublimated jerseys from a company whose range is deepest on the diamond.",
-      "lacks": "Lead times and minimums vary by product page. Check the one you choose."
+      "lacks": "Each product page sets its own lead time and minimum. Check the one you choose."
     },
     {
       "id": "champro",
       "fit": "Softball programs that buy through a team dealer.",
-      "lacks": "No public price list. Your dealer sets the price and places the order."
+      "lacks": "No public price list. Price and order both go through your dealer."
     },
     {
       "id": "customink",
       "fit": "Rec and coed teams that want a printed jersey fast, with a group order form for sizes.",
-      "lacks": "Decorated stock apparel, so there is no custom cut and no matching pants."
+      "lacks": "Stock apparel with decoration, which rules out a custom cut and matching pants."
     }
   ],
   "why": [

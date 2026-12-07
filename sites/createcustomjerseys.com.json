@@ -25,7 +25,7 @@
     {
       "id": "boombah",
       "fit": "Baseball, softball and basketball teams that want to build a sublimated uniform online.",
-      "lacks": "Lead times and minimums differ from page to page on its site."
+      "lacks": "Its site gives different lead times and minimums on different pages."
     },
     {
       "id": "champro",
@@ -35,7 +35,7 @@
     {
       "id": "niketeam",
       "fit": "Programs designing a Nike uniform with their dealer.",
-      "lacks": "Build-to-order uniforms often take two to three months."
+      "lacks": "Two to three months is a common wait for build-to-order uniforms."
     }
   ],
   "why": [
@@ -80,7 +80,7 @@
     },
     {
       "q": "How long after I design it do the jerseys arrive?",
-      "a": "About three weeks from order to delivery at Wooter. Rush turnaround in one to two weeks costs extra."
+      "a": "About three weeks from order to delivery at Wooter. Rush orders take one to two weeks and carry an extra charge."
     },
     {
       "q": "Can one design go on every item?",

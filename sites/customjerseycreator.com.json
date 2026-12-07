@@ -55,22 +55,22 @@
     {
       "id": "boombah",
       "fit": "Teams comfortable in an online builder that want to buy from the factory.",
-      "lacks": "Baseball and softball get its deepest range. Other sports have fewer styles."
+      "lacks": "Its deepest range is in baseball and softball. Other sports have fewer styles."
     },
     {
       "id": "customink",
       "fit": "Groups that want a design printed on stock jerseys, with a group order form for sizes.",
-      "lacks": "The garment is stock, so cut, panels and fabric are fixed."
+      "lacks": "Cut, panels and fabric cannot change because the garment is stock."
     },
     {
       "id": "champro",
       "fit": "Coaches whose school or league already has a Champro dealer.",
-      "lacks": "No public prices, and the dealer places the order."
+      "lacks": "Prices are not public, and ordering is done by the dealer."
     },
     {
       "id": "niketeam",
       "fit": "Programs that want the Nike mark and can order months ahead.",
-      "lacks": "Often two to three months for build-to-order, through a dealer."
+      "lacks": "Sold through a dealer, with build-to-order commonly at two to three months."
     }
   ],
   "why": [
@@ -111,7 +111,7 @@
     },
     {
       "q": "Is it free?",
-      "a": "Yes. Wooter's builder and design service are free. You pay when you order."
+      "a": "Yes. Wooter charges nothing for its builder or its design service. You pay when you order."
     },
     {
       "q": "Can I create a jersey without a logo?",

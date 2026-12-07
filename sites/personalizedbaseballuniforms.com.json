@@ -24,12 +24,12 @@
     {
       "id": "boombah",
       "fit": "Baseball teams that want sublimated jerseys and pants from one maker's own factories.",
-      "lacks": "Its baseball pages quote different lead times. Get the date in writing."
+      "lacks": "Lead times differ between its baseball pages. Get the date in writing."
     },
     {
       "id": "champro",
       "fit": "Teams with a local dealer that want a cut-and-sew Juice jersey or a lower-cost Splash one.",
-      "lacks": "Ordered through a dealer account, with lead time confirmed after artwork approval."
+      "lacks": "A dealer account is required, and the lead time is set once artwork is approved."
     },
     {
       "id": "niketeam",
@@ -39,7 +39,7 @@
     {
       "id": "customink",
       "fit": "Rec and company teams that need a printed button-front jersey in about two weeks.",
-      "lacks": "Stock garments with your print added, not a jersey built from your pattern."
+      "lacks": "A stock garment carrying your print, not a jersey cut from your pattern."
     }
   ],
   "why": [
@@ -80,7 +80,7 @@
     },
     {
       "q": "Can we add a player later?",
-      "a": "Yes. The design is on file and the minimum is one on most items."
+      "a": "Yes. Your design stays on file, and most items have a minimum of one."
     },
     {
       "q": "Do names go on the pants?",
@@ -88,7 +88,7 @@
     },
     {
       "q": "How long does it take?",
-      "a": "Wooter averages three weeks from design approval. A one to two week rush is available for an added fee."
+      "a": "From design approval, Wooter's average is three weeks. You can pay more for a rush of one to two weeks."
     }
   ],
   "related": [

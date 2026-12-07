@@ -24,17 +24,17 @@
     {
       "id": "boombah",
       "fit": "Slowpitch teams that want a sublimated jersey from a maker rooted in softball.",
-      "lacks": "Lead times and minimums vary by product page. Check the one you choose."
+      "lacks": "Each product page sets its own lead time and minimum. Check the one you choose."
     },
     {
       "id": "customink",
       "fit": "Company and bar teams that want a printed shirt quickly.",
-      "lacks": "Decorated stock apparel, so there is no custom cut and no matching pants."
+      "lacks": "Stock apparel with decoration, which rules out a custom cut and matching pants."
     },
     {
       "id": "champro",
       "fit": "Softball programs that buy through a team dealer.",
-      "lacks": "No public price list. Your dealer sets the price and places the order."
+      "lacks": "No public price list. Price and order both go through your dealer."
     }
   ],
   "why": [
@@ -83,7 +83,7 @@
     },
     {
       "q": "Is there a minimum order?",
-      "a": "No real minimum. Most Wooter product pages allow an order of one, though the per-piece price is far lower at team quantity."
+      "a": "No real minimum. You can order a single piece on most Wooter product pages, but each one costs far less at team quantity."
     }
   ],
   "related": [

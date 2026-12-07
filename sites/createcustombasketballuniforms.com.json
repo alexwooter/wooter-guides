@@ -57,7 +57,7 @@
     {
       "id": "customink",
       "fit": "Small groups that need names and numbers on a stock jersey or reversible tank in about two weeks.",
-      "lacks": "Mostly stock garments with your print added, so the cut and panels are fixed."
+      "lacks": "Mostly prints on stock garments, which means fixed cuts and panels."
     },
     {
       "id": "champro",
@@ -67,7 +67,7 @@
     {
       "id": "niketeam",
       "fit": "Schools and clubs that want Nike and already work with an authorized dealer.",
-      "lacks": "Build-to-order uniforms often take two to three months."
+      "lacks": "Two to three months is a common wait for build-to-order uniforms."
     }
   ],
   "why": [

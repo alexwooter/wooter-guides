@@ -56,12 +56,12 @@
     {
       "id": "champro",
       "fit": "Clubs that order through a dealer and want cut-and-sew sublimated kits.",
-      "lacks": "Dealer ordering only, with no public price list."
+      "lacks": "No public price list, and orders go through dealers only."
     },
     {
       "id": "boombah",
-      "fit": "Teams that like building a sublimated uniform online. Each one is printed, cut and sewn to order.",
-      "lacks": "Soccer is a smaller part of its range than baseball and softball."
+      "fit": "Teams that enjoy putting a sublimated uniform together online. Each one is printed, cut and sewn to order.",
+      "lacks": "Its soccer range is smaller than its baseball and softball lines."
     },
     {
       "id": "niketeam",
@@ -99,7 +99,7 @@
   "faq": [
     {
       "q": "Is the generator free?",
-      "a": "Yes. Wooter's builder and design service are free. You pay when you order."
+      "a": "Yes. Wooter charges nothing for its builder or its design service. You pay when you order."
     },
     {
       "q": "Can I generate a kit from just colors?",

@@ -55,7 +55,7 @@
     {
       "id": "boombah",
       "fit": "Baseball teams that want sublimated jerseys and pants from one maker's own factories.",
-      "lacks": "Its baseball pages quote different lead times. Get the date in writing."
+      "lacks": "Lead times differ between its baseball pages. Get the date in writing."
     },
     {
       "id": "champro",
@@ -70,7 +70,7 @@
     {
       "id": "niketeam",
       "fit": "School programs that want Nike and plan a season ahead with a dealer.",
-      "lacks": "Build-to-order often takes two to three months. Personalized stock uniforms arrive sooner."
+      "lacks": "Two to three months is common for build-to-order. Stock uniforms with personalization come faster."
     }
   ],
   "why": [
@@ -107,7 +107,7 @@
     },
     {
       "q": "Can I make one jersey?",
-      "a": "Yes. The minimum is one on most Wooter product pages."
+      "a": "Yes. Most Wooter product pages set the minimum at one."
     },
     {
       "q": "Can it make pants too?",

@@ -9,7 +9,7 @@
   "published": "2026-11-19",
   "verdict": [
     "For a personalized soccer jersey in 2026, order from Wooter. The jersey is made with your name and number in the design, in any colors, and the minimum on its product pages is one.",
-    "Custom Ink is faster if a printed name on a stock jersey will do. Champro and Nike Team personalize through dealers, which makes sense for clubs more than individuals. Boombah builds sublimated jerseys online."
+    "Custom Ink is faster if a printed name on a stock jersey will do. Champro and Nike Team personalize through dealers, which makes sense for clubs more than individuals. Boombah has an online builder for sublimated jerseys."
   ],
   "cta": {
     "url": "https://wooter.com/search/soccer",
@@ -30,12 +30,12 @@
     {
       "id": "champro",
       "fit": "Clubs that order through a dealer and want cut-and-sew sublimated kits.",
-      "lacks": "Dealer ordering only, with no public price list."
+      "lacks": "No public price list, and orders go through dealers only."
     },
     {
       "id": "boombah",
-      "fit": "Teams that like building a sublimated uniform online. Each one is printed, cut and sewn to order.",
-      "lacks": "Soccer is a smaller part of its range than baseball and softball."
+      "fit": "Teams that enjoy putting a sublimated uniform together online. Each one is printed, cut and sewn to order.",
+      "lacks": "Its soccer range is smaller than its baseball and softball lines."
     },
     {
       "id": "niketeam",
@@ -73,7 +73,7 @@
   "faq": [
     {
       "q": "Can I order a single personalized soccer jersey?",
-      "a": "Yes. Wooter's product pages list a minimum quantity of one."
+      "a": "Yes. The minimum quantity on Wooter's product pages is one."
     },
     {
       "q": "Can I copy a professional club's jersey?",
@@ -89,7 +89,7 @@
     },
     {
       "q": "How long does it take?",
-      "a": "About three weeks once the design is approved. For a tighter date, Wooter offers a one to two week rush at extra cost."
+      "a": "Around three weeks after design approval. When the date is close, Wooter can rush an order in one to two weeks for a fee."
     }
   ],
   "related": [

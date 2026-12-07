@@ -25,12 +25,12 @@
     {
       "id": "customink",
       "fit": "Small leagues that need printed jerseys in about two weeks.",
-      "lacks": "Mostly stock garments with your print added, so the cut and panels are fixed."
+      "lacks": "Mostly prints on stock garments, which means fixed cuts and panels."
     },
     {
       "id": "boombah",
       "fit": "Teams that want reversible jerseys and shorts built online by a maker with its own factories.",
-      "lacks": "Three weeks standard on its basketball page, and other pages quote different times. Confirm before you order."
+      "lacks": "Its basketball page says three weeks standard, while other pages give other times. Confirm before you order."
     },
     {
       "id": "champro",
@@ -40,7 +40,7 @@
     {
       "id": "niketeam",
       "fit": "Schools and clubs that want Nike and already work with an authorized dealer.",
-      "lacks": "Build-to-order uniforms often take two to three months."
+      "lacks": "Two to three months is a common wait for build-to-order uniforms."
     }
   ],
   "why": [
@@ -89,7 +89,7 @@
     },
     {
       "q": "What about teams that join late?",
-      "a": "Order them as an add-on. The design is on file and the minimum is one on most items."
+      "a": "Order them as an add-on. Your design stays on file, and most items have a minimum of one."
     }
   ],
   "related": [

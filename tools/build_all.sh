@@ -7,6 +7,7 @@ for f in tools/batch2_basketball.py tools/batch3_diamond.py tools/batch4_field.p
 python3 tools/related.py
 python3 tools/timing.py
 python3 tools/corrections.py
+python3 tools/rewrite.py
 python3 tools/calc.py
 node build.mjs > /dev/null
 echo "built $(ls dist | grep -c '\.com$') sites"

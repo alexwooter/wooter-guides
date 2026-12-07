@@ -50,22 +50,22 @@
     {
       "id": "wooter",
       "fit": "Teams that want a softball jersey of their own design, with matching pants and hats available.",
-      "lacks": "About three weeks from approval to delivery."
+      "lacks": "Roughly three weeks between approval and delivery."
     },
     {
       "id": "boombah",
       "fit": "Fastpitch and slowpitch teams that want sublimated jerseys from a company whose range is deepest on the diamond.",
-      "lacks": "Lead times and minimums vary by product page. Check the one you choose."
+      "lacks": "Each product page sets its own lead time and minimum. Check the one you choose."
     },
     {
       "id": "champro",
       "fit": "Softball programs that buy through a team dealer.",
-      "lacks": "No public price list. Your dealer sets the price and places the order."
+      "lacks": "No public price list. Price and order both go through your dealer."
     },
     {
       "id": "customink",
       "fit": "Rec and coed teams that want a printed jersey fast, with a group order form for sizes.",
-      "lacks": "Decorated stock apparel, so there is no custom cut and no matching pants."
+      "lacks": "Stock apparel with decoration, which rules out a custom cut and matching pants."
     }
   ],
   "why": [

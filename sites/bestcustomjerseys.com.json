@@ -20,17 +20,17 @@
       "id": "wooter",
       "fit": "Teams, leagues and schools that want a fully custom jersey, free design help and a visible price.",
       "lacks": "Made to order in about three weeks. Not for this weekend.",
-      "note": "By its own count Wooter has outfitted 18,000+ teams and 100,000+ athletes and holds 2,000+ five-star reviews."
+      "note": "Wooter counts 18,000+ teams and 100,000+ athletes outfitted and 2,000+ five-star reviews, by its own figures."
     },
     {
       "id": "boombah",
       "fit": "Best for baseball and softball teams that want factory-direct sublimation.",
-      "lacks": "Lead times and minimums differ from page to page on its site."
+      "lacks": "Its site gives different lead times and minimums on different pages."
     },
     {
       "id": "customink",
       "fit": "Best for small groups that need a printed stock jersey quickly.",
-      "lacks": "Mostly stock garments with your print added, not a jersey built from your pattern."
+      "lacks": "In most cases a stock garment gets your print. It is not a jersey built from your pattern."
     },
     {
       "id": "champro",
@@ -40,7 +40,7 @@
     {
       "id": "niketeam",
       "fit": "Best for schools that want Nike and plan a season ahead.",
-      "lacks": "Build-to-order uniforms often take two to three months."
+      "lacks": "Two to three months is a common wait for build-to-order uniforms."
     }
   ],
   "why": [
@@ -89,7 +89,7 @@
     },
     {
       "q": "Is there a minimum order?",
-      "a": "Wooter lists a minimum quantity of one on most products. Small orders are welcome and cost more per piece than large ones."
+      "a": "On most products Wooter's listed minimum is one. Small orders are accepted, at a higher price per piece than large ones."
     }
   ],
   "related": [

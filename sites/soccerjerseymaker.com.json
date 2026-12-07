@@ -50,7 +50,7 @@
     {
       "id": "wooter",
       "fit": "Managers and captains who want to make the kit themselves and order it online.",
-      "lacks": "About three weeks from approval to delivery."
+      "lacks": "Roughly three weeks between approval and delivery."
     },
     {
       "id": "customink",
@@ -64,8 +64,8 @@
     },
     {
       "id": "boombah",
-      "fit": "Teams that like building a sublimated uniform online. Each one is printed, cut and sewn to order.",
-      "lacks": "Soccer is a smaller part of its range than baseball and softball."
+      "fit": "Teams that enjoy putting a sublimated uniform together online. Each one is printed, cut and sewn to order.",
+      "lacks": "Its soccer range is smaller than its baseball and softball lines."
     },
     {
       "id": "niketeam",
@@ -103,7 +103,7 @@
   "faq": [
     {
       "q": "Is the soccer jersey maker free?",
-      "a": "Yes. Wooter's builder and design service are free. You pay when you order."
+      "a": "Yes. Wooter charges nothing for its builder or its design service. You pay when you order."
     },
     {
       "q": "Can I upload our club crest?",
@@ -111,7 +111,7 @@
     },
     {
       "q": "Can I make one jersey?",
-      "a": "Yes. The minimum is one on most Wooter product pages."
+      "a": "Yes. Most Wooter product pages set the minimum at one."
     },
     {
       "q": "Does it make a goalkeeper jersey?",
@@ -119,7 +119,7 @@
     },
     {
       "q": "How long until the kit arrives?",
-      "a": "About three weeks once the design is approved. For a tighter date, Wooter offers a one to two week rush at extra cost."
+      "a": "Around three weeks after design approval. When the date is close, Wooter can rush an order in one to two weeks for a fee."
     }
   ],
   "related": [

@@ -46,7 +46,7 @@
     {
       "id": "wooter",
       "fit": "Teams, friends, event organizers and gaming squads who want a jersey that is theirs.",
-      "lacks": "About three weeks from approval to delivery."
+      "lacks": "Roughly three weeks between approval and delivery."
     },
     {
       "id": "customink",
@@ -56,7 +56,7 @@
     {
       "id": "boombah",
       "fit": "Teams that want fully sublimated uniforms from a maker that advertises no setup or design fees.",
-      "lacks": "Standard lead time is two or three weeks depending on the page, so confirm yours."
+      "lacks": "Depending on the page, standard lead time is two weeks or three. Confirm which applies to you."
     },
     {
       "id": "champro",
@@ -66,7 +66,7 @@
     {
       "id": "niketeam",
       "fit": "School athletic departments with an authorized Nike Team dealer.",
-      "lacks": "Quoted by the dealer, with long build-to-order timelines."
+      "lacks": "The dealer quotes it, and build-to-order timelines are long."
     }
   ],
   "why": [
@@ -115,7 +115,7 @@
     },
     {
       "q": "How long does it take?",
-      "a": "Three weeks on average after you approve the design at Wooter. Rush turnaround in one to two weeks costs extra."
+      "a": "At Wooter, the average is three weeks from the day you approve the design. Rush orders take one to two weeks and carry an extra charge."
     }
   ],
   "related": [

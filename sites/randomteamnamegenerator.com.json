@@ -5,7 +5,7 @@
   "query": "random team name generator",
   "site_name": "Random Team Name Generator",
   "title": "Random Team Name Generator (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "published": "2026-11-19",
   "verdict": [
     "Press the button for a random team name. The generator pairs one word from each of two lists, which gives about 2,000 combinations, and it works for any sport, a trivia night or an office league.",
@@ -214,7 +214,7 @@
   "ranking": [],
   "pub_title": "Got a name? Put it on a jersey",
   "why": [
-    "A name is settled when it is on a jersey. Wooter's design service is free. Send the name and your colors, and a designer returns a mockup in 1 to 2 business days.",
+    "A name is settled when it is on a jersey. Wooter's design service is free. Give a designer the name and your colors and a mockup comes back in 1 to 2 business days.",
     "Wooter makes team uniforms to order, with a minimum of one on most items and delivery in about three weeks after you approve the design, or one to two weeks with paid rush."
   ],
   "criteria": [],
@@ -237,7 +237,7 @@
     },
     {
       "q": "How do I turn a name into a logo?",
-      "a": "Send it to a designer. Wooter's design service is free. Send the name and your colors, and a designer returns a mockup in 1 to 2 business days."
+      "a": "Send it to a designer. Wooter's design service is free. Give a designer the name and your colors and a mockup comes back in 1 to 2 business days."
     }
   ],
   "related": [

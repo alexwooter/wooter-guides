@@ -50,17 +50,17 @@
     {
       "id": "wooter",
       "fit": "Coaches and club directors who want to make the jersey, the libero jersey and the shorts in one sitting.",
-      "lacks": "About three weeks from approval to delivery."
+      "lacks": "Roughly three weeks between approval and delivery."
     },
     {
       "id": "boombah",
       "fit": "Teams that want to build sublimated volleyball jerseys online and buy from the maker.",
-      "lacks": "Volleyball is a smaller line for it than baseball and fastpitch."
+      "lacks": "Its volleyball line is smaller than its baseball and fastpitch lines."
     },
     {
       "id": "customink",
       "fit": "Rec and club teams that want fitted performance jerseys printed with names and numbers.",
-      "lacks": "Stock styles with decoration. No libero jersey cut from your own pattern."
+      "lacks": "Stock styles with decoration. A libero jersey made from your own pattern is not offered."
     },
     {
       "id": "champro",
@@ -70,7 +70,7 @@
     {
       "id": "niketeam",
       "fit": "Programs that want Nike and have a dealer.",
-      "lacks": "Often two to three months on build-to-order uniforms."
+      "lacks": "Build-to-order uniforms commonly need two to three months."
     }
   ],
   "why": [
@@ -103,7 +103,7 @@
   "faq": [
     {
       "q": "Is it free?",
-      "a": "Yes. Wooter's builder and design service are free. You pay when you order."
+      "a": "Yes. Wooter charges nothing for its builder or its design service. You pay when you order."
     },
     {
       "q": "Can I make the libero jersey in the same tool?",
@@ -119,7 +119,7 @@
     },
     {
       "q": "How long does delivery take?",
-      "a": "Wooter averages three weeks from design approval. A one to two week rush is available for an added fee."
+      "a": "From design approval, Wooter's average is three weeks. You can pay more for a rush of one to two weeks."
     }
   ],
   "related": [

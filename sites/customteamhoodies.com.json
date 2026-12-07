@@ -25,12 +25,12 @@
     {
       "id": "customink",
       "fit": "Groups of any size that want hoodies, jackets or bags printed or embroidered, with free shipping.",
-      "lacks": "Mostly decorated stock apparel. Its fully sublimated outerwear comes from one partner brand's collection."
+      "lacks": "Mostly decorated stock apparel. For fully sublimated outerwear it relies on a single partner brand's collection."
     },
     {
       "id": "boombah",
       "fit": "Baseball and softball teams that want hoodies, jackets, warm-ups and pullovers alongside their uniforms.",
-      "lacks": "The apparel range is built around its diamond sports."
+      "lacks": "Its apparel line centers on the diamond sports."
     }
   ],
   "why": [
@@ -79,7 +79,7 @@
     },
     {
       "q": "Is there a minimum order?",
-      "a": "Most Wooter products can be ordered one at a time. The price breakdown on each page shows how the cost falls as you add pieces."
+      "a": "A single piece is a valid order on most Wooter products. Each page's price breakdown shows the cost dropping as pieces are added."
     }
   ],
   "related": [

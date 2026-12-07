@@ -25,12 +25,12 @@
     {
       "id": "customink",
       "fit": "One person or a small group that wants a name and number on a stock jersey in about two weeks.",
-      "lacks": "Mostly stock garments with your print added, so the cut and panels are fixed."
+      "lacks": "Mostly prints on stock garments, which means fixed cuts and panels."
     },
     {
       "id": "boombah",
       "fit": "Teams that want reversible jerseys and shorts built online by a maker with its own factories.",
-      "lacks": "Three weeks standard on its basketball page, and other pages quote different times. Confirm before you order."
+      "lacks": "Its basketball page says three weeks standard, while other pages give other times. Confirm before you order."
     },
     {
       "id": "champro",
@@ -40,7 +40,7 @@
     {
       "id": "niketeam",
       "fit": "Schools and clubs that want Nike and already work with an authorized dealer.",
-      "lacks": "Build-to-order uniforms often take two to three months."
+      "lacks": "Two to three months is a common wait for build-to-order uniforms."
     }
   ],
   "why": [
@@ -73,7 +73,7 @@
   "faq": [
     {
       "q": "Can I order just one personalized basketball jersey?",
-      "a": "Yes. Wooter's product pages list a minimum quantity of one. Expect to pay several times the team price per piece, because the setup is the same for one jersey as for fifty."
+      "a": "Yes. The minimum quantity on Wooter's product pages is one. Expect to pay several times the team price per piece, because the setup is the same for one jersey as for fifty."
     },
     {
       "q": "What numbers are allowed?",
@@ -89,7 +89,7 @@
     },
     {
       "q": "How long does it take?",
-      "a": "Wooter averages three weeks from design approval. A one to two week rush is available for an added fee. Custom Ink's standard on stock jerseys is about two weeks."
+      "a": "From design approval, Wooter's average is three weeks. You can pay more for a rush of one to two weeks. On stock jerseys, Custom Ink's standard is about two weeks."
     }
   ],
   "related": [

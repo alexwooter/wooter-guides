@@ -25,22 +25,22 @@
     {
       "id": "boombah",
       "fit": "Baseball teams that want sublimated jerseys and pants from one maker's own factories.",
-      "lacks": "Its baseball pages quote different lead times. Get the date in writing."
+      "lacks": "Lead times differ between its baseball pages. Get the date in writing."
     },
     {
       "id": "champro",
       "fit": "Leagues that already buy through a team dealer.",
-      "lacks": "Ordered through a dealer account, with lead time confirmed after artwork approval."
+      "lacks": "A dealer account is required, and the lead time is set once artwork is approved."
     },
     {
       "id": "customink",
       "fit": "Rec and company teams that need a printed button-front jersey in about two weeks.",
-      "lacks": "Stock garments with your print added, not a jersey built from your pattern."
+      "lacks": "A stock garment carrying your print, not a jersey cut from your pattern."
     },
     {
       "id": "niketeam",
       "fit": "School programs that want Nike and plan a season ahead with a dealer.",
-      "lacks": "Build-to-order often takes two to three months. Personalized stock uniforms arrive sooner."
+      "lacks": "Two to three months is common for build-to-order. Stock uniforms with personalization come faster."
     }
   ],
   "why": [

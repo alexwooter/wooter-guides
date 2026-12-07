@@ -15,7 +15,7 @@
     {
       "id": "wooter",
       "fit": "Travel, school and rec teams that want jerseys, pants and jackets in one matching design.",
-      "lacks": "About three weeks from order to delivery. Order before tryouts, not after.",
+      "lacks": "Roughly three weeks between order and delivery. Order before tryouts, not after.",
       "note": "Baseball has its own packages on Wooter, so jersey, pants and jacket can be bought together."
     },
     {
@@ -31,12 +31,12 @@
     {
       "id": "customink",
       "fit": "Rec and company teams that need a printed jersey in about two weeks.",
-      "lacks": "Stock garments with your print added, not a jersey built from your pattern."
+      "lacks": "A stock garment carrying your print, not a jersey cut from your pattern."
     },
     {
       "id": "niketeam",
       "fit": "Schools and clubs that want Nike and work with an authorized dealer.",
-      "lacks": "Build-to-order uniforms often take two to three months."
+      "lacks": "Two to three months is a common wait for build-to-order uniforms."
     }
   ],
   "why": [
@@ -73,7 +73,7 @@
     },
     {
       "q": "How early should we order?",
-      "a": "Count back from first pitch. Allow 1 to 2 business days for design, time for the team to approve it, then about three weeks for production and delivery at Wooter. For a closer deadline, pay for rush and get the order in one to two weeks."
+      "a": "Count back from first pitch. Allow 1 to 2 business days for design, time for the team to approve it, then about three weeks for production and delivery at Wooter. With a deadline closer than that, paid rush delivers in one to two weeks."
     },
     {
       "q": "Can the jersey match our caps and pants?",

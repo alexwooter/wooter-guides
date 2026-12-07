@@ -25,17 +25,17 @@
     {
       "id": "champro",
       "fit": "Programs that buy stock practice jerseys through a dealer.",
-      "lacks": "A dealer account places the order, and lead time is confirmed after artwork approval."
+      "lacks": "Orders go in through a dealer account, and you learn the lead time after approving artwork."
     },
     {
       "id": "customink",
       "fit": "Flag, intramural and club teams that want sublimated or printed jerseys with free shipping.",
-      "lacks": "Its sublimated football styles come from other brands' catalogs, so designs start from their templates."
+      "lacks": "Sublimated football styles are drawn from other brands' catalogs, so you begin with those brands' templates."
     },
     {
       "id": "niketeam",
       "fit": "School programs that want Nike and order a season ahead.",
-      "lacks": "Build-to-order often takes two to three months, and pricing comes from the dealer."
+      "lacks": "The dealer gives the price, and build-to-order commonly runs two to three months."
     }
   ],
   "why": [
@@ -84,7 +84,7 @@
     },
     {
       "q": "Is there a minimum order?",
-      "a": "No real minimum. Most Wooter product pages allow an order of one, though the per-piece price is far lower at team quantity."
+      "a": "No real minimum. You can order a single piece on most Wooter product pages, but each one costs far less at team quantity."
     }
   ],
   "related": [

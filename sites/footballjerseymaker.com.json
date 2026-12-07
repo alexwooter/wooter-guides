@@ -50,7 +50,7 @@
     {
       "id": "wooter",
       "fit": "Coaches and league organizers who want to make the jersey and see what it costs the same night.",
-      "lacks": "About three weeks from approval to delivery."
+      "lacks": "Roughly three weeks between approval and delivery."
     },
     {
       "id": "champro",
@@ -60,12 +60,12 @@
     {
       "id": "customink",
       "fit": "Flag, intramural and club teams that want sublimated or printed jerseys with free shipping.",
-      "lacks": "Its sublimated football styles come from other brands' catalogs, so designs start from their templates."
+      "lacks": "Sublimated football styles are drawn from other brands' catalogs, so you begin with those brands' templates."
     },
     {
       "id": "niketeam",
       "fit": "School programs that want Nike and order a season ahead.",
-      "lacks": "Build-to-order often takes two to three months, and pricing comes from the dealer."
+      "lacks": "The dealer gives the price, and build-to-order commonly runs two to three months."
     }
   ],
   "why": [
@@ -98,7 +98,7 @@
   "faq": [
     {
       "q": "Is the football jersey maker free?",
-      "a": "Yes. Wooter's builder and design service are free. You pay when you order."
+      "a": "Yes. Wooter charges nothing for its builder or its design service. You pay when you order."
     },
     {
       "q": "Can I make tackle and flag jerseys?",
@@ -114,7 +114,7 @@
     },
     {
       "q": "How long until delivery?",
-      "a": "Three weeks on average after you approve the design at Wooter. Rush turnaround in one to two weeks costs extra."
+      "a": "At Wooter, the average is three weeks from the day you approve the design. Rush orders take one to two weeks and carry an extra charge."
     }
   ],
   "related": [

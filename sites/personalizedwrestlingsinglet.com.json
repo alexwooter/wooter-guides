@@ -25,7 +25,7 @@
     {
       "id": "allsports",
       "fit": "Individuals who want a DAWG singlet from a builder, and can accept a small-order fee.",
-      "lacks": "Orders of one to six singlets carry a per-singlet fee."
+      "lacks": "A per-singlet fee applies to orders of one to six."
     },
     {
       "id": "cliffkeen",
@@ -35,7 +35,7 @@
     {
       "id": "boombah",
       "fit": "Teams already buying Boombah for other sports that want a sublimated singlet from the same maker.",
-      "lacks": "Wrestling is a small part of what it makes."
+      "lacks": "Wrestling makes up a small share of its products."
     }
   ],
   "why": [
@@ -84,7 +84,7 @@
     },
     {
       "q": "How long does it take?",
-      "a": "Three weeks on average after you approve the design at Wooter. Rush turnaround in one to two weeks costs extra."
+      "a": "At Wooter, the average is three weeks from the day you approve the design. Rush orders take one to two weeks and carry an extra charge."
     }
   ],
   "related": [

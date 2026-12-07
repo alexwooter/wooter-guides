@@ -9,7 +9,7 @@
   "published": "2026-11-19",
   "verdict": [
     "Wooter is the best place to order youth flag football jerseys in 2026. Youth sizes run from extra small to extra large, a reversible jersey is available for leagues, and matching shorts come from the same design.",
-    "Custom Ink is a quick source of printed jerseys for one team. Champro supplies leagues through dealers."
+    "Custom Ink is a quick source of printed jerseys for one team. Leagues buy Champro through dealers."
   ],
   "cta": {
     "url": "https://wooter.com/search/flag-football",
@@ -23,13 +23,13 @@
     },
     {
       "id": "customink",
-      "fit": "Rec leagues that want flag jerseys with names and numbers and free shipping. Its page lists flag jerseys from around $40 a piece at volume.",
-      "lacks": "Styles come from stock and partner-brand catalogs, not a pattern drawn for your team."
+      "fit": "Rec leagues after flag jerseys with names, numbers and free shipping. Its page lists flag jerseys from around $40 a piece at volume.",
+      "lacks": "You choose from stock and partner-brand catalog styles. No pattern is drawn for your team."
     },
     {
       "id": "champro",
       "fit": "Teams with a dealer that want a Juice sublimated 7v7 jersey.",
-      "lacks": "Ordered through a dealer, with no public checkout."
+      "lacks": "No public checkout. A dealer places the order."
     }
   ],
   "why": [

@@ -24,12 +24,12 @@
     {
       "id": "boombah",
       "fit": "Teams that want to build sublimated volleyball jerseys online and buy from the maker.",
-      "lacks": "Volleyball is a smaller line for it than baseball and fastpitch."
+      "lacks": "Its volleyball line is smaller than its baseball and fastpitch lines."
     },
     {
       "id": "customink",
       "fit": "Rec and club teams that want fitted performance jerseys printed with names and numbers.",
-      "lacks": "Stock styles with decoration. No libero jersey cut from your own pattern."
+      "lacks": "Stock styles with decoration. A libero jersey made from your own pattern is not offered."
     },
     {
       "id": "champro",
@@ -39,7 +39,7 @@
     {
       "id": "niketeam",
       "fit": "Programs that want Nike and have a dealer.",
-      "lacks": "Often two to three months on build-to-order uniforms."
+      "lacks": "Build-to-order uniforms commonly need two to three months."
     }
   ],
   "why": [
@@ -80,7 +80,7 @@
     },
     {
       "q": "Can I order one jersey?",
-      "a": "Yes. The minimum is one on most Wooter product pages."
+      "a": "Yes. Most Wooter product pages set the minimum at one."
     },
     {
       "q": "Long sleeve or short sleeve?",

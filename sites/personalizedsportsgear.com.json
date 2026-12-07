@@ -24,7 +24,7 @@
     {
       "id": "customink",
       "fit": "Groups that want a logo on a stock bag or cap.",
-      "lacks": "Mostly decorated stock apparel. Its fully sublimated outerwear comes from one partner brand's collection."
+      "lacks": "Mostly decorated stock apparel. For fully sublimated outerwear it relies on a single partner brand's collection."
     },
     {
       "id": "boombah",
@@ -78,7 +78,7 @@
     },
     {
       "q": "Is there a minimum order?",
-      "a": "Wooter lists a minimum quantity of one on most products. Small orders are welcome and cost more per piece than large ones."
+      "a": "On most products Wooter's listed minimum is one. Small orders are accepted, at a higher price per piece than large ones."
     }
   ],
   "related": [

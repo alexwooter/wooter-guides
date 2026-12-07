@@ -24,13 +24,13 @@
     },
     {
       "id": "customink",
-      "fit": "Rec leagues that want flag jerseys with names and numbers and free shipping. Its page lists flag jerseys from around $40 a piece at volume.",
-      "lacks": "Styles come from stock and partner-brand catalogs, not a pattern drawn for your team."
+      "fit": "Rec leagues after flag jerseys with names, numbers and free shipping. Its page lists flag jerseys from around $40 a piece at volume.",
+      "lacks": "You choose from stock and partner-brand catalog styles. No pattern is drawn for your team."
     },
     {
       "id": "champro",
       "fit": "Teams with a dealer that want a Juice sublimated 7v7 jersey.",
-      "lacks": "Ordered through a dealer, with no public checkout."
+      "lacks": "No public checkout. A dealer places the order."
     }
   ],
   "why": [

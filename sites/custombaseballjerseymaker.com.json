@@ -15,12 +15,12 @@
     {
       "id": "wooter",
       "fit": "Travel and school teams that want to build jersey, pants and jacket from one design and see the price first.",
-      "lacks": "Made to order. About three weeks from order to delivery."
+      "lacks": "Made to order. Roughly three weeks between order and delivery."
     },
     {
       "id": "boombah",
       "fit": "Teams that want to build sublimated jerseys and pants and buy direct from the maker.",
-      "lacks": "Its baseball pages quote different lead times. Check the product you pick."
+      "lacks": "Lead times differ between its baseball pages. Check the product you pick."
     },
     {
       "id": "champro",
@@ -35,7 +35,7 @@
     {
       "id": "niketeam",
       "fit": "Schools and clubs that want Nike and work with an authorized dealer.",
-      "lacks": "Build-to-order uniforms often take two to three months."
+      "lacks": "Two to three months is a common wait for build-to-order uniforms."
     }
   ],
   "why": [

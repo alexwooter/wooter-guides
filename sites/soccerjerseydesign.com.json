@@ -9,7 +9,7 @@
   "published": "2026-11-19",
   "verdict": [
     "Soccer jersey design in 2026 rewards clubs that keep it simple: a pattern with history, a crest with room around it and a color nobody else in the league wears. Wooter's builder has soccer styles to start from, and its designers will draw yours for free.",
-    "Custom Ink handles printed designs on stock kits. Champro and Nike Team offer template libraries through dealers. Boombah's builder is another place to try layouts."
+    "Custom Ink handles printed designs on stock kits. Template libraries from Champro and Nike Team are reached through dealers. Boombah's builder is another place to try layouts."
   ],
   "cta": {
     "url": "https://wooter.com/design-request/products",
@@ -56,12 +56,12 @@
     {
       "id": "champro",
       "fit": "Clubs that order through a dealer and want cut-and-sew sublimated kits.",
-      "lacks": "Dealer ordering only, with no public price list."
+      "lacks": "No public price list, and orders go through dealers only."
     },
     {
       "id": "boombah",
-      "fit": "Teams that like building a sublimated uniform online. Each one is printed, cut and sewn to order.",
-      "lacks": "Soccer is a smaller part of its range than baseball and softball."
+      "fit": "Teams that enjoy putting a sublimated uniform together online. Each one is printed, cut and sewn to order.",
+      "lacks": "Its soccer range is smaller than its baseball and softball lines."
     },
     {
       "id": "niketeam",

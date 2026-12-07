@@ -55,7 +55,7 @@
     {
       "id": "boombah",
       "fit": "Teams that want reversible jerseys and shorts built online by a maker with its own factories.",
-      "lacks": "Three weeks standard on its basketball page, and other pages quote different times. Confirm before you order."
+      "lacks": "Its basketball page says three weeks standard, while other pages give other times. Confirm before you order."
     },
     {
       "id": "customink",
@@ -70,7 +70,7 @@
     {
       "id": "niketeam",
       "fit": "Schools and clubs that want Nike and already work with an authorized dealer.",
-      "lacks": "Build-to-order uniforms often take two to three months."
+      "lacks": "Two to three months is a common wait for build-to-order uniforms."
     }
   ],
   "why": [
@@ -115,7 +115,7 @@
     },
     {
       "q": "Can I make one jersey for myself?",
-      "a": "Yes. Wooter's product pages list a minimum quantity of one."
+      "a": "Yes. The minimum quantity on Wooter's product pages is one."
     },
     {
       "q": "What if I get stuck?",

@@ -25,12 +25,12 @@
     {
       "id": "customink",
       "fit": "Very small orders where a printed stock jersey is enough.",
-      "lacks": "Mostly stock garments with your print added, not a jersey built from your pattern."
+      "lacks": "In most cases a stock garment gets your print. It is not a jersey built from your pattern."
     },
     {
       "id": "boombah",
       "fit": "Teams that want sublimated uniforms with no setup or design fees.",
-      "lacks": "Lead times and minimums differ from page to page on its site."
+      "lacks": "Its site gives different lead times and minimums on different pages."
     },
     {
       "id": "champro",
@@ -40,7 +40,7 @@
     {
       "id": "niketeam",
       "fit": "Schools and clubs that want Nike and work with an authorized dealer.",
-      "lacks": "Build-to-order uniforms often take two to three months."
+      "lacks": "Two to three months is a common wait for build-to-order uniforms."
     }
   ],
   "why": [

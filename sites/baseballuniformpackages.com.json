@@ -29,7 +29,7 @@
     {
       "id": "champro",
       "fit": "Programs whose dealer puts together a package from Champro's lines.",
-      "lacks": "Ordered through a dealer account, with lead time confirmed after artwork approval."
+      "lacks": "A dealer account is required, and the lead time is set once artwork is approved."
     },
     {
       "id": "customink",
@@ -39,7 +39,7 @@
     {
       "id": "niketeam",
       "fit": "School programs that want Nike and plan a season ahead with a dealer.",
-      "lacks": "Build-to-order often takes two to three months. Personalized stock uniforms arrive sooner."
+      "lacks": "Two to three months is common for build-to-order. Stock uniforms with personalization come faster."
     }
   ],
   "why": [
@@ -88,7 +88,7 @@
     },
     {
       "q": "How long do packages take?",
-      "a": "Three weeks on average after you approve the design at Wooter. Rush turnaround in one to two weeks costs extra."
+      "a": "At Wooter, the average is three weeks from the day you approve the design. Rush orders take one to two weeks and carry an extra charge."
     }
   ],
   "related": [

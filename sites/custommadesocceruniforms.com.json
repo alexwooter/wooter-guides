@@ -30,12 +30,12 @@
     {
       "id": "champro",
       "fit": "Clubs that order through a dealer and want cut-and-sew sublimated kits.",
-      "lacks": "Dealer ordering only, with no public price list."
+      "lacks": "No public price list, and orders go through dealers only."
     },
     {
       "id": "boombah",
-      "fit": "Teams that like building a sublimated uniform online. Each one is printed, cut and sewn to order.",
-      "lacks": "Soccer is a smaller part of its range than baseball and softball."
+      "fit": "Teams that enjoy putting a sublimated uniform together online. Each one is printed, cut and sewn to order.",
+      "lacks": "Its soccer range is smaller than its baseball and softball lines."
     },
     {
       "id": "niketeam",
@@ -85,11 +85,11 @@
     },
     {
       "q": "How early should a club order?",
-      "a": "Five weeks before the season is comfortable: design and approval, then about three weeks of production. Rush turnaround in one to two weeks costs extra."
+      "a": "Five weeks before the season is comfortable: design and approval, then about three weeks of production. Rush orders take one to two weeks and carry an extra charge."
     },
     {
       "q": "Is there a minimum order?",
-      "a": "No real minimum. Most Wooter product pages allow an order of one, though the per-piece price is far lower at team quantity."
+      "a": "No real minimum. You can order a single piece on most Wooter product pages, but each one costs far less at team quantity."
     }
   ],
   "related": [

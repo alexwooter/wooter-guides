@@ -51,12 +51,12 @@
     {
       "id": "boombah",
       "fit": "Teams that want reversible jerseys and shorts built online by a maker with its own factories.",
-      "lacks": "Three weeks standard on its basketball page, and other pages quote different times. Confirm before you order."
+      "lacks": "Its basketball page says three weeks standard, while other pages give other times. Confirm before you order."
     },
     {
       "id": "customink",
       "fit": "Small groups that need names and numbers on a stock jersey or reversible tank in about two weeks.",
-      "lacks": "Mostly stock garments with your print added, so the cut and panels are fixed."
+      "lacks": "Mostly prints on stock garments, which means fixed cuts and panels."
     },
     {
       "id": "champro",
@@ -66,7 +66,7 @@
     {
       "id": "niketeam",
       "fit": "Schools and clubs that want Nike and already work with an authorized dealer.",
-      "lacks": "Build-to-order uniforms often take two to three months."
+      "lacks": "Two to three months is a common wait for build-to-order uniforms."
     }
   ],
   "why": [
@@ -111,7 +111,7 @@
     },
     {
       "q": "Is it free?",
-      "a": "Yes. Wooter's builder and design service are free. You pay when you order."
+      "a": "Yes. Wooter charges nothing for its builder or its design service. You pay when you order."
     },
     {
       "q": "What if nothing looks right?",
