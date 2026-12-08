@@ -97,6 +97,18 @@ function generatorBlock(ctx) {
 <script>(function(){var A=${j(g.a)},B=${j(g.b)},o=document.getElementById("gen-out"),k=document.getElementById("gen-keep");function p(x){return x[Math.floor(Math.random()*x.length)]}document.getElementById("gen-btn").addEventListener("click",function(){var s=document.createElement("span");s.textContent=o.textContent;k.insertBefore(s,k.firstChild);while(k.children.length>8)k.removeChild(k.lastChild);o.textContent=p(A)+" "+p(B)})})();</script>`;
 }
 
+// A size finder over the page's own chart numbers. The rule it follows is printed under it, so it reads without scripts.
+function sizerBlock(ctx) {
+  const z = ctx.site.sizer;
+  if (!z) return "";
+  const { esc } = ctx;
+  const j = (x) => JSON.stringify(x).replace(/</g, "\\u003c");
+  const fields = z.fields.map((f) => `<label class="sz-f"><span>${esc(f.label)}</span><input id="sz-${esc(f.id)}" type="number" inputmode="decimal" min="${f.min}" max="${f.max}" step="${f.step}"></label>`).join("");
+  const bump = z.bump ? `<label class="sz-c"><input id="sz-bump" type="checkbox"> <span>${esc(z.bump.label)}</span></label>` : "";
+  return `<div class="gen sizer" id="size-finder"><div class="gen-label">${esc(z.label)}</div><div class="sz-row">${fields}</div>${bump}<button id="sz-btn" type="button">${esc(z.button)}</button><div id="sz-out" class="sz-out" aria-live="polite"></div><p class="note">${esc(z.how)}</p></div>
+<script>(function(){var Z=${j({ fields: z.fields, bump: z.bump ?? null })},o=document.getElementById("sz-out");function sub(t,k,v){return t.split(k).join(v)}function fill(t,a,b){t=sub(t,"{a}",a?a[0]:"");t=sub(t,"{b}",b?b[0]:"");t=sub(t,"{lo}",a?String(a[1]):"");return sub(t,"{hi}",a?String(a[2]):"")}function one(f,v,up){var S=f.sizes,i,h=[];for(i=0;i<S.length;i++)if(v>=S[i][1]&&v<=S[i][2])h.push(i);var t,k;if(h.length===1){t=fill(f.one,S[h[0]]);k=h[0]}else if(h.length>1){t=fill(f.two,S[h[0]],S[h[1]]);k=h[1]}else if(v<S[0][1]){return f.below}else if(v>S[S.length-1][2]){return f.above}else{for(i=0;i<S.length-1;i++)if(v>S[i][2]&&v<S[i+1][1]){t=fill(f.two,S[i],S[i+1]);k=i+1}}if(up&&Z.bump)t+=" "+(k+1<S.length?fill(Z.bump.text,null,S[k+1]):Z.bump.top);return t}function go(){var out=[],b=document.getElementById("sz-bump");Z.fields.forEach(function(f){var e=document.getElementById("sz-"+f.id),v=parseFloat(e.value);if(!isNaN(v))out.push(one(f,v,b&&b.checked))});o.textContent="";if(!out.length){o.textContent="Enter a number first.";return}out.forEach(function(t){var p=document.createElement("p");p.textContent=t;o.appendChild(p)})}document.getElementById("sz-btn").addEventListener("click",go);Z.fields.forEach(function(f){document.getElementById("sz-"+f.id).addEventListener("keydown",function(e){if(e.key==="Enter")go()})})})();</script>`;
+}
+
 // What an order costs at the publisher: its price by quantity for the products this site covers,
 // a calculator over the same numbers, and a planner that works back from the date the order is needed.
 // The table, the worked example and the planner's rule are plain HTML, so they read without scripts.
@@ -483,6 +495,8 @@ h1{font-size:44px;line-height:1.06;margin:12px 0 8px;letter-spacing:-.02em}h2{fo
 .gen-label{font:700 12px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .gen-out{font:800 38px/1.15 system-ui,sans-serif;letter-spacing:-.02em;margin:14px 0 18px;min-height:44px}
 .gen button{font:700 16px system-ui,sans-serif;background:var(--acc);color:var(--on);border:0;border-radius:999px;padding:13px 26px;cursor:pointer}
+.sz-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:16px 0 12px}.sz-f{display:flex;flex-direction:column;gap:6px;font:600 14px system-ui,sans-serif;text-align:left;max-width:260px}.sz-f input{font:600 20px system-ui,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;width:100%;min-width:0;background:var(--bg);color:var(--ink)}
+.sz-c{display:block;font:14px system-ui,sans-serif;margin:0 0 16px}.sz-out{margin:18px 0 0;font:700 19px/1.4 system-ui,sans-serif;min-height:28px}.sz-out p{margin:6px 0}.sizer .note{margin:14px 0 0}
 .gen-keep{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.gen-keep span{font:14px system-ui,sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--muted)}
 ul.cols{columns:3;padding-left:20px;font:16px/1.7 system-ui,sans-serif}ul.plain{padding-left:22px}ul.plain li{margin:7px 0}
 .tw{overflow-x:auto}table.data{width:100%;border-collapse:collapse;font:15px/1.4 system-ui,sans-serif;background:var(--card);border:1px solid var(--line);margin:12px 0}
@@ -504,6 +518,7 @@ function field(ctx) {
 <main class="wrap">
 <section class="verdict">${s.verdict}</section>
 ${generatorBlock(ctx)}
+${sizerBlock(ctx)}
 ${sectionBlocks(ctx)}
 <aside class="pub"><h2>${esc(site.pub_title ?? `From ${ctx.publisher.name}`)}</h2>${s.why}<a class="cta" href="${s.cta.url}">${esc(s.cta.text)}</a></aside>
 <h2 id="faq">Questions</h2>

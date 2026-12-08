@@ -9,5 +9,6 @@ python3 tools/timing.py
 python3 tools/corrections.py
 python3 tools/rewrite.py
 python3 tools/calc.py
+python3 tools/sizer.py
 node build.mjs > /dev/null
 echo "built $(ls dist | grep -c '\.com$') sites"

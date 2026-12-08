@@ -5,11 +5,12 @@
   "query": "jersey size chart",
   "site_name": "Jersey Size Chart",
   "title": "Jersey Size Chart (2026)",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "published": "2026-11-19",
   "verdict": [
     "A jersey size chart tells you the measurements of the garment, and every maker's chart is different. This page explains how to read one, how to measure a player, and shows an example chart from Wooter.",
-    "The short version: measure the chest, compare it to the chart for the exact product, and go up a size if the player wears layers or sits between two sizes."
+    "The short version: measure the chest, compare it to the chart for the exact product, and go up a size if the player wears layers or sits between two sizes.",
+    "For a quick answer, type a chest measurement into the size finder below."
   ],
   "cta": {
     "url": "https://wooterapparel.com/sizing",
@@ -159,5 +160,51 @@
     "customyouthjerseys.com",
     "randomteamnamegenerator.com",
     "jerseydesignideas.com"
-  ]
+  ],
+  "sizer": {
+    "label": "Jersey size finder",
+    "button": "Find the size",
+    "how": "The finder matches the number to the example chart below. Between two sizes it picks the larger one, and it goes up one size when a layer is worn underneath.",
+    "fields": [
+      {
+        "id": "chest",
+        "label": "Chest, in inches",
+        "min": 20,
+        "max": 70,
+        "step": 0.5,
+        "unit": "inches",
+        "sizes": [
+          [
+            "Adult S",
+            34.0,
+            36.0
+          ],
+          [
+            "Adult M",
+            38.0,
+            40.0
+          ],
+          [
+            "Adult L",
+            42.0,
+            44.0
+          ],
+          [
+            "Adult XL",
+            46.0,
+            48.0
+          ]
+        ],
+        "one": "{a}. The chart lists {a} at {lo} to {hi} inches.",
+        "two": "Between {a} and {b}. Take {b} for room to move.",
+        "below": "Smaller than Adult S on this chart. Try an adult extra small or a youth size.",
+        "above": "Larger than Adult XL on this chart. Wooter lists men's sizes up to M7XL on most jerseys, so use the size guide on the product."
+      }
+    ],
+    "bump": {
+      "label": "A compression shirt or other layer goes underneath",
+      "text": "With a layer underneath, go up to {b}.",
+      "top": "With a layer underneath, go up one size. Use the size guide on the product for sizes past Adult XL."
+    }
+  }
 }

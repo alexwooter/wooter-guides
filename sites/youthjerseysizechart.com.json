@@ -5,11 +5,12 @@
   "query": "youth jersey size chart",
   "site_name": "Youth Jersey Size Chart",
   "title": "Youth Jersey Size Chart (2026)",
-  "updated": "2026-11-19",
+  "updated": "2026-12-08",
   "published": "2026-11-19",
   "verdict": [
     "A youth jersey size chart runs from extra small to extra large, and the right size depends on the child's measurements, not their age. This page has an example chart, a rough age guide and the steps to measure a child properly.",
-    "Kids grow during a season. When a child is between sizes, go up."
+    "Kids grow during a season. When a child is between sizes, go up.",
+    "The size finder below turns an age or a measurement into a size."
   ],
   "cta": {
     "url": "https://wooterapparel.com/sizing",
@@ -153,5 +154,90 @@
     "sublimationuniforms.com",
     "randomteamnamegenerator.com",
     "jerseydesignideas.com"
-  ]
+  ],
+  "sizer": {
+    "label": "Youth jersey size finder",
+    "button": "Find the size",
+    "how": "The finder reads the two tables below. Age gives a rough size. The width of a jersey that already fits, laid flat and measured across the chest, gives a closer one. Between two sizes it picks the larger.",
+    "fields": [
+      {
+        "id": "age",
+        "label": "Age",
+        "min": 2,
+        "max": 18,
+        "step": 1,
+        "unit": "years",
+        "sizes": [
+          [
+            "Youth XS",
+            4.0,
+            6.0
+          ],
+          [
+            "Youth S",
+            6.0,
+            8.0
+          ],
+          [
+            "Youth M",
+            8.0,
+            10.0
+          ],
+          [
+            "Youth L",
+            10.0,
+            12.0
+          ],
+          [
+            "Youth XL",
+            12.0,
+            14.0
+          ]
+        ],
+        "one": "By age: {a}, which usually fits ages {lo} to {hi}.",
+        "two": "By age: {a} or {b}. Take {b} for a long season or a child who is growing fast.",
+        "below": "By age: younger than this chart. Look for toddler sizes on the product.",
+        "above": "By age: likely an adult size. Start at Adult S and measure the chest."
+      },
+      {
+        "id": "flat",
+        "label": "Chest of a jersey that fits, laid flat, in inches",
+        "min": 8,
+        "max": 30,
+        "step": 0.25,
+        "unit": "inches",
+        "sizes": [
+          [
+            "Youth XS",
+            14.0,
+            15.0
+          ],
+          [
+            "Youth S",
+            16.0,
+            17.0
+          ],
+          [
+            "Youth M",
+            18.0,
+            19.0
+          ],
+          [
+            "Youth L",
+            20.0,
+            21.0
+          ],
+          [
+            "Youth XL",
+            22.0,
+            23.0
+          ]
+        ],
+        "one": "By measurement: {a}. The chart lists {a} at {lo} to {hi} inches across.",
+        "two": "By measurement: between {a} and {b}. Take {b}.",
+        "below": "By measurement: smaller than Youth XS on this chart.",
+        "above": "By measurement: wider than Youth XL on this chart. Try Adult S."
+      }
+    ]
+  }
 }
