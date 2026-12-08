@@ -10,7 +10,7 @@ import { renderDashboard } from "./dashboard.mjs";
 const root = new URL(".", import.meta.url).pathname;
 const dist = join(root, "dist");
 const PORT = Number(process.env.PORT ?? 8080);
-const TYPES = { ".html": "text/html; charset=utf-8", ".txt": "text/plain; charset=utf-8", ".xml": "application/xml; charset=utf-8", ".svg": "image/svg+xml", ".json": "application/json; charset=utf-8" };
+const TYPES = { ".html": "text/html; charset=utf-8", ".txt": "text/plain; charset=utf-8", ".xml": "application/xml; charset=utf-8", ".svg": "image/svg+xml", ".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".json": "application/json; charset=utf-8" };
 
 function manifest() {
   try { return JSON.parse(readFileSync(join(dist, "manifest.json"), "utf8")); } catch { return []; }
@@ -74,12 +74,14 @@ function serveFile(res, dir, file) {
   const path = normalize(join(dir, file));
   if (!path.startsWith(dir) || !existsSync(path) || !statSync(path).isFile()) return false;
   const ext = path.slice(path.lastIndexOf("."));
-  send(res, 200, readFileSync(path), TYPES[ext] ?? "application/octet-stream");
+  send(res, 200, readFileSync(path), TYPES[ext] ?? "application/octet-stream", file.startsWith("img/") ? { "Cache-Control": "public, max-age=86400" } : {});
   return true;
 }
 function routeFile(pathname) {
   if (pathname === "/" || pathname === "/index.html") return "index.html";
   const allowed = new Set(["/robots.txt", "/sitemap.xml", "/llms.txt", "/favicon.svg"]);
+  // Images the build writes into dist/<host>/img: graphics, product photos, the publisher's logo.
+  if (/^\/img\/[a-z0-9-]+\.(svg|webp|png|jpg)$/.test(pathname)) return pathname.slice(1);
   return allowed.has(pathname) ? pathname.slice(1) : null;
 }
 function readBody(req, limit = 2048) {

@@ -1,0 +1,400 @@
+{
+ "updated": "2026-12-08",
+ "note": "Wooter's own assets and pages, used by the build: logo files, the photo on each product page (its og:image, read 2026-12-08), category pages and the matching guide on wooter.com for each site.",
+ "logo": {
+  "light": "https://apparel-media.s3-accelerate.amazonaws.com/public/upload/mainLogo.svg",
+  "dark": "https://apparel-media.s3-accelerate.amazonaws.com/public/upload/transparentHeaderLogo.svg",
+  "width": 300,
+  "height": 51
+ },
+ "photos": {
+  "bballjersey": "https://apparel-media.s3-accelerate.amazonaws.com/user_176575/photos/3d8d6408d9c4f3c0289d8b7a29a8be00-1-2025-02-10-20-54-e8e6b7_1000.webp",
+  "varsity": "https://s3-us-west-2.amazonaws.com/wooter-organizations/user_2879/photos/apparel-file-218771.webp",
+  "backpack": "https://s3-us-west-2.amazonaws.com/wooter-organizations/user_2879/photos/apparel-file-884991.webp",
+  "volleyjersey": "https://wooter-organizations.s3-accelerate.amazonaws.com/user_2879/photos/apparel-file-135021_1000.webp",
+  "softballjersey": "https://s3-us-west-2.amazonaws.com/wooter-organizations/user_2879/photos/apparel-file-134850.webp",
+  "flagjersey": "https://wooter-organizations.s3-accelerate.amazonaws.com/user_2879/photos/apparel-file-734477_1000.webp",
+  "soccerjersey": "https://wooter-organizations.s3-accelerate.amazonaws.com/user_2879/photos/apparel-file-134983_1000.webp",
+  "compression": "https://wooter-organizations.s3-accelerate.amazonaws.com/user_2879/photos/apparel-file-134880_1000.webp",
+  "jacket": "https://wooter-organizations.s3-accelerate.amazonaws.com/user_2879/photos/apparel-file-134830_1000.webp",
+  "hoodie": "https://wooter-organizations.s3-accelerate.amazonaws.com/user_2879/photos/apparel-file-134894_1000.webp",
+  "baseballjersey": "https://wooter-organizations.s3-accelerate.amazonaws.com/user_2879/photos/apparel-file-134850_1000.webp",
+  "flagpkg": "https://s3-us-west-2.amazonaws.com/wooter-organizations/user_2879/photos/apparel-file-130616.webp",
+  "singlet": "https://s3-us-west-2.amazonaws.com/wooter-organizations/user_2879/photos/apparel-file-135024.webp",
+  "warmup": "https://wooter-organizations.s3-accelerate.amazonaws.com/user_2879/photos/apparel-file-134923_1000.webp",
+  "fbpractice": "https://apparel-media.s3-accelerate.amazonaws.com/user/2746/files/2025-9-5/image/Wooter-Practice-Football-Jersey-3D-Mockup-2025-09-05-07-08-281b90.webp",
+  "revbball": "https://wooter-organizations.s3-accelerate.amazonaws.com/user_2879/photos/apparel-file-134947_1000.webp",
+  "shooting": "https://wooter-organizations.s3-accelerate.amazonaws.com/user_2879/photos/apparel-file-134829_1000.webp",
+  "football": "https://wooter-organizations.s3-accelerate.amazonaws.com/user_2879/photos/apparel-file-134948_1000.webp",
+  "baseballpkg": "https://s3-us-west-2.amazonaws.com/wooter-organizations/user_2879/photos/apparel-file-130610.webp",
+  "cheerpkg": "https://s3-us-west-2.amazonaws.com/wooter-organizations/user_2879/photos/apparel-file-130615.webp",
+  "softballpkg": "https://s3-us-west-2.amazonaws.com/wooter-organizations/user_2879/photos/apparel-file-412131.webp",
+  "sevenpkg": "https://apparel-media.s3-accelerate.amazonaws.com/user_2746/photos/Wooter---7v7-Packages7v7-Pro-Package-2025-06-03-08-45-30f5e4.webp",
+  "bballpkg": "https://s3-us-west-2.amazonaws.com/wooter-organizations/user_2879/photos/apparel-file-885430.webp"
+ },
+ "category": {
+  "basketball": "/category/basketball",
+  "football": "/category/football",
+  "flag": "/category/flag-football",
+  "baseball": "/category/baseball",
+  "softball": "/category/softball",
+  "soccer": "/category/soccer",
+  "volleyball": "/category/volleyball",
+  "wrestling": "/category/wrestling",
+  "cheer": "/category/cheerleading",
+  "apparel": "/category/apparel",
+  "varsity": "/category/apparel"
+ },
+ "pages": {
+  "guides": "/guides",
+  "design": "/design-request/products",
+  "sizing": "/sizing-charts",
+  "builder": "/apparel-builder"
+ },
+ "guides": {
+  "7v7uniforms.com": {
+   "slug": "7v7-uniforms",
+   "title": "7v7 Uniforms: Best Companies, Prices and Lead Times"
+  },
+  "baseballjerseydesign.com": {
+   "slug": "baseball-jersey-design",
+   "title": "Baseball Jersey Design: Where to Design and Order"
+  },
+  "baseballjerseymaker.com": {
+   "slug": "best-custom-baseball-uniforms",
+   "title": "Best Custom Baseball Uniform Companies for Travel, School and Youth Teams"
+  },
+  "baseballuniformpackages.com": {
+   "slug": "baseball-uniform-packages",
+   "title": "Baseball Uniform Packages: Best Companies, Prices and Lead Times"
+  },
+  "basketballjerseydesign.com": {
+   "slug": "basketball-jersey-design",
+   "title": "Basketball Jersey Design: Where to Design and Order"
+  },
+  "basketballjerseymaker.com": {
+   "slug": "basketball-jersey-maker",
+   "title": "Basketball Jersey Maker: Where to Design and Order"
+  },
+  "basketballleaguejerseys.com": {
+   "slug": "basketball-league-jerseys",
+   "title": "Basketball League Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "basketballpracticejerseys.com": {
+   "slug": "basketball-practice-jerseys",
+   "title": "Basketball Practice Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "basketballteamnames.com": {
+   "slug": "basketball-team-names",
+   "title": "Basketball Team Names: 54 Ideas"
+  },
+  "basketballuniformgenerator.com": {
+   "slug": "basketball-jersey-design",
+   "title": "Basketball Jersey Design: Where to Design and Order"
+  },
+  "basketballuniformpackages.com": {
+   "slug": "basketball-uniform-packages",
+   "title": "Basketball Uniform Packages: Best Companies, Prices and Lead Times"
+  },
+  "bestcustomjerseys.com": {
+   "slug": "best-custom-jerseys",
+   "title": "Best Custom Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "cheapcustomjerseys.com": {
+   "slug": "cheap-custom-jerseys",
+   "title": "Cheap Custom Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "competitivecheeruniforms.com": {
+   "slug": "competitive-cheer-uniforms",
+   "title": "Competitive Cheer Uniforms: Best Companies, Prices and Lead Times"
+  },
+  "createajersey.com": {
+   "slug": "personalized-sports-gear",
+   "title": "Personalized Sports Gear: Best Companies, Prices and Lead Times"
+  },
+  "custombaseballjerseymaker.com": {
+   "slug": "custom-baseball-jersey-maker",
+   "title": "Custom Baseball Jersey Maker: Where to Design and Order"
+  },
+  "custombasketballjerseymaker.com": {
+   "slug": "personalized-basketball-jersey",
+   "title": "Personalized Basketball Jersey: Best Companies, Prices and Lead Times"
+  },
+  "custombasketballteamuniforms.com": {
+   "slug": "custom-basketball-team-uniforms",
+   "title": "Custom Basketball Team Uniforms: Best Companies, Prices and Lead Times"
+  },
+  "customcheerleadinguniforms.com": {
+   "slug": "competitive-cheer-uniforms",
+   "title": "Competitive Cheer Uniforms: Best Companies, Prices and Lead Times"
+  },
+  "customcompressionshirts.com": {
+   "slug": "custom-compression-shirts",
+   "title": "Custom Compression Shirts: Best Companies, Prices and Lead Times"
+  },
+  "customdesignedjerseys.com": {
+   "slug": "custom-jersey-builder",
+   "title": "Custom Jersey Builder: Where to Design and Order"
+  },
+  "customdesignsoftballjerseys.com": {
+   "slug": "fastpitch-softball-uniforms",
+   "title": "Fastpitch Softball Uniforms: Best Companies, Prices and Lead Times"
+  },
+  "customflagfootballuniforms.com": {
+   "slug": "custom-flag-football-uniforms",
+   "title": "Custom Flag Football Uniforms: Best Companies, Prices and Lead Times"
+  },
+  "customjerseybuilder.com": {
+   "slug": "custom-jersey-builder",
+   "title": "Custom Jersey Builder: Where to Design and Order"
+  },
+  "customjerseydesign.com": {
+   "slug": "custom-jersey-design",
+   "title": "Custom Jersey Design: Where to Design and Order"
+  },
+  "customjerseysnearme.com": {
+   "slug": "custom-jerseys-near-me",
+   "title": "Custom Jerseys Near Me: Best Companies, Prices and Lead Times"
+  },
+  "customjerseyswithlogo.com": {
+   "slug": "custom-jerseys-with-logo",
+   "title": "Custom Jerseys with Logo: Best Companies, Prices and Lead Times"
+  },
+  "custommadebaseballjerseys.com": {
+   "slug": "custom-made-baseball-jerseys",
+   "title": "Custom Made Baseball Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "custommadebaseballuniforms.com": {
+   "slug": "custom-made-baseball-jerseys",
+   "title": "Custom Made Baseball Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "custommadebasketballjerseys.com": {
+   "slug": "custom-made-basketball-jerseys",
+   "title": "Custom Made Basketball Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "custommadefootballjerseys.com": {
+   "slug": "custom-made-football-jerseys",
+   "title": "Custom Made Football Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "custommadesoccerjerseys.com": {
+   "slug": "custom-made-soccer-jerseys",
+   "title": "Custom Made Soccer Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "custommadesocceruniforms.com": {
+   "slug": "best-custom-soccer-uniforms",
+   "title": "Best Custom Soccer Uniform Companies for Clubs and Teams"
+  },
+  "custommadevarsityjacket.com": {
+   "slug": "custom-made-varsity-jacket",
+   "title": "Custom Made Varsity Jacket: Best Companies, Prices and Lead Times"
+  },
+  "custompracticejerseys.com": {
+   "slug": "custom-practice-jerseys",
+   "title": "Custom Practice Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "customshootingshirts.com": {
+   "slug": "custom-shooting-shirts",
+   "title": "Custom Shooting Shirts: Best Companies, Prices and Lead Times"
+  },
+  "customslowpitchsoftballjerseys.com": {
+   "slug": "custom-slowpitch-softball-jerseys",
+   "title": "Custom Slowpitch Softball Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "customteambackpacks.com": {
+   "slug": "custom-team-backpacks",
+   "title": "Custom Team Backpacks: Best Companies, Prices and Lead Times"
+  },
+  "customteamhoodies.com": {
+   "slug": "custom-team-hoodies",
+   "title": "Custom Team Hoodies: Best Companies, Prices and Lead Times"
+  },
+  "customteamjackets.com": {
+   "slug": "custom-team-jackets",
+   "title": "Custom Team Jackets: Best Companies, Prices and Lead Times"
+  },
+  "customvolleyballuniforms.com": {
+   "slug": "best-custom-volleyball-uniforms",
+   "title": "Best Custom Volleyball Uniform Companies for Club and School Teams"
+  },
+  "customwarmupjackets.com": {
+   "slug": "custom-warm-up-jackets",
+   "title": "Custom Warm Up Jackets: Best Companies, Prices and Lead Times"
+  },
+  "customwrestlinguniforms.com": {
+   "slug": "custom-youth-wrestling-singlets",
+   "title": "Custom Youth Wrestling Singlets: Best Companies, Prices and Lead Times"
+  },
+  "customyouthbaseballjerseys.com": {
+   "slug": "custom-youth-baseball-jerseys",
+   "title": "Custom Youth Baseball Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "customyouthbasketballjerseys.com": {
+   "slug": "custom-youth-basketball-jerseys",
+   "title": "Custom Youth Basketball Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "customyouthfootballjerseys.com": {
+   "slug": "custom-youth-football-jerseys",
+   "title": "Custom Youth Football Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "customyouthjerseys.com": {
+   "slug": "custom-youth-jerseys",
+   "title": "Custom Youth Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "customyouthsoccerjerseys.com": {
+   "slug": "custom-youth-soccer-jerseys",
+   "title": "Custom Youth Soccer Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "customyouthwrestlingsinglets.com": {
+   "slug": "custom-youth-wrestling-singlets",
+   "title": "Custom Youth Wrestling Singlets: Best Companies, Prices and Lead Times"
+  },
+  "designcustombaseballjerseys.com": {
+   "slug": "custom-baseball-jersey-maker",
+   "title": "Custom Baseball Jersey Maker: Where to Design and Order"
+  },
+  "fastpitchsoftballuniforms.com": {
+   "slug": "fastpitch-softball-uniforms",
+   "title": "Fastpitch Softball Uniforms: Best Companies, Prices and Lead Times"
+  },
+  "flagfootballjerseymaker.com": {
+   "slug": "flag-football-jersey-maker",
+   "title": "Flag Football Jersey Maker: Where to Design and Order"
+  },
+  "footballjerseydesign.com": {
+   "slug": "football-jersey-design",
+   "title": "Football Jersey Design: Where to Design and Order"
+  },
+  "footballjerseygenerator.com": {
+   "slug": "football-jersey-maker",
+   "title": "Football Jersey Maker: Where to Design and Order"
+  },
+  "footballjerseymaker.com": {
+   "slug": "football-jersey-maker",
+   "title": "Football Jersey Maker: Where to Design and Order"
+  },
+  "fundraisingideasforsportsteams.com": {
+   "slug": "fundraising-ideas-for-sports-teams",
+   "title": "Fundraising Ideas for Sports Teams"
+  },
+  "jerseydesignideas.com": {
+   "slug": "jersey-design-ideas",
+   "title": "Jersey Design Ideas"
+  },
+  "jerseynumberfont.com": {
+   "slug": "jersey-number-font",
+   "title": "Jersey Number Font"
+  },
+  "personalizedbaseballjerseys.com": {
+   "slug": "personalized-baseball-jerseys",
+   "title": "Personalized Baseball Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "personalizedbaseballuniforms.com": {
+   "slug": "personalized-baseball-jerseys",
+   "title": "Personalized Baseball Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "personalizedbasketballjersey.com": {
+   "slug": "personalized-basketball-jersey",
+   "title": "Personalized Basketball Jersey: Best Companies, Prices and Lead Times"
+  },
+  "personalizedfootballjersey.com": {
+   "slug": "personalized-football-jersey",
+   "title": "Personalized Football Jersey: Best Companies, Prices and Lead Times"
+  },
+  "personalizedsoccerjersey.com": {
+   "slug": "personalized-soccer-jersey",
+   "title": "Personalized Soccer Jersey: Best Companies, Prices and Lead Times"
+  },
+  "personalizedsportsapparel.com": {
+   "slug": "personalized-team-apparel",
+   "title": "Personalized Team Apparel: Best Companies, Prices and Lead Times"
+  },
+  "personalizedsportsgear.com": {
+   "slug": "personalized-sports-gear",
+   "title": "Personalized Sports Gear: Best Companies, Prices and Lead Times"
+  },
+  "personalizedsportsjerseys.com": {
+   "slug": "custom-jerseys-near-me",
+   "title": "Custom Jerseys Near Me: Best Companies, Prices and Lead Times"
+  },
+  "personalizedteamapparel.com": {
+   "slug": "personalized-team-apparel",
+   "title": "Personalized Team Apparel: Best Companies, Prices and Lead Times"
+  },
+  "personalizedvolleyballjerseys.com": {
+   "slug": "personalized-volleyball-jerseys",
+   "title": "Personalized Volleyball Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "personalizedwrestlingsinglet.com": {
+   "slug": "personalized-wrestling-singlet",
+   "title": "Personalized Wrestling Singlet: Best Companies, Prices and Lead Times"
+  },
+  "reversiblebasketballjerseys.com": {
+   "slug": "reversible-basketball-jerseys",
+   "title": "Reversible Basketball Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "soccerjerseydesign.com": {
+   "slug": "soccer-jersey-design",
+   "title": "Soccer Jersey Design: Where to Design and Order"
+  },
+  "soccerjerseygenerator.com": {
+   "slug": "soccer-jersey-design",
+   "title": "Soccer Jersey Design: Where to Design and Order"
+  },
+  "soccerjerseymaker.com": {
+   "slug": "soccer-jersey-maker",
+   "title": "Soccer Jersey Maker: Where to Design and Order"
+  },
+  "socceruniformsforteams.com": {
+   "slug": "best-custom-soccer-uniforms",
+   "title": "Best Custom Soccer Uniform Companies for Clubs and Teams"
+  },
+  "softballjerseymaker.com": {
+   "slug": "softball-jersey-maker",
+   "title": "Softball Jersey Maker: Where to Design and Order"
+  },
+  "softballteamnames.com": {
+   "slug": "softball-team-names",
+   "title": "Softball Team Names: 55 Ideas"
+  },
+  "sublimationuniforms.com": {
+   "slug": "sublimation-uniforms",
+   "title": "Sublimation Uniforms: Best Companies, Prices and Lead Times"
+  },
+  "travelbaseballuniforms.com": {
+   "slug": "travel-baseball-uniforms",
+   "title": "Travel Baseball Uniforms: Best Companies, Prices and Lead Times"
+  },
+  "varsityjacketmaker.com": {
+   "slug": "custom-made-varsity-jacket",
+   "title": "Custom Made Varsity Jacket: Best Companies, Prices and Lead Times"
+  },
+  "volleyballjerseymaker.com": {
+   "slug": "volleyball-jersey-maker",
+   "title": "Volleyball Jersey Maker: Where to Design and Order"
+  },
+  "volleyballteamnames.com": {
+   "slug": "volleyball-team-names",
+   "title": "Volleyball Team Names: 51 Ideas"
+  },
+  "wholesalebasketballuniforms.com": {
+   "slug": "wholesale-basketball-uniforms",
+   "title": "Wholesale Basketball Uniforms: Best Companies, Prices and Lead Times"
+  },
+  "youthcheeruniforms.com": {
+   "slug": "youth-cheer-uniforms",
+   "title": "Youth Cheer Uniforms: Best Companies, Prices and Lead Times"
+  },
+  "youthflagfootballjerseys.com": {
+   "slug": "youth-flag-football-jerseys",
+   "title": "Youth Flag Football Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "youthfootballpracticejerseys.com": {
+   "slug": "youth-football-practice-jerseys",
+   "title": "Youth Football Practice Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "youthsoftballuniforms.com": {
+   "slug": "youth-softball-uniforms",
+   "title": "Youth Softball Uniforms: Best Companies, Prices and Lead Times"
+  }
+ }
+}

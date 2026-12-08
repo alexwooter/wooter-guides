@@ -154,14 +154,17 @@ function priceBlock(ctx) {
 <h2>${esc(c.h)} at ${esc(publisher.name)}</h2>
 <p>${esc(f.lines.join(" "))}</p>
 <p>${esc([f.example, f.roundUp].filter(Boolean).join(" "))}</p>
+${ctx.figs?.photos ?? ""}
 ${costTable(f, esc)}
 <p class="note">${esc(publisher.name)} list prices per piece on ${month(f.checked)}, read from each product page.${list.length > 3 ? " Lower prices from 251 pieces up are in the calculator." : ""} Product price only. Confirm shipping and tax at checkout. Rush production costs extra.</p>
+${ctx.figs?.chart ?? ""}
 <div class="calc"><h3>Price your order</h3>
 <div class="calc-row">${pick}<label>Pieces<input id="c-qty" type="number" min="1" max="10000" step="1" value="${c.qty}" inputmode="numeric"></label></div>
 <div id="c-out" aria-live="polite"><div class="calc-total">${usd(f.each * c.qty)}</div><div class="calc-line">${c.qty} at ${usd(f.each)} each</div><div class="calc-tip"></div></div>
 <a id="c-link" href="${lead.url}">See the ${esc(lowerFirst(lead.name))} on ${esc(new URL(publisher.url).hostname)}</a></div>
 <div class="calc"><h3>Work back from ${ev.startsWith("date") ? "the" : "your"} ${esc(ev)}</h3>
 <p>${esc(publisher.name)} sends a design in 1 to 2 business days and averages three weeks from approval to delivery. Leave a week of cushion and the order goes in four weeks ahead, with the design request a few days before that. Rush takes one to two weeks and costs extra.</p>
+${ctx.figs?.timeline ?? ""}
 <div class="calc-row"><label>${esc(ev.charAt(0).toUpperCase() + ev.slice(1))}<input id="p-date" type="date"></label></div>
 <ol id="p-out" class="plan"></ol><div id="p-note" class="calc-tip" aria-live="polite"></div></div>
 <script>(function(){var D=${j(data)},T=D.T,P=D.P,$=function(i){return document.getElementById(i)},s=$("c-prod"),q=$("c-qty"),o=$("c-out"),a=$("c-link");
