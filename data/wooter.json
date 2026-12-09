@@ -41,9 +41,9 @@
   "soccer": "/category/soccer",
   "volleyball": "/category/volleyball",
   "wrestling": "/category/wrestling",
-  "cheer": "/category/cheerleading",
-  "apparel": "/category/apparel",
-  "varsity": "/category/apparel"
+  "cheer": "/category/cheer",
+  "apparel": "/category/custom-apparel",
+  "varsity": "/category/custom-apparel"
  },
  "pages": {
   "guides": "/guides",
