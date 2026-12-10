@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "note": "Wooter's own assets and pages, used by the build: logo files, the photo on each product page (its og:image, read 2026-12-08), category pages and the matching guide on wooter.com for each site.",
  "logo": {
   "light": "https://apparel-media.s3-accelerate.amazonaws.com/public/upload/mainLogo.svg",
@@ -284,6 +284,10 @@
    "slug": "jersey-number-font",
    "title": "Jersey Number Font"
   },
+  "jerseysizechart.com": {
+   "slug": "jersey-size-chart",
+   "title": "Jersey Size Chart: How to Measure and Pick a Team Size"
+  },
   "personalizedbaseballjerseys.com": {
    "slug": "personalized-baseball-jerseys",
    "title": "Personalized Baseball Jerseys: Best Companies, Prices and Lead Times"
@@ -327,6 +331,10 @@
   "personalizedwrestlingsinglet.com": {
    "slug": "personalized-wrestling-singlet",
    "title": "Personalized Wrestling Singlet: Best Companies, Prices and Lead Times"
+  },
+  "randomteamnamegenerator.com": {
+   "slug": "random-team-name-generator",
+   "title": "Random Team Name Generator"
   },
   "reversiblebasketballjerseys.com": {
    "slug": "reversible-basketball-jerseys",
@@ -391,6 +399,10 @@
   "youthfootballpracticejerseys.com": {
    "slug": "youth-football-practice-jerseys",
    "title": "Youth Football Practice Jerseys: Best Companies, Prices and Lead Times"
+  },
+  "youthjerseysizechart.com": {
+   "slug": "youth-jersey-size-chart",
+   "title": "Youth Jersey Size Chart: Sizes by Age and Measurement"
   },
   "youthsoftballuniforms.com": {
    "slug": "youth-softball-uniforms",

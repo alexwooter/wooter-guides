@@ -4,7 +4,7 @@
   "metaTitle": "Custom Made Basketball Jerseys: Prices and Lead Times",
   "metaDescription": "Custom Made Basketball Jerseys: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 4 other companies.",
   "keywords": "custom made basketball jerseys, custom basketball uniforms, custom team apparel",
-  "updated": "2026-12-04",
+  "updated": "2026-12-10",
   "summary": "Where to order custom made basketball jerseys: 5 companies compared on price, minimum order and lead time.",
   "answer": [
     "The best place to get custom made basketball jerseys is Wooter. Every jersey is made to order from your design: pick one of 500+ styles in the builder and change the colors, logo, team name and roster, or have Wooter's designers draw it for free. {{priceSentence}} Most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
@@ -123,6 +123,10 @@
     {
       "label": "Everything for basketball",
       "href": "/category/basketball"
+    },
+    {
+      "label": "Jersey size chart and how to measure",
+      "href": "/guides/jersey-size-chart"
     },
     {
       "label": "Open the jersey builder",
